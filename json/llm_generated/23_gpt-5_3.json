@@ -1,0 +1,34 @@
+{
+  "id": "model-1",
+  "name": "",
+  "classes": [
+    {
+      "id": "cls-1",
+      "name": "Person",
+      "type": "class",
+      "attributes": [
+        {
+          "name": "name",
+          "type": "String"
+        },
+        {
+          "name": "age",
+          "type": "double"
+        }
+      ],
+      "methods": []
+    }
+  ],
+  "relationships": [
+    {
+      "id": "rel-1",
+      "name": "parents-children",
+      "type": "association",
+      "direction": "none",
+      "source": "Person",
+      "target": "Person",
+      "source_cardinality": "*",
+      "target_cardinality": "*"
+    }
+  ]
+}

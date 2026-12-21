@@ -1,0 +1,47 @@
+@startuml
+' Diagram ID: model<U+002D>1
+title 41<U+005F>gpt<U+002D>5<U+005F>1.json
+skinparam classAttributeIconSize 0
+hide empty members
+
+' Class ID: cls<U+002D>1
+class "Publication" as C1 {
+  {field} +title : string
+}
+
+' Class ID: cls<U+002D>2
+class "Paperback" as C2 {
+  {field} +id : int
+}
+
+' Class ID: cls<U+002D>3
+class "Hardcover" as C3 {
+  {field} +id : int
+}
+
+' Class ID: cls<U+002D>4
+class "Compilation" as C4 {
+  {field} +id : int
+  {field} +pages : int
+}
+
+' Class ID: cls<U+002D>5
+class "Sweeping" as C5 {
+  {field} +id : int
+  {field} +pages : int
+}
+
+' Relationship ID: rel<U+002D>1
+C1 -- C2
+' Relationship ID: rel<U+002D>2
+C1 "n" -- "n" C3
+' Relationship ID: rel<U+002D>3
+C4 --|> C2
+' Relationship ID: rel<U+002D>4
+C5 --|> C2
+' Relationship ID: rel<U+002D>5
+C4 --|> C3
+' Relationship ID: rel<U+002D>6
+C5 --|> C3
+
+@enduml

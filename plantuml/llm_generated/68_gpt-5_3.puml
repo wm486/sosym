@@ -1,0 +1,26 @@
+@startuml
+' Diagram ID: model<U+002D>1
+title 68<U+005F>gpt<U+002D>5<U+005F>3.json
+skinparam classAttributeIconSize 0
+hide empty members
+
+' Class ID: c1
+class "Program" as C1 {
+  {field} Language : String
+}
+
+' Class ID: c2
+class "Procedure" as C2 {
+  {field} sequential : boolean
+}
+
+' Class ID: c3
+class "Statement" as C3 {
+}
+
+' Relationship ID: r1
+C1 "1" -- "<U+002A>" C2 : procedures
+' Relationship ID: r2
+C2 "1" -- "<U+002A>" C3 : statement
+
+@enduml

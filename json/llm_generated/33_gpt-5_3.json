@@ -1,0 +1,84 @@
+{
+  "id": "model-1",
+  "name": "UML Class Diagram",
+  "classes": [
+    {
+      "id": "cls-Student",
+      "name": "Student",
+      "type": "class",
+      "attributes": [
+        {
+          "name": "id",
+          "type": "String"
+        },
+        {
+          "name": "name",
+          "type": "String"
+        },
+        {
+          "name": "year",
+          "type": "int"
+        }
+      ],
+      "methods": []
+    },
+    {
+      "id": "cls-Course",
+      "name": "Course",
+      "type": "class",
+      "attributes": [
+        {
+          "name": "code",
+          "type": "String"
+        },
+        {
+          "name": "credits",
+          "type": "int"
+        }
+      ],
+      "methods": []
+    },
+    {
+      "id": "cls-BScStudent",
+      "name": "BSc Student",
+      "type": "class",
+      "attributes": [],
+      "methods": []
+    },
+    {
+      "id": "cls-MScStudent",
+      "name": "MSc Student",
+      "type": "class",
+      "attributes": [],
+      "methods": []
+    }
+  ],
+  "relationships": [
+    {
+      "id": "rel-student-course",
+      "name": "attends",
+      "type": "association",
+      "direction": "none",
+      "source": "Student",
+      "target": "Course",
+      "source_cardinality": "*",
+      "target_cardinality": "*"
+    },
+    {
+      "id": "rel-bsc-inherits-student",
+      "name": "none",
+      "type": "inheritance",
+      "direction": "sourceToTarget",
+      "source": "BSc Student",
+      "target": "Student"
+    },
+    {
+      "id": "rel-msc-inherits-student",
+      "name": "none",
+      "type": "inheritance",
+      "direction": "sourceToTarget",
+      "source": "MSc Student",
+      "target": "Student"
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+@startuml
+' Diagram ID: model<U+002D>1
+title 33.json
+skinparam classAttributeIconSize 0
+hide empty members
+
+' Class ID: c1
+class "Student" as C1 {
+  {field} id : String
+  {field} name : String
+  {field} year : int
+}
+
+' Class ID: c2
+class "Course" as C2 {
+  {field} code : String
+  {field} credits : int
+}
+
+' Class ID: c3
+class "BSc Student" as C3 {
+}
+
+' Class ID: c4
+class "MSc Student" as C4 {
+}
+
+' Relationship ID: r1
+C1 "<U+002A>" -- "<U+002A>" C2 : attends
+' Relationship ID: r2
+C3 --|> C1
+' Relationship ID: r3
+C4 --|> C1
+
+@enduml

@@ -1,0 +1,88 @@
+{
+  "id": "uml_model_001",
+  "name": "Real Estate Management System",
+  "classes": [
+    {
+      "id": "class_maintenance_agency",
+      "name": "MaintenanceAgency",
+      "type": "class",
+      "stereotype": "none",
+      "attributes": [],
+      "methods": []
+    },
+    {
+      "id": "class_house",
+      "name": "House",
+      "type": "class",
+      "stereotype": "none",
+      "attributes": [],
+      "methods": []
+    },
+    {
+      "id": "class_tenant",
+      "name": "Tenant",
+      "type": "class",
+      "stereotype": "none",
+      "attributes": [],
+      "methods": []
+    },
+    {
+      "id": "class_real_estate_agency",
+      "name": "RealEstateAgency",
+      "type": "class",
+      "stereotype": "none",
+      "attributes": [],
+      "methods": []
+    },
+    {
+      "id": "class_landlord",
+      "name": "Landlord",
+      "type": "class",
+      "stereotype": "none",
+      "attributes": [],
+      "methods": []
+    }
+  ],
+  "relationships": [
+    {
+      "id": "rel_maintenance_house",
+      "name": "maintain",
+      "type": "association",
+      "direction": "none",
+      "source": "MaintenanceAgency",
+      "target": "House",
+      "source_cardinality": "0..1",
+      "target_cardinality": ""
+    },
+    {
+      "id": "rel_tenant_house",
+      "name": "lease",
+      "type": "association",
+      "direction": "none",
+      "source": "Tenant",
+      "target": "House",
+      "source_cardinality": "0..1",
+      "target_cardinality": ""
+    },
+    {
+      "id": "rel_house_realestate",
+      "name": "none",
+      "type": "association",
+      "direction": "none",
+      "source": "House",
+      "target": "RealEstateAgency",
+      "source_cardinality": "",
+      "target_cardinality": ""
+    },
+    {
+      "id": "rel_house_landlord",
+      "name": "none",
+      "type": "association",
+      "direction": "none",
+      "source": "House",
+      "target": "Landlord",
+      "source_cardinality": "",
+      "target_cardinality": ""
+    }
+  ]
+}

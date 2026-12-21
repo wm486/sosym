@@ -1,0 +1,58 @@
+{
+  "id": "uml_model_001",
+  "name": "Engine Monitoring System",
+  "classes": [
+    {
+      "id": "class_engine",
+      "name": "Engine",
+      "type": "class",
+      "stereotype": "none",
+      "attributes": [
+        {
+          "name": "rpm",
+          "type": "int",
+          "visibility": "public"
+        }
+      ],
+      "methods": []
+    },
+    {
+      "id": "class_temp_sensor",
+      "name": "Temperature Sensor",
+      "type": "class",
+      "stereotype": "none",
+      "attributes": [],
+      "methods": []
+    },
+    {
+      "id": "class_display",
+      "name": "Display",
+      "type": "class",
+      "stereotype": "none",
+      "attributes": [],
+      "methods": []
+    }
+  ],
+  "relationships": [
+    {
+      "id": "rel_engine_sensor",
+      "name": "owner",
+      "type": "association",
+      "direction": "none",
+      "source": "Engine",
+      "target": "Temperature Sensor",
+      "source_cardinality": "1",
+      "target_cardinality": "1"
+    },
+    {
+      "id": "rel_engine_display",
+      "name": "owner",
+      "type": "association",
+      "direction": "none",
+      "source": "Engine",
+      "target": "Display",
+      "source_cardinality": "1",
+      "target_cardinality": "1"
+    }
+  ]
+}

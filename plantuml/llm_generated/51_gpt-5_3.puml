@@ -1,0 +1,53 @@
+@startuml
+' Diagram ID: m1
+title 51<U+005F>gpt<U+002D>5<U+005F>3.json
+skinparam classAttributeIconSize 0
+hide empty members
+
+' Class ID: c1
+class "Customer" as C1 {
+  {field} name
+  {field} address
+}
+
+' Class ID: c2
+class "Order" as C2 {
+  {field} date
+  {field} status
+}
+
+' Class ID: c3
+class "Payment" as C3 {
+  {field} amount
+}
+
+' Class ID: c4
+class "Credit" as C4 {
+  {field} number
+  {field} type
+  {field} expDate
+}
+
+' Class ID: c5
+class "Cash" as C5 {
+  {field} cashTender
+}
+
+' Class ID: c6
+class "Check" as C6 {
+  {field} name
+  {field} bank
+}
+
+' Relationship ID: r1
+C1 "1" -- "0..<U+002A>" C2
+' Relationship ID: r2
+C2 "1" -- "1..<U+002A>" C3
+' Relationship ID: r3
+C4 --|> C3
+' Relationship ID: r4
+C5 --|> C3
+' Relationship ID: r5
+C6 --|> C3
+
+@enduml

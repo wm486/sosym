@@ -1,0 +1,52 @@
+{
+  "id": "system_001",
+  "name": "Member Management System",
+  "classes": [
+    {
+      "id": "class_001",
+      "name": "Member",
+      "type": "class",
+      "stereotype": "none",
+      "attributes": [],
+      "methods": []
+    },
+    {
+      "id": "class_002",
+      "name": "Lecturer",
+      "type": "class",
+      "stereotype": "none",
+      "attributes": [],
+      "methods": []
+    },
+    {
+      "id": "class_003",
+      "name": "Student",
+      "type": "class",
+      "stereotype": "none",
+      "attributes": [],
+      "methods": []
+    }
+  ],
+  "relationships": [
+    {
+      "id": "rel_001",
+      "name": "none",
+      "type": "inheritance",
+      "direction": "sourceToTarget",
+      "source": "Lecturer",
+      "target": "Member",
+      "source_cardinality": "none",
+      "target_cardinality": "none"
+    },
+    {
+      "id": "rel_002",
+      "name": "none",
+      "type": "inheritance",
+      "direction": "sourceToTarget",
+      "source": "Student",
+      "target": "Member",
+      "source_cardinality": "none",
+      "target_cardinality": "none"
+    }
+  ]
+}

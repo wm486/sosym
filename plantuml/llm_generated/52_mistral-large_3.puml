@@ -1,0 +1,32 @@
+@startuml
+' Diagram ID: composite<U+005F>pattern<U+005F>diagram
+title 52<U+005F>mistral<U+002D>large<U+005F>3.json
+skinparam classAttributeIconSize 0
+hide empty members
+
+' Class ID: component
+class "Component" as C1 {
+  {method} +operation() : void
+}
+
+' Class ID: leaf
+class "Leaf" as C2 {
+  {method} +operation() : void
+}
+
+' Class ID: composite
+class "Composite" as C3 {
+  {method} +operation() : void
+  {method} +add(component : Component) : void
+  {method} +remove(component : Component) : void
+  {method} +getChild(index : int) : Component
+}
+
+' Relationship ID: inheritance<U+005F>leaf<U+005F>component
+C2 --|> C1
+' Relationship ID: inheritance<U+005F>composite<U+005F>component
+C3 --|> C1
+' Relationship ID: composition<U+005F>composite<U+005F>component
+C3 "1" *--> "0.." C1 : children
+
+@enduml

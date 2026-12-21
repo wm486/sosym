@@ -1,0 +1,27 @@
+@startuml
+' Diagram ID: diagram<U+005F>001
+title 15<U+005F>qwen3<U+002D>vl<U+005F>2.json
+skinparam classAttributeIconSize 0
+hide empty members
+
+' Class ID: class<U+005F>component
+class "Component" as C1 {
+  {field} -attriA
+}
+
+' Class ID: class<U+005F>concrete<U+005F>component
+class "ConcreteComponent" as C2 {
+  {field} -attrB
+}
+
+' Class ID: class<U+005F>decorator
+class "Decorator" as C3 {
+  {field} -component
+}
+
+' Relationship ID: rel<U+005F>inheritance<U+005F>1
+C2 --|> C1
+' Relationship ID: rel<U+005F>inheritance<U+005F>2
+C3 --|> C1
+
+@enduml

@@ -1,0 +1,68 @@
+{
+  "id": "model-1",
+  "name": "",
+  "classes": [
+    {
+      "id": "c1",
+      "name": "Language",
+      "type": "class",
+      "attributes": [
+        {
+          "name": "name",
+          "type": "String"
+        },
+        {
+          "name": "numberOfSpeakers",
+          "type": "int"
+        }
+      ],
+      "methods": []
+    },
+    {
+      "id": "c2",
+      "name": "UKEnglish",
+      "type": "class",
+      "attributes": [],
+      "methods": []
+    },
+    {
+      "id": "c3",
+      "name": "USEnglish",
+      "type": "class",
+      "attributes": [],
+      "methods": []
+    },
+    {
+      "id": "c4",
+      "name": "French",
+      "type": "class",
+      "attributes": [
+        {
+          "name": "dialect",
+          "type": "String"
+        }
+      ],
+      "methods": []
+    }
+  ],
+  "relationships": [
+    {
+      "id": "r1",
+      "type": "inheritance",
+      "source": "UKEnglish",
+      "target": "Language"
+    },
+    {
+      "id": "r2",
+      "type": "inheritance",
+      "source": "USEnglish",
+      "target": "Language"
+    },
+    {
+      "id": "r3",
+      "type": "inheritance",
+      "source": "French",
+      "target": "Language"
+    }
+  ]
+}

@@ -1,0 +1,114 @@
+{
+  "id": "conf-diagram-001",
+  "name": "Conference System",
+  "classes": [
+    {
+      "id": "class-conference",
+      "name": "Conference",
+      "type": "class",
+      "stereotype": "none",
+      "attributes": [
+        {
+          "name": "location",
+          "type": "String",
+          "visibility": "public"
+        },
+        {
+          "name": "name",
+          "type": "String",
+          "visibility": "public"
+        },
+        {
+          "name": "date",
+          "type": "Date",
+          "visibility": "public"
+        }
+      ],
+      "methods": []
+    },
+    {
+      "id": "class-session",
+      "name": "Session",
+      "type": "class",
+      "stereotype": "none",
+      "attributes": [
+        {
+          "name": "time",
+          "type": "int",
+          "visibility": "public"
+        },
+        {
+          "name": "title",
+          "type": "String",
+          "visibility": "public"
+        }
+      ],
+      "methods": []
+    },
+    {
+      "id": "class-talk",
+      "name": "Talk",
+      "type": "class",
+      "stereotype": "none",
+      "attributes": [
+        {
+          "name": "title",
+          "type": "String",
+          "visibility": "public"
+        },
+        {
+          "name": "length",
+          "type": "int",
+          "visibility": "public"
+        }
+      ],
+      "methods": []
+    },
+    {
+      "id": "class-speaker",
+      "name": "Speaker",
+      "type": "class",
+      "stereotype": "none",
+      "attributes": [
+        {
+          "name": "name",
+          "type": "String",
+          "visibility": "public"
+        }
+      ],
+      "methods": []
+    }
+  ],
+  "relationships": [
+    {
+      "id": "rel-conf-sess",
+      "name": "sessions",
+      "type": "association",
+      "direction": "sourceToTarget",
+      "source": "Conference",
+      "target": "Session",
+      "source_cardinality": "1",
+      "target_cardinality": ""
+    },
+    {
+      "id": "rel-sess-talk",
+      "name": "talks",
+      "type": "association",
+      "direction": "sourceToTarget",
+      "source": "Session",
+      "target": "Talk",
+      "source_cardinality": "1",
+      "target_cardinality": ""
+    },
+    {
+      "id": "rel-talk-speak",
+      "name": "presenter",
+      "type": "association",
+      "direction": "targetToSource",
+      "source": "Talk",
+      "target": "Speaker",
+      "source_cardinality": "",
+      "target_cardinality": "1"
+    }
+  ]
+}

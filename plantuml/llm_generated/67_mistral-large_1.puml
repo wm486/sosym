@@ -1,0 +1,40 @@
+@startuml
+' Diagram ID: bank<U+005F>system
+title 67<U+005F>mistral<U+002D>large<U+005F>1.json
+skinparam classAttributeIconSize 0
+hide empty members
+
+' Class ID: bank
+class "Bank" as C1 {
+  {field} +name : String
+}
+
+' Class ID: customer
+class "Customer" as C2 {
+  {field} +name : String
+  {field} +cId : int
+}
+
+' Class ID: branch
+class "Branch" as C3 {
+  {field} +location : int
+  {field} +address : String
+}
+
+' Class ID: account
+class "Account" as C4 {
+  {field} +number : int
+  {field} +balance : double
+  {field} +overdrawn : boolean
+}
+
+' Relationship ID: bank<U+005F>to<U+005F>branch
+C1 "1" o--> C3 : branches
+' Relationship ID: bank<U+005F>to<U+005F>customer
+C1 "1" --> C2 : customers
+' Relationship ID: customer<U+005F>to<U+005F>account
+C2 "1" --> C4 : accounts
+' Relationship ID: branch<U+005F>to<U+005F>account
+C3 "1" --> C4 : hosted
+
+@enduml

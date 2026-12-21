@@ -1,0 +1,40 @@
+@startuml
+' Diagram ID: model<U+002D>1
+title 67<U+005F>gpt<U+002D>5<U+005F>2.json
+skinparam classAttributeIconSize 0
+hide empty members
+
+' Class ID: cls<U+002D>bank
+class "Bank" as C1 {
+  {field} name : String
+}
+
+' Class ID: cls<U+002D>branch
+class "BankBranch" as C2 {
+  {field} sortcode : int
+  {field} address : String
+}
+
+' Class ID: cls<U+002D>customer
+class "Customer" as C3 {
+  {field} name : String
+  {field} cId : int
+}
+
+' Class ID: cls<U+002D>account
+class "Account" as C4 {
+  {field} number : int
+  {field} balance : double
+  {field} overdrawn : boolean
+}
+
+' Relationship ID: rel<U+002D>bank<U+002D>branches
+C1 "1" -- "<U+002A>" C2 : branches
+' Relationship ID: rel<U+002D>bank<U+002D>customers
+C1 "1" -- "<U+002A>" C3 : customers
+' Relationship ID: rel<U+002D>branch<U+002D>accounts
+C2 "1" -- "<U+002A>" C4 : hosted
+' Relationship ID: rel<U+002D>customer<U+002D>account
+C3 "1..<U+002A>" -- "<U+002A>" C4 : owners
+
+@enduml

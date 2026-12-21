@@ -1,0 +1,27 @@
+@startuml
+' Diagram ID: model<U+002D>1
+title 15<U+005F>gpt<U+002D>5<U+005F>3.json
+skinparam classAttributeIconSize 0
+hide empty members
+
+' Class ID: class<U+002D>Component
+class "Component" as C1 {
+  {field} -attrA
+}
+
+' Class ID: class<U+002D>ConcreteComponent
+class "ConcreteComponent" as C2 {
+  {field} -attB
+}
+
+' Class ID: class<U+002D>Decorator
+class "Decorator" as C3 {
+  {field} -component
+}
+
+' Relationship ID: rel<U+002D>1
+C2 --|> C1
+' Relationship ID: rel<U+002D>2
+C3 --|> C1
+
+@enduml

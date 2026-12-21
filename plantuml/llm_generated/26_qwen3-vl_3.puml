@@ -1,0 +1,22 @@
+@startuml
+' Diagram ID: diagram<U+005F>001
+title 26<U+005F>qwen3<U+002D>vl<U+005F>3.json
+skinparam classAttributeIconSize 0
+hide empty members
+
+' Class ID: class<U+005F>state
+class "State" as C1 {
+  {field} +name : String
+}
+
+' Class ID: class<U+005F>transition
+class "Transition" as C2 {
+  {field} +trigger : String
+}
+
+' Relationship ID: rel<U+005F>1
+C2 -- "1" C1 : Source
+' Relationship ID: rel<U+005F>2
+C2 -- "1" C1 : outgoing
+
+@enduml

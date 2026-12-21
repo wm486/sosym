@@ -1,0 +1,125 @@
+{
+  "id": "model-1",
+  "name": "Unnamed System",
+  "classes": [
+    {
+      "id": "cls-Order",
+      "name": "Order",
+      "type": "class",
+      "attributes": [
+        {
+          "name": "date"
+        },
+        {
+          "name": "prepaid"
+        },
+        {
+          "name": "number"
+        },
+        {
+          "name": "price"
+        }
+      ],
+      "methods": []
+    },
+    {
+      "id": "cls-Customer",
+      "name": "Customer",
+      "type": "class",
+      "attributes": [
+        {
+          "name": "name"
+        },
+        {
+          "name": "address"
+        },
+        {
+          "name": "ratings"
+        }
+      ],
+      "methods": []
+    },
+    {
+      "id": "cls-OrderLine",
+      "name": "Order Line",
+      "type": "class",
+      "attributes": [
+        {
+          "name": "product"
+        },
+        {
+          "name": "price"
+        },
+        {
+          "name": "quantity"
+        }
+      ],
+      "methods": []
+    },
+    {
+      "id": "cls-Corporate",
+      "name": "Corporate",
+      "type": "class",
+      "attributes": [
+        {
+          "name": "name"
+        },
+        {
+          "name": "rating"
+        },
+        {
+          "name": "limit"
+        }
+      ],
+      "methods": []
+    },
+    {
+      "id": "cls-Personal",
+      "name": "Personal",
+      "type": "class",
+      "attributes": [
+        {
+          "name": "id"
+        },
+        {
+          "name": "contact"
+        }
+      ],
+      "methods": []
+    }
+  ],
+  "relationships": [
+    {
+      "id": "rel-1",
+      "type": "association",
+      "direction": "none",
+      "source": "Order",
+      "target": "Customer",
+      "source_cardinality": "n",
+      "target_cardinality": "1"
+    },
+    {
+      "id": "rel-2",
+      "type": "association",
+      "direction": "none",
+      "source": "Order",
+      "target": "Order Line",
+      "source_cardinality": "1",
+      "target_cardinality": "n"
+    },
+    {
+      "id": "rel-3",
+      "type": "inheritance",
+      "direction": "sourceToTarget",
+      "source": "Corporate",
+      "target": "Customer"
+    },
+    {
+      "id": "rel-4",
+      "type": "inheritance",
+      "direction": "sourceToTarget",
+      "source": "Personal",
+      "target": "Customer"
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+@startuml
+' Diagram ID: model<U+005F>01
+title 23<U+005F>gemma<U+002D>4<U+005F>2.json
+skinparam classAttributeIconSize 0
+hide empty members
+
+' Class ID: class<U+005F>person
+class "Person" as C1 {
+  {field} +name : String
+  {field} +age : double
+}
+
+' Relationship ID: rel<U+005F>person<U+005F>self
+C1 -- C1 : parents<U+002F>children
+
+@enduml

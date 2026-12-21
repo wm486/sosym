@@ -1,0 +1,52 @@
+{
+  "id": "model_01",
+  "name": "Person System",
+  "classes": [
+    {
+      "id": "class_01",
+      "name": "Person",
+      "type": "class",
+      "stereotype": "none",
+      "attributes": [],
+      "methods": []
+    },
+    {
+      "id": "class_02",
+      "name": "Citizen",
+      "type": "class",
+      "stereotype": "none",
+      "attributes": [],
+      "methods": []
+    },
+    {
+      "id": "class_03",
+      "name": "Foreigner",
+      "type": "class",
+      "stereotype": "none",
+      "attributes": [],
+      "methods": []
+    }
+  ],
+  "relationships": [
+    {
+      "id": "rel_01",
+      "name": "none",
+      "type": "inheritance",
+      "direction": "sourceToTarget",
+      "source": "Citizen",
+      "target": "Person",
+      "source_cardinality": "none",
+      "target_cardinality": "none"
+    },
+    {
+      "id": "rel_02",
+      "name": "none",
+      "type": "inheritance",
+      "direction": "sourceToTarget",
+      "source": "Foreigner",
+      "target": "Person",
+      "source_cardinality": "none",
+      "target_cardinality": "none"
+    }
+  ]
+}

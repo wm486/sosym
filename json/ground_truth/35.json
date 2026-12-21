@@ -1,0 +1,86 @@
+{
+  "id": "model-1",
+  "name": "",
+  "classes": [
+    {
+      "id": "class-1",
+      "name": "Investor",
+      "type": "class",
+      "attributes": [
+        {
+          "name": "name",
+          "type": "String"
+        }
+      ],
+      "methods": []
+    },
+    {
+      "id": "class-2",
+      "name": "Investment",
+      "type": "class",
+      "attributes": [
+        {
+          "name": "price",
+          "type": "double"
+        },
+        {
+          "name": "term",
+          "type": "double"
+        }
+      ],
+      "methods": []
+    },
+    {
+      "id": "class-3",
+      "name": "Equity",
+      "type": "class",
+      "attributes": [
+        {
+          "name": "symbol",
+          "type": "String"
+        }
+      ],
+      "methods": []
+    },
+    {
+      "id": "class-4",
+      "name": "Bond",
+      "type": "class",
+      "attributes": [
+        {
+          "name": "issuer",
+          "type": "String"
+        }
+      ],
+      "methods": []
+    }
+  ],
+  "relationships": [
+    {
+      "id": "rel-1",
+      "name": "investment",
+      "type": "association",
+      "direction": "none",
+      "source": "Investor",
+      "target": "Investment",
+      "source_cardinality": "*",
+      "target_cardinality": "*"
+    },
+    {
+      "id": "rel-2",
+      "name": "none",
+      "type": "inheritance",
+      "direction": "sourceToTarget",
+      "source": "Equity",
+      "target": "Investment"
+    },
+    {
+      "id": "rel-3",
+      "name": "none",
+      "type": "inheritance",
+      "direction": "sourceToTarget",
+      "source": "Bond",
+      "target": "Investment"
+    }
+  ]
+}

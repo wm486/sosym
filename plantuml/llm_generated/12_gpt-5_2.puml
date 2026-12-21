@@ -1,0 +1,33 @@
+@startuml
+' Diagram ID: model<U+002D>1
+title 12<U+005F>gpt<U+002D>5<U+005F>2.json
+skinparam classAttributeIconSize 0
+hide empty members
+
+' Class ID: class<U+002D>1
+class "LibMaterial" as C1 {
+  {field} -id : string
+  {field} -available : boolean
+  {field} -author : string
+}
+
+' Class ID: class<U+002D>2
+class "Text" as C2 {
+}
+
+' Class ID: class<U+002D>3
+class "Audio" as C3 {
+}
+
+' Class ID: class<U+002D>4
+class "Video" as C4 {
+}
+
+' Relationship ID: rel<U+002D>1
+C2 --|> C1
+' Relationship ID: rel<U+002D>2
+C3 --|> C1
+' Relationship ID: rel<U+002D>3
+C4 --|> C1
+
+@enduml

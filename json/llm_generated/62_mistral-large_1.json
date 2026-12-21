@@ -1,0 +1,87 @@
+{
+  "id": "board_game_model",
+  "name": "BoardGame",
+  "classes": [
+    {
+      "id": "game",
+      "name": "Game",
+      "type": "class",
+      "stereotype": "none",
+      "attributes": [],
+      "methods": []
+    },
+    {
+      "id": "board",
+      "name": "Board",
+      "type": "class",
+      "stereotype": "none",
+      "attributes": [],
+      "methods": []
+    },
+    {
+      "id": "square",
+      "name": "Square",
+      "type": "class",
+      "stereotype": "none",
+      "attributes": [
+        {
+          "name": "x",
+          "type": "int",
+          "visibility": "package"
+        },
+        {
+          "name": "y",
+          "type": "int",
+          "visibility": "package"
+        }
+      ],
+      "methods": []
+    },
+    {
+      "id": "piece",
+      "name": "Piece",
+      "type": "class",
+      "stereotype": "none",
+      "attributes": [
+        {
+          "name": "label",
+          "type": "String",
+          "visibility": "package"
+        }
+      ],
+      "methods": []
+    }
+  ],
+  "relationships": [
+    {
+      "id": "game_to_board",
+      "name": "none",
+      "type": "association",
+      "direction": "sourceToTarget",
+      "source": "Game",
+      "target": "Board",
+      "source_cardinality": "1",
+      "target_cardinality": "1"
+    },
+    {
+      "id": "board_to_squares",
+      "name": "squares",
+      "type": "aggregation",
+      "direction": "sourceToTarget",
+      "source": "Board",
+      "target": "Square",
+      "source_cardinality": "1",
+      "target_cardinality": ""
+    },
+    {
+      "id": "piece_to_square",
+      "name": "none",
+      "type": "association",
+      "direction": "sourceToTarget",
+      "source": "Piece",
+      "target": "Square",
+      "source_cardinality": "0..1",
+      "target_cardinality": "0..1"
+    }
+  ]
+}

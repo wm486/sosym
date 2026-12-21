@@ -1,0 +1,38 @@
+@startuml
+' Diagram ID: model<U+002D>1
+title 29.json
+skinparam classAttributeIconSize 0
+hide empty members
+
+' Class ID: c1
+class "Interaction" as C1 {
+  {field} processId : String
+}
+
+' Class ID: c2
+class "LifeLine" as C2 {
+  {field} terminates : boolean
+}
+
+' Class ID: c3
+class "Object" as C3 {
+  {field} name : String
+  {field} class : String
+}
+
+' Class ID: c4
+class "Message" as C4 {
+  {field} operation : String
+  {field} sequenceNumber : String
+}
+
+' Relationship ID: r1
+C1 "1" -- "<U+002A>" C2 : instances
+' Relationship ID: r2
+C2 "0..1" -- "1" C3 : object
+' Relationship ID: r3
+C4 "<U+002A>" -- "1" C2 : from
+' Relationship ID: r4
+C4 "<U+002A>" -- "1" C2 : to
+
+@enduml

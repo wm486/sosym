@@ -1,0 +1,97 @@
+{
+  "id": "system_01",
+  "name": "Student Course Management",
+  "classes": [
+    {
+      "id": "cls_student",
+      "name": "Student",
+      "type": "class",
+      "stereotype": "none",
+      "attributes": [
+        {
+          "name": "id",
+          "type": "String",
+          "visibility": "public"
+        },
+        {
+          "name": "name",
+          "type": "String",
+          "visibility": "public"
+        },
+        {
+          "name": "year",
+          "type": "int",
+          "visibility": "public"
+        }
+      ],
+      "methods": []
+    },
+    {
+      "id": "cls_course",
+      "name": "Course",
+      "type": "class",
+      "stereotype": "none",
+      "attributes": [
+        {
+          "name": "code",
+          "type": "String",
+          "visibility": "public"
+        },
+        {
+          "name": "credits",
+          "type": "int",
+          "visibility": "public"
+        }
+      ],
+      "methods": []
+    },
+    {
+      "id": "cls_bscstudent",
+      "name": "BScStudent",
+      "type": "class",
+      "stereotype": "none",
+      "attributes": [],
+      "methods": []
+    },
+    {
+      "id": "cls_mscstudent",
+      "name": "MScStudent",
+      "type": "class",
+      "stereotype": "none",
+      "attributes": [],
+      "methods": []
+    }
+  ],
+  "relationships": [
+    {
+      "id": "rel_01",
+      "name": "attends",
+      "type": "association",
+      "direction": "none",
+      "source": "Student",
+      "target": "Course",
+      "source_cardinality": "",
+      "target_cardinality": ""
+    },
+    {
+      "id": "rel_02",
+      "name": "none",
+      "type": "inheritance",
+      "direction": "sourceToTarget",
+      "source": "BScStudent",
+      "target": "Student",
+      "source_cardinality": "none",
+      "target_cardinality": "none"
+    },
+    {
+      "id": "rel_03",
+      "name": "none",
+      "type": "inheritance",
+      "direction": "sourceToTarget",
+      "source": "MScStudent",
+      "target": "Student",
+      "source_cardinality": "none",
+      "target_cardinality": "none"
+    }
+  ]
+}

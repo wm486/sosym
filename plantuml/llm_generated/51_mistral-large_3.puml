@@ -1,0 +1,53 @@
+@startuml
+' Diagram ID: order<U+005F>payment<U+005F>model
+title 51<U+005F>mistral<U+002D>large<U+005F>3.json
+skinparam classAttributeIconSize 0
+hide empty members
+
+' Class ID: customer
+class "Customer" as C1 {
+  {field} +name : string
+  {field} +address : string
+}
+
+' Class ID: order
+class "Order" as C2 {
+  {field} +date : date
+  {field} +status : string
+}
+
+' Class ID: payment
+class "Payment" as C3 {
+  {field} +amount : double
+}
+
+' Class ID: credit
+class "Credit" as C4 {
+  {field} +number : string
+  {field} +type : string
+  {field} +expDate : date
+}
+
+' Class ID: cash
+class "Cash" as C5 {
+  {field} +coshtender : double
+}
+
+' Class ID: check
+class "Check" as C6 {
+  {field} +name : string
+  {field} +bank : string
+}
+
+' Relationship ID: rel1
+C1 "1" -- C2
+' Relationship ID: rel2
+C2 "1" -- C3
+' Relationship ID: rel3
+C4 --|> C3
+' Relationship ID: rel4
+C5 --|> C3
+' Relationship ID: rel5
+C6 --|> C3
+
+@enduml

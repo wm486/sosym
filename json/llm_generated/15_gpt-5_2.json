@@ -1,0 +1,65 @@
+{
+  "id": "model-1",
+  "name": "UnnamedSystem",
+  "classes": [
+    {
+      "id": "class-1",
+      "name": "Component",
+      "type": "class",
+      "stereotype": "none",
+      "attributes": [
+        {
+          "name": "attr A",
+          "visibility": "private"
+        }
+      ],
+      "methods": []
+    },
+    {
+      "id": "class-2",
+      "name": "ConcreteComponent",
+      "type": "class",
+      "stereotype": "none",
+      "attributes": [
+        {
+          "name": "att B",
+          "visibility": "private"
+        }
+      ],
+      "methods": []
+    },
+    {
+      "id": "class-3",
+      "name": "Decorator",
+      "type": "class",
+      "stereotype": "none",
+      "attributes": [
+        {
+          "name": "component",
+          "visibility": "private"
+        }
+      ],
+      "methods": []
+    }
+  ],
+  "relationships": [
+    {
+      "id": "rel-1",
+      "name": "none",
+      "type": "inheritance",
+      "direction": "sourceToTarget",
+      "source": "ConcreteComponent",
+      "target": "Component",
+      "source_cardinality": "none",
+      "target_cardinality": "none"
+    },
+    {
+      "id": "rel-2",
+      "name": "none",
+      "type": "inheritance",
+      "direction": "sourceToTarget",
+      "source": "Decorator",
+      "target": "Component"
+    }
+  ]
+}

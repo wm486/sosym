@@ -1,0 +1,154 @@
+{
+  "id": "university_seminar_system_001",
+  "name": "University Seminar System",
+  "classes": [
+    {
+      "id": "class_student",
+      "name": "Student",
+      "type": "class",
+      "stereotype": "none",
+      "attributes": [
+        {
+          "name": "name",
+          "type": "",
+          "visibility": ""
+        },
+        {
+          "name": "address",
+          "type": "",
+          "visibility": ""
+        },
+        {
+          "name": "phone",
+          "type": "",
+          "visibility": ""
+        },
+        {
+          "name": "id",
+          "type": "",
+          "visibility": ""
+        },
+        {
+          "name": "mark",
+          "type": "",
+          "visibility": ""
+        }
+      ],
+      "methods": []
+    },
+    {
+      "id": "class_enrollment",
+      "name": "Enrollment",
+      "type": "class",
+      "stereotype": "none",
+      "attributes": [
+        {
+          "name": "marks",
+          "type": "",
+          "visibility": ""
+        }
+      ],
+      "methods": []
+    },
+    {
+      "id": "class_seminar",
+      "name": "Seminar",
+      "type": "class",
+      "stereotype": "none",
+      "attributes": [
+        {
+          "name": "name",
+          "type": "",
+          "visibility": ""
+        },
+        {
+          "name": "id",
+          "type": "",
+          "visibility": "protected"
+        },
+        {
+          "name": "fees",
+          "type": "",
+          "visibility": ""
+        }
+      ],
+      "methods": []
+    },
+    {
+      "id": "class_professor",
+      "name": "Professor",
+      "type": "class",
+      "stereotype": "none",
+      "attributes": [
+        {
+          "name": "name",
+          "type": "",
+          "visibility": ""
+        },
+        {
+          "name": "address",
+          "type": "",
+          "visibility": ""
+        },
+        {
+          "name": "phone",
+          "type": "",
+          "visibility": ""
+        },
+        {
+          "name": "email",
+          "type": "",
+          "visibility": ""
+        },
+        {
+          "name": "salary",
+          "type": "",
+          "visibility": ""
+        }
+      ],
+      "methods": []
+    }
+  ],
+  "relationships": [
+    {
+      "id": "rel_student_enrollment",
+      "name": "enrolled",
+      "type": "association",
+      "direction": "none",
+      "source": "Student",
+      "target": "Enrollment",
+      "source_cardinality": "1",
+      "target_cardinality": "1.."
+    },
+    {
+      "id": "rel_enrollment_seminar",
+      "name": "in",
+      "type": "association",
+      "direction": "none",
+      "source": "Enrollment",
+      "target": "Seminar",
+      "source_cardinality": "1..",
+      "target_cardinality": "1"
+    },
+    {
+      "id": "rel_student_seminar",
+      "name": "on waiting list",
+      "type": "association",
+      "direction": "none",
+      "source": "Student",
+      "target": "Seminar",
+      "source_cardinality": "0..",
+      "target_cardinality": "0.."
+    },
+    {
+      "id": "rel_seminar_professor",
+      "name": "instructs",
+      "type": "association",
+      "direction": "none",
+      "source": "Seminar",
+      "target": "Professor",
+      "source_cardinality": "0..",
+      "target_cardinality": "0.."
+    }
+  ]
+}

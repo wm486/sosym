@@ -1,0 +1,34 @@
+{
+  "id": "uml_diagram_01",
+  "name": "Product Model",
+  "classes": [
+    {
+      "id": "class_01",
+      "name": "Product",
+      "type": "class",
+      "stereotype": "none",
+      "attributes": [],
+      "methods": []
+    },
+    {
+      "id": "class_02",
+      "name": "ConcreteProduct",
+      "type": "class",
+      "stereotype": "none",
+      "attributes": [],
+      "methods": []
+    }
+  ],
+  "relationships": [
+    {
+      "id": "rel_01",
+      "name": "none",
+      "type": "inheritance",
+      "direction": "sourceToTarget",
+      "source": "ConcreteProduct",
+      "target": "Product",
+      "source_cardinality": "none",
+      "target_cardinality": "none"
+    }
+  ]
+}

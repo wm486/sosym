@@ -1,0 +1,49 @@
+{
+  "id": "model-1",
+  "name": "",
+  "classes": [
+    {
+      "id": "class-Box",
+      "name": "Box",
+      "type": "class",
+      "attributes": [
+        {
+          "name": "box maximum weight"
+        }
+      ],
+      "methods": []
+    },
+    {
+      "id": "bmw",
+      "name": "Box Maximum Weight",
+      "type": "class",
+      "attributes": [],
+      "methods": []
+    },
+    {
+      "id": "class-Item",
+      "name": "Item",
+      "type": "class",
+      "attributes": [],
+      "methods": []
+    }
+  ],
+  "relationships": [
+    {
+      "id": "rel-Box-Item",
+      "type": "association",
+      "direction": "none",
+      "source": "Box Maximum Weight",
+      "target": "Item",
+      "source_cardinality": "1",
+      "target_cardinality": "*"
+    },
+    {
+      "id": "mgw-b",
+      "type": "inheritance",
+      "direction": "sourceToTarget",
+      "source": "Box Maximum Weight",
+      "target": "Box"
+    }
+  ]
+}

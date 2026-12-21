@@ -1,0 +1,89 @@
+{
+  "id": "security_system_diagram",
+  "name": "SecuritySystem",
+  "classes": [
+    {
+      "id": "security_system",
+      "name": "SecuritySystem",
+      "type": "class",
+      "stereotype": "none",
+      "attributes": [
+        {
+          "name": "location",
+          "type": "String",
+          "visibility": "package"
+        }
+      ],
+      "methods": []
+    },
+    {
+      "id": "monitor",
+      "name": "Monitor",
+      "type": "class",
+      "stereotype": "none",
+      "attributes": [
+        {
+          "name": "location",
+          "type": "int",
+          "visibility": "package"
+        },
+        {
+          "name": "mode",
+          "type": "int",
+          "visibility": "package"
+        }
+      ],
+      "methods": []
+    },
+    {
+      "id": "alarm",
+      "name": "Alarm",
+      "type": "class",
+      "stereotype": "none",
+      "attributes": [
+        {
+          "name": "on",
+          "type": "Boolean",
+          "visibility": "package"
+        }
+      ],
+      "methods": []
+    },
+    {
+      "id": "controller",
+      "name": "Controller",
+      "type": "class",
+      "stereotype": "none",
+      "attributes": [
+        {
+          "name": "active",
+          "type": "Boolean",
+          "visibility": "package"
+        }
+      ],
+      "methods": []
+    }
+  ],
+  "relationships": [
+    {
+      "id": "rel1",
+      "name": "monitors",
+      "type": "association",
+      "direction": "sourceToTarget",
+      "source": "SecuritySystem",
+      "target": "Monitor",
+      "source_cardinality": "1",
+      "target_cardinality": ""
+    },
+    {
+      "id": "rel2",
+      "name": "alarms",
+      "type": "aggregation",
+      "direction": "sourceToTarget",
+      "source": "SecuritySystem",
+      "target": "Alarm",
+      "source_cardinality": "1",
+      "target_cardinality": ""
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+@startuml
+' Diagram ID: diagram<U+005F>001
+title 33<U+005F>qwen3<U+002D>vl<U+005F>2.json
+skinparam classAttributeIconSize 0
+hide empty members
+
+' Class ID: class<U+005F>1
+class "Student" as C1 {
+  {field} +id : String
+  {field} +name : String
+  {field} +year : int
+}
+
+' Class ID: class<U+005F>2
+class "Course" as C2 {
+  {field} +code : String
+  {field} +credits : int
+}
+
+' Class ID: class<U+005F>3
+class "BScStudent" as C3 {
+}
+
+' Class ID: class<U+005F>4
+class "MScStudent" as C4 {
+}
+
+' Relationship ID: rel<U+005F>1
+C1 -- C2 : attends
+' Relationship ID: rel<U+005F>2
+C3 --|> C1
+' Relationship ID: rel<U+005F>3
+C4 --|> C1
+
+@enduml

@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<xmi:XMI xmlns:xmi="http://www.omg.org/spec/XMI/20131001" xmlns:uml="http://www.omg.org/spec/UML/20131001" xmlns:StandardProfile="http://www.omg.org/spec/UML/20131001/StandardProfile">
+  <uml:Model xmi:type="uml:Model" xmi:id="_mdc7ad40364331935e1325ddb5c385e89_model" name="13.json">
+    <packagedElement xmi:type="uml:Class" xmi:id="_mdc7ad40364331935e1325ddb5c385e89_class_1" name="Product" />
+    <packagedElement xmi:type="uml:Class" xmi:id="_mdc7ad40364331935e1325ddb5c385e89_class_2" name="Concrete Product">
+      <generalization xmi:type="uml:Generalization" xmi:id="_mdc7ad40364331935e1325ddb5c385e89_inheritance_1" general="_mdc7ad40364331935e1325ddb5c385e89_class_1" />
+    </packagedElement>
+  </uml:Model>
+</xmi:XMI>

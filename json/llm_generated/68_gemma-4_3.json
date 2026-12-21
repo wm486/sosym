@@ -1,0 +1,64 @@
+{
+  "id": "system_01",
+  "name": "Program Structure Model",
+  "classes": [
+    {
+      "id": "class_01",
+      "name": "Program",
+      "type": "class",
+      "stereotype": "none",
+      "attributes": [
+        {
+          "name": "Language",
+          "type": "String",
+          "visibility": "public"
+        }
+      ],
+      "methods": []
+    },
+    {
+      "id": "class_02",
+      "name": "Procedure",
+      "type": "class",
+      "stereotype": "none",
+      "attributes": [
+        {
+          "name": "sequential",
+          "type": "boolean",
+          "visibility": "public"
+        }
+      ],
+      "methods": []
+    },
+    {
+      "id": "class_03",
+      "name": "Statement",
+      "type": "class",
+      "stereotype": "none",
+      "attributes": [],
+      "methods": []
+    }
+  ],
+  "relationships": [
+    {
+      "id": "rel_01",
+      "name": "procedures",
+      "type": "association",
+      "direction": "sourceToTarget",
+      "source": "Program",
+      "target": "Procedure",
+      "source_cardinality": "1",
+      "target_cardinality": ""
+    },
+    {
+      "id": "rel_02",
+      "name": "statement",
+      "type": "association",
+      "direction": "sourceToTarget",
+      "source": "Procedure",
+      "target": "Statement",
+      "source_cardinality": "1",
+      "target_cardinality": ""
+    }
+  ]
+}

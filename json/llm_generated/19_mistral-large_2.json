@@ -1,0 +1,52 @@
+{
+  "id": "uml_diagram_student_hierarchy",
+  "name": "StudentHierarchy",
+  "classes": [
+    {
+      "id": "class_student",
+      "name": "Student",
+      "type": "class",
+      "stereotype": "none",
+      "attributes": [],
+      "methods": []
+    },
+    {
+      "id": "class_bsc_student",
+      "name": "BScStudent",
+      "type": "class",
+      "stereotype": "none",
+      "attributes": [],
+      "methods": []
+    },
+    {
+      "id": "class_msc_student",
+      "name": "MScStudent",
+      "type": "class",
+      "stereotype": "none",
+      "attributes": [],
+      "methods": []
+    }
+  ],
+  "relationships": [
+    {
+      "id": "rel_inheritance_bsc",
+      "name": "none",
+      "type": "inheritance",
+      "direction": "sourceToTarget",
+      "source": "BScStudent",
+      "target": "Student",
+      "source_cardinality": "none",
+      "target_cardinality": "none"
+    },
+    {
+      "id": "rel_inheritance_msc",
+      "name": "none",
+      "type": "inheritance",
+      "direction": "sourceToTarget",
+      "source": "MScStudent",
+      "target": "Student",
+      "source_cardinality": "none",
+      "target_cardinality": "none"
+    }
+  ]
+}

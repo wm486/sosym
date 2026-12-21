@@ -1,0 +1,88 @@
+{
+  "id": "uml_model_001",
+  "name": "Maintenance Agency System",
+  "classes": [
+    {
+      "id": "cls_1",
+      "name": "MaintenanceAgency",
+      "type": "class",
+      "stereotype": "none",
+      "attributes": [],
+      "methods": []
+    },
+    {
+      "id": "cls_2",
+      "name": "House",
+      "type": "class",
+      "stereotype": "none",
+      "attributes": [],
+      "methods": []
+    },
+    {
+      "id": "cls_3",
+      "name": "Tenant",
+      "type": "class",
+      "stereotype": "none",
+      "attributes": [],
+      "methods": []
+    },
+    {
+      "id": "cls_4",
+      "name": "RealEstateAgency",
+      "type": "class",
+      "stereotype": "none",
+      "attributes": [],
+      "methods": []
+    },
+    {
+      "id": "cls_5",
+      "name": "Landlord",
+      "type": "class",
+      "stereotype": "none",
+      "attributes": [],
+      "methods": []
+    }
+  ],
+  "relationships": [
+    {
+      "id": "rel_1",
+      "name": "maintain",
+      "type": "association",
+      "direction": "none",
+      "source": "MaintenanceAgency",
+      "target": "House",
+      "source_cardinality": "0..1",
+      "target_cardinality": ""
+    },
+    {
+      "id": "rel_2",
+      "name": "lease",
+      "type": "association",
+      "direction": "none",
+      "source": "Tenant",
+      "target": "House",
+      "source_cardinality": "0..1",
+      "target_cardinality": ""
+    },
+    {
+      "id": "rel_3",
+      "name": "none",
+      "type": "association",
+      "direction": "none",
+      "source": "House",
+      "target": "RealEstateAgency",
+      "source_cardinality": "",
+      "target_cardinality": ""
+    },
+    {
+      "id": "rel_4",
+      "name": "none",
+      "type": "association",
+      "direction": "none",
+      "source": "House",
+      "target": "Landlord",
+      "source_cardinality": "",
+      "target_cardinality": ""
+    }
+  ]
+}

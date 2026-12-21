@@ -1,0 +1,33 @@
+@startuml
+' Diagram ID: language<U+005F>model
+title 17<U+005F>mistral<U+002D>large<U+005F>1.json
+skinparam classAttributeIconSize 0
+hide empty members
+
+' Class ID: language
+class "Language" as C1 {
+  {field} ~name : String
+  {field} ~numberOfSpeakers : int
+}
+
+' Class ID: ukenglish
+class "UKEnglish" as C2 {
+}
+
+' Class ID: usenglish
+class "USEnglish" as C3 {
+}
+
+' Class ID: french
+class "French" as C4 {
+  {field} ~dialect : String
+}
+
+' Relationship ID: inheritance<U+005F>ukenglish
+C2 --|> C1
+' Relationship ID: inheritance<U+005F>usenglish
+C3 --|> C1
+' Relationship ID: inheritance<U+005F>french
+C4 --|> C1
+
+@enduml

@@ -1,0 +1,88 @@
+@startuml
+' Diagram ID: sketch<U+002D>ecommerce<U+002D>001
+title 38<U+005F>qwen3<U+002D>vl<U+005F>1.json
+skinparam classAttributeIconSize 0
+hide empty members
+
+' Class ID: class<U+002D>web<U+002D>user
+class "Web User" as C1 {
+  {field} ~id : string
+  {field} ~password : string
+  {field} ~state : UserState
+}
+
+' Class ID: class<U+002D>customer
+class "Customer" as C2 {
+  {field} ~id : string
+  {field} ~address : string
+  {field} ~phone : Phone
+  {field} ~email : string
+}
+
+' Class ID: class<U+002D>shopping<U+002D>cart
+class "Shopping Cart" as C3 {
+  {field} ~date : string
+}
+
+' Class ID: class<U+002D>account
+class "Account" as C4 {
+  {field} ~id : string
+  {field} ~address
+  {field} ~isClosed : boolean
+  {field} ~openDate
+  {field} ~closedDate
+}
+
+' Class ID: class<U+002D>payment
+class "Payment" as C5 {
+  {field} ~id : string
+  {field} ~paidDate
+  {field} ~total
+  {field} ~details
+}
+
+' Class ID: class<U+002D>line<U+002D>item
+class "Line Item" as C6 {
+  {field} ~quantity
+  {field} ~price
+}
+
+' Class ID: class<U+002D>order
+class "Order" as C7 {
+  {field} ~number
+  {field} ~date
+  {field} ~shippedDate
+  {field} ~address
+  {field} ~status
+  {field} ~total
+}
+
+' Class ID: class<U+002D>product
+class "Product" as C8 {
+  {field} ~id
+  {field} ~name
+  {field} ~Supplier
+}
+
+' Relationship ID: rel<U+002D>web<U+002D>user<U+002D>customer
+C1 "0..1" -- "1" C2
+' Relationship ID: rel<U+002D>web<U+002D>user<U+002D>shopping<U+002D>cart
+C1 "1" -- "0..1" C3
+' Relationship ID: rel<U+002D>customer<U+002D>account
+C2 "1" -- "1" C4
+' Relationship ID: rel<U+002D>shopping<U+002D>cart<U+002D>account
+C3 "1" -- "1" C4
+' Relationship ID: rel<U+002D>shopping<U+002D>cart<U+002D>line<U+002D>item
+C3 "1" -- C6
+' Relationship ID: rel<U+002D>account<U+002D>payment
+C4 "1" -- "0..1" C5
+' Relationship ID: rel<U+002D>account<U+002D>order
+C4 "1" -- C7
+' Relationship ID: rel<U+002D>order<U+002D>payment
+C7 "1" -- C5
+' Relationship ID: rel<U+002D>order<U+002D>line<U+002D>item
+C7 "1" -- C6
+' Relationship ID: rel<U+002D>line<U+002D>item<U+002D>product
+C6 -- "1" C8
+
+@enduml

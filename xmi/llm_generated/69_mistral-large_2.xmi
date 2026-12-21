@@ -1,0 +1,39 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<xmi:XMI xmlns:xmi="http://www.omg.org/spec/XMI/20131001" xmlns:uml="http://www.omg.org/spec/UML/20131001" xmlns:StandardProfile="http://www.omg.org/spec/UML/20131001/StandardProfile">
+  <uml:Model xmi:type="uml:Model" xmi:id="_m9ab56a5cda3daa76a0086b001523437a_model" name="69_mistral-large_2.json">
+    <packagedElement xmi:type="uml:Class" xmi:id="_m9ab56a5cda3daa76a0086b001523437a_class_1" name="SecuritySystem">
+      <ownedAttribute xmi:type="uml:Property" xmi:id="_m9ab56a5cda3daa76a0086b001523437a_class_1_attribute_1" name="location" visibility="package" type="_m9ab56a5cda3daa76a0086b001523437a_type_1" />
+      <ownedAttribute xmi:type="uml:Property" xmi:id="_m9ab56a5cda3daa76a0086b001523437a_association_1_target_end" visibility="private" type="_m9ab56a5cda3daa76a0086b001523437a_class_2" association="_m9ab56a5cda3daa76a0086b001523437a_association_1" aggregation="none" />
+      <ownedAttribute xmi:type="uml:Property" xmi:id="_m9ab56a5cda3daa76a0086b001523437a_aggregation_2_target_end" visibility="private" type="_m9ab56a5cda3daa76a0086b001523437a_class_3" association="_m9ab56a5cda3daa76a0086b001523437a_aggregation_2" aggregation="shared" />
+    </packagedElement>
+    <packagedElement xmi:type="uml:Class" xmi:id="_m9ab56a5cda3daa76a0086b001523437a_class_2" name="Monitor">
+      <ownedAttribute xmi:type="uml:Property" xmi:id="_m9ab56a5cda3daa76a0086b001523437a_class_2_attribute_1" name="location" visibility="package" type="_m9ab56a5cda3daa76a0086b001523437a_type_2" />
+      <ownedAttribute xmi:type="uml:Property" xmi:id="_m9ab56a5cda3daa76a0086b001523437a_class_2_attribute_2" name="mode" visibility="package" type="_m9ab56a5cda3daa76a0086b001523437a_type_2" />
+    </packagedElement>
+    <packagedElement xmi:type="uml:Class" xmi:id="_m9ab56a5cda3daa76a0086b001523437a_class_3" name="Alarm">
+      <ownedAttribute xmi:type="uml:Property" xmi:id="_m9ab56a5cda3daa76a0086b001523437a_class_3_attribute_1" name="on" visibility="package" type="_m9ab56a5cda3daa76a0086b001523437a_type_3" />
+    </packagedElement>
+    <packagedElement xmi:type="uml:Class" xmi:id="_m9ab56a5cda3daa76a0086b001523437a_class_4" name="Controller">
+      <ownedAttribute xmi:type="uml:Property" xmi:id="_m9ab56a5cda3daa76a0086b001523437a_class_4_attribute_1" name="active" visibility="package" type="_m9ab56a5cda3daa76a0086b001523437a_type_3" />
+    </packagedElement>
+    <packagedElement xmi:type="uml:PrimitiveType" xmi:id="_m9ab56a5cda3daa76a0086b001523437a_type_1" name="String" />
+    <packagedElement xmi:type="uml:PrimitiveType" xmi:id="_m9ab56a5cda3daa76a0086b001523437a_type_2" name="Integer" />
+    <packagedElement xmi:type="uml:PrimitiveType" xmi:id="_m9ab56a5cda3daa76a0086b001523437a_type_3" name="Boolean" />
+    <packagedElement xmi:type="uml:Association" xmi:id="_m9ab56a5cda3daa76a0086b001523437a_association_1" name="monitors">
+      <memberEnd xmi:idref="_m9ab56a5cda3daa76a0086b001523437a_association_1_target_end" />
+      <memberEnd xmi:idref="_m9ab56a5cda3daa76a0086b001523437a_association_1_source_end" />
+      <ownedEnd xmi:type="uml:Property" xmi:id="_m9ab56a5cda3daa76a0086b001523437a_association_1_source_end" visibility="private" type="_m9ab56a5cda3daa76a0086b001523437a_class_1" association="_m9ab56a5cda3daa76a0086b001523437a_association_1" aggregation="none">
+        <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_m9ab56a5cda3daa76a0086b001523437a_association_1_source_end_lower" value="1" />
+        <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_m9ab56a5cda3daa76a0086b001523437a_association_1_source_end_upper" value="1" />
+      </ownedEnd>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Association" xmi:id="_m9ab56a5cda3daa76a0086b001523437a_aggregation_2" name="alarms">
+      <memberEnd xmi:idref="_m9ab56a5cda3daa76a0086b001523437a_aggregation_2_target_end" />
+      <memberEnd xmi:idref="_m9ab56a5cda3daa76a0086b001523437a_aggregation_2_source_end" />
+      <ownedEnd xmi:type="uml:Property" xmi:id="_m9ab56a5cda3daa76a0086b001523437a_aggregation_2_source_end" visibility="private" type="_m9ab56a5cda3daa76a0086b001523437a_class_1" association="_m9ab56a5cda3daa76a0086b001523437a_aggregation_2" aggregation="none">
+        <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_m9ab56a5cda3daa76a0086b001523437a_aggregation_2_source_end_lower" value="1" />
+        <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_m9ab56a5cda3daa76a0086b001523437a_aggregation_2_source_end_upper" value="1" />
+      </ownedEnd>
+    </packagedElement>
+  </uml:Model>
+</xmi:XMI>

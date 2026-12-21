@@ -1,0 +1,60 @@
+@startuml
+' Diagram ID: system<U+005F>01
+title 56<U+005F>gemma<U+002D>4<U+005F>2.json
+skinparam classAttributeIconSize 0
+hide empty members
+
+' Class ID: class<U+005F>order
+class "Order" as C1 {
+  {field} dateReceived
+  {field} isPrepaid
+  {field} number
+  {field} price
+}
+
+' Class ID: class<U+005F>customer
+class "Customer" as C2 {
+  {field} name
+  {field} address
+}
+
+' Class ID: class<U+005F>corporate<U+005F>customer
+class "Corporate Customer" as C3 {
+  {field} contact
+  {field} creditRate
+  {field} creditLimit
+}
+
+' Class ID: class<U+005F>personal<U+005F>customer
+class "Personal Customer" as C4 {
+  {field} Credit Card
+}
+
+' Class ID: class<U+005F>orderline
+class "OrderLine" as C5 {
+  {field} quantity
+  {field} price
+}
+
+' Class ID: class<U+005F>product
+class "Product" as C6 {
+}
+
+' Class ID: class<U+005F>employee
+class "Employee" as C7 {
+}
+
+' Relationship ID: rel<U+005F>order<U+005F>customer
+C1 -- "1" C2
+' Relationship ID: rel<U+005F>corp<U+005F>cust<U+005F>customer
+C3 --|> C2
+' Relationship ID: rel<U+005F>pers<U+005F>cust<U+005F>customer
+C4 --|> C2
+' Relationship ID: rel<U+005F>order<U+005F>orderline
+C1 "1" -- C5
+' Relationship ID: rel<U+005F>orderline<U+005F>product
+C5 -- "1" C6
+' Relationship ID: rel<U+005F>corp<U+005F>cust<U+005F>employee
+C3 -- "0..1" C7
+
+@enduml

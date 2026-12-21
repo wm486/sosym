@@ -1,0 +1,125 @@
+{
+  "id": "model-1",
+  "name": "",
+  "classes": [
+    {
+      "id": "cls-1",
+      "name": "Order",
+      "type": "class",
+      "attributes": [
+        {
+          "name": "date"
+        },
+        {
+          "name": "prepaid"
+        },
+        {
+          "name": "number"
+        },
+        {
+          "name": "price"
+        }
+      ],
+      "methods": []
+    },
+    {
+      "id": "cls-2",
+      "name": "Customer",
+      "type": "class",
+      "attributes": [
+        {
+          "name": "name"
+        },
+        {
+          "name": "address"
+        },
+        {
+          "name": "ratings"
+        }
+      ],
+      "methods": []
+    },
+    {
+      "id": "cls-3",
+      "name": "OrderLine",
+      "type": "class",
+      "attributes": [
+        {
+          "name": "product"
+        },
+        {
+          "name": "price"
+        },
+        {
+          "name": "quantity"
+        }
+      ],
+      "methods": []
+    },
+    {
+      "id": "cls-4",
+      "name": "Corporate",
+      "type": "class",
+      "attributes": [
+        {
+          "name": "name"
+        },
+        {
+          "name": "rating"
+        },
+        {
+          "name": "limit"
+        }
+      ],
+      "methods": []
+    },
+    {
+      "id": "cls-5",
+      "name": "Personal",
+      "type": "class",
+      "attributes": [
+        {
+          "name": "id"
+        },
+        {
+          "name": "contact"
+        }
+      ],
+      "methods": []
+    }
+  ],
+  "relationships": [
+    {
+      "id": "rel-1",
+      "type": "association",
+      "direction": "none",
+      "source": "Order",
+      "target": "Customer",
+      "source_cardinality": "n",
+      "target_cardinality": "1"
+    },
+    {
+      "id": "rel-2",
+      "type": "association",
+      "direction": "none",
+      "source": "Order",
+      "target": "OrderLine",
+      "source_cardinality": "1",
+      "target_cardinality": "n"
+    },
+    {
+      "id": "rel-3",
+      "type": "inheritance",
+      "direction": "sourceToTarget",
+      "source": "Corporate",
+      "target": "Customer"
+    },
+    {
+      "id": "rel-4",
+      "type": "inheritance",
+      "direction": "sourceToTarget",
+      "source": "Personal",
+      "target": "Customer"
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "id": "model-1",
+  "name": "",
+  "classes": [
+    {
+      "id": "class-Box",
+      "name": "Box",
+      "type": "class",
+      "attributes": [
+        {
+          "name": "maximumWeight"
+        }
+      ],
+      "methods": []
+    },
+    {
+      "id": "class-Item",
+      "name": "Item",
+      "type": "class",
+      "attributes": [],
+      "methods": []
+    }
+  ],
+  "relationships": [
+    {
+      "id": "rel-Box-Item",
+      "type": "association",
+      "direction": "none",
+      "source": "Box",
+      "target": "Item",
+      "source_cardinality": "1",
+      "target_cardinality": "*"
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+@startuml
+' Diagram ID: uml<U+005F>sketch<U+005F>001
+title 41<U+005F>qwen3<U+002D>vl<U+005F>2.json
+skinparam classAttributeIconSize 0
+hide empty members
+
+' Class ID: class<U+005F>paperback
+class "Paperback" as C1 {
+  {field} ~id : int
+}
+
+' Class ID: class<U+005F>publication
+class "Publication" as C2 {
+  {field} ~title : string
+}
+
+' Class ID: class<U+005F>hardcover
+class "Hardcover" as C3 {
+  {field} ~id : int
+}
+
+' Class ID: class<U+005F>compilation<U+005F>left
+' Class ID: class<U+005F>compilation<U+005F>right
+class "Compilation" as C4 {
+  {field} ~id : int
+  {field} ~pages : int
+}
+
+' Class ID: class<U+005F>sweeping<U+005F>left
+' Class ID: class<U+005F>sweeping<U+005F>right
+class "Sweeping" as C5 {
+  {field} ~id : int
+  {field} ~pages : int
+}
+
+' Relationship ID: rel<U+005F>paperback<U+005F>pub
+C1 -- C2
+' Relationship ID: rel<U+005F>pub<U+005F>hardcover
+C2 "1" -- "n" C3
+' Relationship ID: rel<U+005F>compilation<U+005F>left<U+005F>paperback
+C4 --|> C1
+' Relationship ID: rel<U+005F>sweeping<U+005F>left<U+005F>paperback
+C5 --|> C1
+' Relationship ID: rel<U+005F>compilation<U+005F>right<U+005F>hardcover
+C4 --|> C3
+' Relationship ID: rel<U+005F>sweeping<U+005F>right<U+005F>hardcover
+C5 --|> C3
+
+@enduml

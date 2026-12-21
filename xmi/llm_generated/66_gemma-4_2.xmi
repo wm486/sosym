@@ -1,0 +1,45 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<xmi:XMI xmlns:xmi="http://www.omg.org/spec/XMI/20131001" xmlns:uml="http://www.omg.org/spec/UML/20131001" xmlns:StandardProfile="http://www.omg.org/spec/UML/20131001/StandardProfile">
+  <uml:Model xmi:type="uml:Model" xmi:id="_m2fa130b43d03ebd21025baac656598c7_model" name="66_gemma-4_2.json">
+    <packagedElement xmi:type="uml:Class" xmi:id="_m2fa130b43d03ebd21025baac656598c7_class_1" name="Church">
+      <ownedAttribute xmi:type="uml:Property" xmi:id="_m2fa130b43d03ebd21025baac656598c7_class_1_attribute_1" name="denomination" visibility="public" type="_m2fa130b43d03ebd21025baac656598c7_type_1" />
+      <ownedAttribute xmi:type="uml:Property" xmi:id="_m2fa130b43d03ebd21025baac656598c7_association_1_target_end" visibility="private" type="_m2fa130b43d03ebd21025baac656598c7_class_2" association="_m2fa130b43d03ebd21025baac656598c7_association_1" aggregation="none">
+        <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_m2fa130b43d03ebd21025baac656598c7_association_1_target_end_lower" value="1" />
+        <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_m2fa130b43d03ebd21025baac656598c7_association_1_target_end_upper" value="1" />
+      </ownedAttribute>
+      <ownedAttribute xmi:type="uml:Property" xmi:id="_m2fa130b43d03ebd21025baac656598c7_association_2_target_end" visibility="private" type="_m2fa130b43d03ebd21025baac656598c7_class_4" association="_m2fa130b43d03ebd21025baac656598c7_association_2" aggregation="none">
+        <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_m2fa130b43d03ebd21025baac656598c7_association_2_target_end_lower" value="1" />
+        <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_m2fa130b43d03ebd21025baac656598c7_association_2_target_end_upper" value="1" />
+      </ownedAttribute>
+      <ownedAttribute xmi:type="uml:Property" xmi:id="_m2fa130b43d03ebd21025baac656598c7_association_3_target_end" visibility="private" type="_m2fa130b43d03ebd21025baac656598c7_class_3" association="_m2fa130b43d03ebd21025baac656598c7_association_3" aggregation="none" />
+    </packagedElement>
+    <packagedElement xmi:type="uml:Class" xmi:id="_m2fa130b43d03ebd21025baac656598c7_class_2" name="Nave" />
+    <packagedElement xmi:type="uml:Class" xmi:id="_m2fa130b43d03ebd21025baac656598c7_class_3" name="Aisle" />
+    <packagedElement xmi:type="uml:Class" xmi:id="_m2fa130b43d03ebd21025baac656598c7_class_4" name="Chair" />
+    <packagedElement xmi:type="uml:PrimitiveType" xmi:id="_m2fa130b43d03ebd21025baac656598c7_type_1" name="String" />
+    <packagedElement xmi:type="uml:Association" xmi:id="_m2fa130b43d03ebd21025baac656598c7_association_1">
+      <memberEnd xmi:idref="_m2fa130b43d03ebd21025baac656598c7_association_1_target_end" />
+      <memberEnd xmi:idref="_m2fa130b43d03ebd21025baac656598c7_association_1_source_end" />
+      <ownedEnd xmi:type="uml:Property" xmi:id="_m2fa130b43d03ebd21025baac656598c7_association_1_source_end" visibility="private" type="_m2fa130b43d03ebd21025baac656598c7_class_1" association="_m2fa130b43d03ebd21025baac656598c7_association_1" aggregation="none">
+        <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_m2fa130b43d03ebd21025baac656598c7_association_1_source_end_lower" value="1" />
+        <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_m2fa130b43d03ebd21025baac656598c7_association_1_source_end_upper" value="1" />
+      </ownedEnd>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Association" xmi:id="_m2fa130b43d03ebd21025baac656598c7_association_2">
+      <memberEnd xmi:idref="_m2fa130b43d03ebd21025baac656598c7_association_2_target_end" />
+      <memberEnd xmi:idref="_m2fa130b43d03ebd21025baac656598c7_association_2_source_end" />
+      <ownedEnd xmi:type="uml:Property" xmi:id="_m2fa130b43d03ebd21025baac656598c7_association_2_source_end" visibility="private" type="_m2fa130b43d03ebd21025baac656598c7_class_1" association="_m2fa130b43d03ebd21025baac656598c7_association_2" aggregation="none">
+        <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_m2fa130b43d03ebd21025baac656598c7_association_2_source_end_lower" value="1" />
+        <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_m2fa130b43d03ebd21025baac656598c7_association_2_source_end_upper" value="1" />
+      </ownedEnd>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Association" xmi:id="_m2fa130b43d03ebd21025baac656598c7_association_3" name="aisles">
+      <memberEnd xmi:idref="_m2fa130b43d03ebd21025baac656598c7_association_3_target_end" />
+      <memberEnd xmi:idref="_m2fa130b43d03ebd21025baac656598c7_association_3_source_end" />
+      <ownedEnd xmi:type="uml:Property" xmi:id="_m2fa130b43d03ebd21025baac656598c7_association_3_source_end" visibility="private" type="_m2fa130b43d03ebd21025baac656598c7_class_1" association="_m2fa130b43d03ebd21025baac656598c7_association_3" aggregation="none">
+        <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_m2fa130b43d03ebd21025baac656598c7_association_3_source_end_lower" value="1" />
+        <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_m2fa130b43d03ebd21025baac656598c7_association_3_source_end_upper" value="1" />
+      </ownedEnd>
+    </packagedElement>
+  </uml:Model>
+</xmi:XMI>

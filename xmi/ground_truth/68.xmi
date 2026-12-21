@@ -1,0 +1,39 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<xmi:XMI xmlns:xmi="http://www.omg.org/spec/XMI/20131001" xmlns:uml="http://www.omg.org/spec/UML/20131001" xmlns:StandardProfile="http://www.omg.org/spec/UML/20131001/StandardProfile">
+  <uml:Model xmi:type="uml:Model" xmi:id="_mbc0048bbdc92627ee638eb1f5ed5ad1b_model" name="68.json">
+    <packagedElement xmi:type="uml:Class" xmi:id="_mbc0048bbdc92627ee638eb1f5ed5ad1b_class_1" name="Program">
+      <ownedAttribute xmi:type="uml:Property" xmi:id="_mbc0048bbdc92627ee638eb1f5ed5ad1b_class_1_attribute_1" name="Language" visibility="package" type="_mbc0048bbdc92627ee638eb1f5ed5ad1b_type_1" />
+      <ownedAttribute xmi:type="uml:Property" xmi:id="_mbc0048bbdc92627ee638eb1f5ed5ad1b_association_1_target_end" visibility="private" type="_mbc0048bbdc92627ee638eb1f5ed5ad1b_class_2" association="_mbc0048bbdc92627ee638eb1f5ed5ad1b_association_1" aggregation="none">
+        <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_mbc0048bbdc92627ee638eb1f5ed5ad1b_association_1_target_end_lower" value="0" />
+        <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_mbc0048bbdc92627ee638eb1f5ed5ad1b_association_1_target_end_upper" value="*" />
+      </ownedAttribute>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Class" xmi:id="_mbc0048bbdc92627ee638eb1f5ed5ad1b_class_2" name="Procedure">
+      <ownedAttribute xmi:type="uml:Property" xmi:id="_mbc0048bbdc92627ee638eb1f5ed5ad1b_class_2_attribute_1" name="sequential" visibility="package" type="_mbc0048bbdc92627ee638eb1f5ed5ad1b_type_2" />
+      <ownedAttribute xmi:type="uml:Property" xmi:id="_mbc0048bbdc92627ee638eb1f5ed5ad1b_association_1_source_end" visibility="private" type="_mbc0048bbdc92627ee638eb1f5ed5ad1b_class_1" association="_mbc0048bbdc92627ee638eb1f5ed5ad1b_association_1" aggregation="none">
+        <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_mbc0048bbdc92627ee638eb1f5ed5ad1b_association_1_source_end_lower" value="1" />
+        <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_mbc0048bbdc92627ee638eb1f5ed5ad1b_association_1_source_end_upper" value="1" />
+      </ownedAttribute>
+      <ownedAttribute xmi:type="uml:Property" xmi:id="_mbc0048bbdc92627ee638eb1f5ed5ad1b_association_2_target_end" visibility="private" type="_mbc0048bbdc92627ee638eb1f5ed5ad1b_class_3" association="_mbc0048bbdc92627ee638eb1f5ed5ad1b_association_2" aggregation="none">
+        <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_mbc0048bbdc92627ee638eb1f5ed5ad1b_association_2_target_end_lower" value="0" />
+        <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_mbc0048bbdc92627ee638eb1f5ed5ad1b_association_2_target_end_upper" value="*" />
+      </ownedAttribute>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Class" xmi:id="_mbc0048bbdc92627ee638eb1f5ed5ad1b_class_3" name="Statement">
+      <ownedAttribute xmi:type="uml:Property" xmi:id="_mbc0048bbdc92627ee638eb1f5ed5ad1b_association_2_source_end" visibility="private" type="_mbc0048bbdc92627ee638eb1f5ed5ad1b_class_2" association="_mbc0048bbdc92627ee638eb1f5ed5ad1b_association_2" aggregation="none">
+        <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_mbc0048bbdc92627ee638eb1f5ed5ad1b_association_2_source_end_lower" value="1" />
+        <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_mbc0048bbdc92627ee638eb1f5ed5ad1b_association_2_source_end_upper" value="1" />
+      </ownedAttribute>
+    </packagedElement>
+    <packagedElement xmi:type="uml:PrimitiveType" xmi:id="_mbc0048bbdc92627ee638eb1f5ed5ad1b_type_1" name="String" />
+    <packagedElement xmi:type="uml:PrimitiveType" xmi:id="_mbc0048bbdc92627ee638eb1f5ed5ad1b_type_2" name="Boolean" />
+    <packagedElement xmi:type="uml:Association" xmi:id="_mbc0048bbdc92627ee638eb1f5ed5ad1b_association_1" name="procedures">
+      <memberEnd xmi:idref="_mbc0048bbdc92627ee638eb1f5ed5ad1b_association_1_target_end" />
+      <memberEnd xmi:idref="_mbc0048bbdc92627ee638eb1f5ed5ad1b_association_1_source_end" />
+    </packagedElement>
+    <packagedElement xmi:type="uml:Association" xmi:id="_mbc0048bbdc92627ee638eb1f5ed5ad1b_association_2" name="statement">
+      <memberEnd xmi:idref="_mbc0048bbdc92627ee638eb1f5ed5ad1b_association_2_target_end" />
+      <memberEnd xmi:idref="_mbc0048bbdc92627ee638eb1f5ed5ad1b_association_2_source_end" />
+    </packagedElement>
+  </uml:Model>
+</xmi:XMI>

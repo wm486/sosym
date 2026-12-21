@@ -1,0 +1,46 @@
+@startuml
+' Diagram ID: sketch<U+005F>uml<U+005F>001
+title 47<U+005F>mistral<U+002D>large<U+005F>2.json
+skinparam classAttributeIconSize 0
+hide empty members
+
+' Class ID: user<U+005F>001
+class "User" as C1 {
+  {field} +id : str
+}
+
+' Class ID: role<U+005F>002
+class "Role" as C2 {
+  {field} +name : string
+}
+
+' Class ID: session<U+005F>003
+class "Session" as C3 {
+}
+
+' Class ID: permission<U+005F>004
+class "Permission" as C4 {
+}
+
+' Class ID: object<U+005F>005
+class "Object" as C5 {
+}
+
+' Class ID: operation<U+005F>006
+class "Operation" as C6 {
+}
+
+' Relationship ID: rel<U+005F>001
+C1 -- C3
+' Relationship ID: rel<U+005F>002
+C1 -- C2
+' Relationship ID: rel<U+005F>003
+C2 -- C4
+' Relationship ID: rel<U+005F>004
+C4 -- C5
+' Relationship ID: rel<U+005F>005
+C4 -- C6
+' Relationship ID: rel<U+005F>006
+C3 -- C2
+
+@enduml

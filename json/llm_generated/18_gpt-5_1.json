@@ -1,0 +1,56 @@
+{
+  "id": "model-1",
+  "name": "",
+  "classes": [
+    {
+      "id": "cls-1",
+      "name": "GUILayout",
+      "type": "class",
+      "attributes": [
+        {
+          "name": "width",
+          "type": "double"
+        },
+        {
+          "name": "height",
+          "type": "double"
+        }
+      ],
+      "methods": []
+    },
+    {
+      "id": "cls-2",
+      "name": "Portrait Layout",
+      "type": "class",
+      "attributes": [],
+      "methods": []
+    },
+    {
+      "id": "cls-3",
+      "name": "Landscape Layout",
+      "type": "class",
+      "attributes": [],
+      "methods": []
+    }
+  ],
+  "relationships": [
+    {
+      "id": "rel-1",
+      "name": "none",
+      "type": "inheritance",
+      "direction": "none",
+      "source": "Portrait Layout",
+      "target": "GUILayout",
+      "source_cardinality": "none",
+      "target_cardinality": "none"
+    },
+    {
+      "id": "rel-2",
+      "name": "none",
+      "type": "inheritance",
+      "direction": "none",
+      "source": "Landscape Layout",
+      "target": "GUILayout"
+    }
+  ]
+}

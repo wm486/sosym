@@ -1,0 +1,66 @@
+{
+  "id": "state_transition_model",
+  "name": "StateTransitionModel",
+  "classes": [
+    {
+      "id": "state",
+      "name": "State",
+      "type": "class",
+      "stereotype": "none",
+      "attributes": [
+        {
+          "name": "name",
+          "type": "String",
+          "visibility": "package"
+        }
+      ],
+      "methods": []
+    },
+    {
+      "id": "transition",
+      "name": "Transition",
+      "type": "class",
+      "stereotype": "none",
+      "attributes": [
+        {
+          "name": "trigger",
+          "type": "String",
+          "visibility": "package"
+        }
+      ],
+      "methods": []
+    }
+  ],
+  "relationships": [
+    {
+      "id": "source_state_transition",
+      "name": "source",
+      "type": "association",
+      "direction": "sourceToTarget",
+      "source": "State",
+      "target": "Transition",
+      "source_cardinality": "1",
+      "target_cardinality": ""
+    },
+    {
+      "id": "target_state_transition",
+      "name": "target",
+      "type": "association",
+      "direction": "sourceToTarget",
+      "source": "State",
+      "target": "Transition",
+      "source_cardinality": "1",
+      "target_cardinality": ""
+    },
+    {
+      "id": "ongoing_transitions",
+      "name": "ongoing",
+      "type": "association",
+      "direction": "sourceToTarget",
+      "source": "State",
+      "target": "Transition",
+      "source_cardinality": "1",
+      "target_cardinality": ""
+    }
+  ]
+}

@@ -1,0 +1,46 @@
+@startuml
+' Diagram ID: document<U+005F>model
+title 70<U+005F>mistral<U+002D>large<U+005F>1.json
+skinparam classAttributeIconSize 0
+hide empty members
+
+' Class ID: document
+class "Document" as C1 {
+  {field} +title : String
+  {field} +author : String
+  {field} +url : String
+}
+
+' Class ID: part
+class "Part" as C2 {
+  {field} +name : String
+  {field} +number : String
+}
+
+' Class ID: chapter
+class "Chapter" as C3 {
+  {field} +name : String
+  {field} +number : int
+}
+
+' Class ID: section
+class "Section" as C4 {
+  {field} +title : String
+  {field} +number : String
+}
+
+' Class ID: paragraph
+class "Paragraph" as C5 {
+  {field} +text : String
+}
+
+' Relationship ID: rel1
+C1 "1" o--> C2 : parts
+' Relationship ID: rel2
+C1 "1" o--> C3 : chapters
+' Relationship ID: rel3
+C3 "1" o--> C4 : sections
+' Relationship ID: rel4
+C4 "1" o--> C5 : paragraphs
+
+@enduml

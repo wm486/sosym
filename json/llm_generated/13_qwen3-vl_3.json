@@ -1,0 +1,29 @@
+{
+  "id": "sketch_001",
+  "name": "Product Hierarchy",
+  "classes": [
+    {
+      "id": "class_1",
+      "name": "Product",
+      "type": "class",
+      "attributes": [],
+      "methods": []
+    },
+    {
+      "id": "class_2",
+      "name": "Concrete Product",
+      "type": "class",
+      "attributes": [],
+      "methods": []
+    }
+  ],
+  "relationships": [
+    {
+      "id": "rel_1",
+      "type": "inheritance",
+      "direction": "sourceToTarget",
+      "source": "Concrete Product",
+      "target": "Product"
+    }
+  ]
+}

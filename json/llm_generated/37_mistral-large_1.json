@@ -1,0 +1,96 @@
+{
+  "id": "uml_sketch_001",
+  "name": "SensorSystem",
+  "classes": [
+    {
+      "id": "class_1",
+      "name": "Sensor",
+      "type": "class",
+      "stereotype": "none",
+      "attributes": [
+        {
+          "name": "sensow",
+          "type": "unknown",
+          "visibility": "private"
+        }
+      ],
+      "methods": [
+        {
+          "name": "isOwned",
+          "returnType": "unknown",
+          "visibility": "public",
+          "parameters": []
+        }
+      ]
+    },
+    {
+      "id": "class_2",
+      "name": "TemperatureSensor",
+      "type": "class",
+      "stereotype": "none",
+      "attributes": [],
+      "methods": []
+    },
+    {
+      "id": "class_3",
+      "name": "Owner",
+      "type": "class",
+      "stereotype": "none",
+      "attributes": [
+        {
+          "name": "name",
+          "type": "String",
+          "visibility": "private"
+        }
+      ],
+      "methods": []
+    },
+    {
+      "id": "class_4",
+      "name": "Display",
+      "type": "class",
+      "stereotype": "none",
+      "attributes": [],
+      "methods": [
+        {
+          "name": "show",
+          "returnType": "void",
+          "visibility": "public",
+          "parameters": []
+        }
+      ]
+    }
+  ],
+  "relationships": [
+    {
+      "id": "rel_1",
+      "name": "none",
+      "type": "inheritance",
+      "direction": "sourceToTarget",
+      "source": "TemperatureSensor",
+      "target": "Sensor",
+      "source_cardinality": "none",
+      "target_cardinality": "none"
+    },
+    {
+      "id": "rel_2",
+      "name": "owns",
+      "type": "association",
+      "direction": "sourceToTarget",
+      "source": "Owner",
+      "target": "Sensor",
+      "source_cardinality": "1",
+      "target_cardinality": "1.."
+    },
+    {
+      "id": "rel_3",
+      "name": "none",
+      "type": "dependency",
+      "direction": "sourceToTarget",
+      "source": "Display",
+      "target": "Sensor",
+      "source_cardinality": "none",
+      "target_cardinality": "none"
+    }
+  ]
+}

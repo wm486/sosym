@@ -1,0 +1,18 @@
+@startuml
+' Diagram ID: model<U+002D>001
+title 20<U+005F>gpt<U+002D>5<U+005F>3.json
+skinparam classAttributeIconSize 0
+hide empty members
+
+' Class ID: c1
+class "GP" as C1 {
+}
+
+' Class ID: c2
+class "Doctor" as C2 {
+}
+
+' Relationship ID: r1
+C2 --|> C1
+
+@enduml

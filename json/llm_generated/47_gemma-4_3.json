@@ -1,0 +1,138 @@
+{
+  "id": "uml_model_01",
+  "name": "RBAC System",
+  "classes": [
+    {
+      "id": "class_user",
+      "name": "User",
+      "type": "class",
+      "stereotype": "none",
+      "attributes": [
+        {
+          "name": "id",
+          "type": "str",
+          "visibility": "public"
+        }
+      ],
+      "methods": []
+    },
+    {
+      "id": "class_role",
+      "name": "Role",
+      "type": "class",
+      "stereotype": "none",
+      "attributes": [
+        {
+          "name": "name",
+          "type": "string",
+          "visibility": "public"
+        }
+      ],
+      "methods": []
+    },
+    {
+      "id": "class_permission",
+      "name": "Permission",
+      "type": "class",
+      "stereotype": "none",
+      "attributes": [],
+      "methods": []
+    },
+    {
+      "id": "class_session",
+      "name": "Session",
+      "type": "class",
+      "stereotype": "none",
+      "attributes": [],
+      "methods": []
+    },
+    {
+      "id": "class_object",
+      "name": "Object",
+      "type": "class",
+      "stereotype": "none",
+      "attributes": [],
+      "methods": []
+    },
+    {
+      "id": "class_operation",
+      "name": "Operation",
+      "type": "class",
+      "stereotype": "none",
+      "attributes": [],
+      "methods": []
+    }
+  ],
+  "relationships": [
+    {
+      "id": "rel_user_role",
+      "name": "none",
+      "type": "association",
+      "direction": "none",
+      "source": "User",
+      "target": "Role",
+      "source_cardinality": "none",
+      "target_cardinality": "none"
+    },
+    {
+      "id": "rel_role_permission",
+      "name": "none",
+      "type": "association",
+      "direction": "none",
+      "source": "Role",
+      "target": "Permission",
+      "source_cardinality": "none",
+      "target_cardinality": "none"
+    },
+    {
+      "id": "rel_user_session",
+      "name": "none",
+      "type": "association",
+      "direction": "none",
+      "source": "User",
+      "target": "Session",
+      "source_cardinality": "none",
+      "target_cardinality": "none"
+    },
+    {
+      "id": "rel_role_session",
+      "name": "none",
+      "type": "association",
+      "direction": "none",
+      "source": "Role",
+      "target": "Session",
+      "source_cardinality": "none",
+      "target_cardinality": "none"
+    },
+    {
+      "id": "rel_permission_object",
+      "name": "none",
+      "type": "association",
+      "direction": "none",
+      "source": "Permission",
+      "target": "Object",
+      "source_cardinality": "none",
+      "target_cardinality": "none"
+    },
+    {
+      "id": "rel_permission_operation",
+      "name": "none",
+      "type": "association",
+      "direction": "none",
+      "source": "Permission",
+      "target": "Operation",
+      "source_cardinality": "none",
+      "target_cardinality": "none"
+    },
+    {
+      "id": "rel_object_operation",
+      "name": "none",
+      "type": "association",
+      "direction": "none",
+      "source": "Object",
+      "target": "Operation",
+      "source_cardinality": "none",
+      "target_cardinality": "none"
+    }
+  ]
+}

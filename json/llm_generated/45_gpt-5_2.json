@@ -1,0 +1,235 @@
+{
+  "id": "model-1",
+  "name": "Restaurant UML Sketch",
+  "classes": [
+    {
+      "id": "cls-1",
+      "name": "Person",
+      "type": "class",
+      "attributes": [
+        {
+          "name": "name",
+          "type": "string"
+        },
+        {
+          "name": "address",
+          "type": "string"
+        },
+        {
+          "name": "phone",
+          "type": "string"
+        }
+      ],
+      "methods": []
+    },
+    {
+      "id": "cls-2",
+      "name": "Restaurant",
+      "type": "class",
+      "attributes": [
+        {
+          "name": "name",
+          "type": "string"
+        },
+        {
+          "name": "address",
+          "type": "string"
+        },
+        {
+          "name": "phone",
+          "type": "string"
+        },
+        {
+          "name": "website",
+          "type": "string"
+        }
+      ],
+      "methods": []
+    },
+    {
+      "id": "cls-3",
+      "name": "Customer",
+      "type": "class",
+      "attributes": [
+        {
+          "name": "name",
+          "type": "string"
+        },
+        {
+          "name": "reservation",
+          "type": "string"
+        },
+        {
+          "name": "allergies",
+          "type": "string"
+        }
+      ],
+      "methods": []
+    },
+    {
+      "id": "cls-4",
+      "name": "Staff",
+      "type": "class",
+      "attributes": [
+        {
+          "name": "name",
+          "type": "str"
+        },
+        {
+          "name": "address",
+          "type": "str"
+        },
+        {
+          "name": "phone",
+          "type": "str"
+        }
+      ],
+      "methods": []
+    },
+    {
+      "id": "cls-5",
+      "name": "Waiting Staff",
+      "type": "class",
+      "attributes": [],
+      "methods": []
+    },
+    {
+      "id": "cls-6",
+      "name": "Cleaning Staff",
+      "type": "class",
+      "attributes": [],
+      "methods": []
+    },
+    {
+      "id": "cls-7",
+      "name": "Cooking Staff",
+      "type": "class",
+      "attributes": [],
+      "methods": []
+    },
+    {
+      "id": "cls-8",
+      "name": "Waiter",
+      "type": "class",
+      "attributes": [],
+      "methods": []
+    },
+    {
+      "id": "cls-9",
+      "name": "Sommelier",
+      "type": "class",
+      "attributes": [],
+      "methods": []
+    },
+    {
+      "id": "cls-10",
+      "name": "Cleaner",
+      "type": "class",
+      "attributes": [],
+      "methods": []
+    },
+    {
+      "id": "cls-11",
+      "name": "Sous-chef",
+      "type": "class",
+      "attributes": [],
+      "methods": []
+    }
+  ],
+  "relationships": [
+    {
+      "id": "rel-1",
+      "name": "none",
+      "type": "inheritance",
+      "direction": "none",
+      "source": "Customer",
+      "target": "Person"
+    },
+    {
+      "id": "rel-2",
+      "name": "none",
+      "type": "inheritance",
+      "direction": "none",
+      "source": "Waiting Staff",
+      "target": "Staff"
+    },
+    {
+      "id": "rel-3",
+      "name": "none",
+      "type": "inheritance",
+      "direction": "none",
+      "source": "Cleaning Staff",
+      "target": "Staff"
+    },
+    {
+      "id": "rel-4",
+      "name": "none",
+      "type": "inheritance",
+      "direction": "none",
+      "source": "Cooking Staff",
+      "target": "Staff"
+    },
+    {
+      "id": "rel-5",
+      "name": "none",
+      "type": "inheritance",
+      "direction": "none",
+      "source": "Waiter",
+      "target": "Waiting Staff"
+    },
+    {
+      "id": "rel-6",
+      "name": "none",
+      "type": "inheritance",
+      "direction": "none",
+      "source": "Sommelier",
+      "target": "Waiting Staff"
+    },
+    {
+      "id": "rel-7",
+      "name": "none",
+      "type": "inheritance",
+      "direction": "none",
+      "source": "Cleaner",
+      "target": "Cleaning Staff"
+    },
+    {
+      "id": "rel-8",
+      "name": "none",
+      "type": "inheritance",
+      "direction": "none",
+      "source": "Sous-chef",
+      "target": "Cooking Staff"
+    },
+    {
+      "id": "rel-9",
+      "name": "none",
+      "type": "association",
+      "direction": "none",
+      "source": "Person",
+      "target": "Restaurant",
+      "source_cardinality": "*",
+      "target_cardinality": "*"
+    },
+    {
+      "id": "rel-10",
+      "name": "none",
+      "type": "association",
+      "direction": "none",
+      "source": "Restaurant",
+      "target": "Staff",
+      "source_cardinality": "none",
+      "target_cardinality": "*"
+    },
+    {
+      "id": "rel-11",
+      "name": "none",
+      "type": "association",
+      "direction": "none",
+      "source": "Customer",
+      "target": "Waiting Staff",
+      "source_cardinality": "*",
+      "target_cardinality": "none"
+    }
+  ]
+}

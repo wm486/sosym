@@ -1,0 +1,24 @@
+@startuml
+' Diagram ID: habitat<U+005F>model
+title 11<U+005F>mistral<U+002D>large<U+005F>2.json
+skinparam classAttributeIconSize 0
+hide empty members
+
+' Class ID: habitat
+class "Habitat" as C1 {
+}
+
+' Class ID: indeno
+class "Aldeno" as C2 {
+}
+
+' Class ID: guerrero
+class "Guerrero" as C3 {
+}
+
+' Relationship ID: rel1
+C2 --|> C1
+' Relationship ID: rel2
+C3 --|> C1
+
+@enduml

@@ -1,0 +1,33 @@
+@startuml
+' Diagram ID: diagram<U+005F>01
+title 12<U+005F>gemma<U+002D>4<U+005F>2.json
+skinparam classAttributeIconSize 0
+hide empty members
+
+' Class ID: class<U+005F>01
+class "LibMaterial" as C1 {
+  {field} -id : string
+  {field} -available : boolean
+  {field} -author : string
+}
+
+' Class ID: class<U+005F>02
+class "Text" as C2 {
+}
+
+' Class ID: class<U+005F>03
+class "Audio" as C3 {
+}
+
+' Class ID: class<U+005F>04
+class "Video" as C4 {
+}
+
+' Relationship ID: rel<U+005F>01
+C2 --|> C1
+' Relationship ID: rel<U+005F>02
+C3 --|> C1
+' Relationship ID: rel<U+005F>03
+C4 --|> C1
+
+@enduml

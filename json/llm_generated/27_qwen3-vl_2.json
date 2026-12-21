@@ -1,0 +1,73 @@
+{
+  "id": "diagram_sketch_001",
+  "name": "University System",
+  "classes": [
+    {
+      "id": "class_student",
+      "name": "Student",
+      "type": "class",
+      "attributes": [],
+      "methods": []
+    },
+    {
+      "id": "class_module",
+      "name": "Module",
+      "type": "class",
+      "attributes": [
+        {
+          "name": "name",
+          "type": "String"
+        },
+        {
+          "name": "weight",
+          "type": "int"
+        }
+      ],
+      "methods": []
+    },
+    {
+      "id": "class_degree_programme",
+      "name": "Degree Programme",
+      "type": "class",
+      "attributes": [
+        {
+          "name": "title",
+          "type": "String"
+        }
+      ],
+      "methods": []
+    }
+  ],
+  "relationships": [
+    {
+      "id": "rel_student_degree",
+      "name": "none",
+      "type": "association",
+      "direction": "none",
+      "source": "Student",
+      "target": "Degree Programme",
+      "source_cardinality": "",
+      "target_cardinality": "1"
+    },
+    {
+      "id": "rel_student_module",
+      "name": "attending",
+      "type": "association",
+      "direction": "none",
+      "source": "Student",
+      "target": "Module",
+      "source_cardinality": "",
+      "target_cardinality": ""
+    },
+    {
+      "id": "rel_degree_module",
+      "name": "none",
+      "type": "association",
+      "direction": "none",
+      "source": "Degree Programme",
+      "target": "Module",
+      "source_cardinality": "",
+      "target_cardinality": ""
+    }
+  ]
+}

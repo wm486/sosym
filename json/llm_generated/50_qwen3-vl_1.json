@@ -1,0 +1,70 @@
+{
+  "id": "diagram_sketch_001",
+  "name": "Task Management Diagram",
+  "classes": [
+    {
+      "id": "class_task",
+      "name": "Task",
+      "type": "class",
+      "stereotype": "none",
+      "attributes": [
+        {
+          "name": "name",
+          "type": "string",
+          "visibility": "public"
+        }
+      ],
+      "methods": []
+    },
+    {
+      "id": "class_periodic_task",
+      "name": "PeriodicTask",
+      "type": "class",
+      "stereotype": "none",
+      "attributes": [
+        {
+          "name": "periodicity",
+          "type": "string",
+          "visibility": "public"
+        }
+      ],
+      "methods": []
+    },
+    {
+      "id": "class_worker",
+      "name": "Worker",
+      "type": "class",
+      "stereotype": "none",
+      "attributes": [
+        {
+          "name": "name",
+          "type": "string",
+          "visibility": "public"
+        }
+      ],
+      "methods": []
+    }
+  ],
+  "relationships": [
+    {
+      "id": "rel_inheritance_1",
+      "name": "none",
+      "type": "inheritance",
+      "direction": "sourceToTarget",
+      "source": "PeriodicTask",
+      "target": "Task",
+      "source_cardinality": "none",
+      "target_cardinality": "none"
+    },
+    {
+      "id": "rel_association_1",
+      "name": "none",
+      "type": "association",
+      "direction": "none",
+      "source": "Worker",
+      "target": "PeriodicTask",
+      "source_cardinality": "0..1",
+      "target_cardinality": ""
+    }
+  ]
+}

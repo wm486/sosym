@@ -1,0 +1,186 @@
+{
+  "id": "uml_model_001",
+  "name": "Reservation System",
+  "classes": [
+    {
+      "id": "class_user",
+      "name": "User",
+      "type": "class",
+      "stereotype": "none",
+      "attributes": [
+        {
+          "name": "Id",
+          "type": "string",
+          "visibility": "public"
+        },
+        {
+          "name": "name",
+          "type": "string",
+          "visibility": "public"
+        },
+        {
+          "name": "surname",
+          "type": "string",
+          "visibility": "public"
+        },
+        {
+          "name": "phone",
+          "type": "string",
+          "visibility": "public"
+        },
+        {
+          "name": "email",
+          "type": "string",
+          "visibility": "public"
+        },
+        {
+          "name": "paswd",
+          "type": "string",
+          "visibility": "public"
+        }
+      ],
+      "methods": []
+    },
+    {
+      "id": "class_admin",
+      "name": "Admin",
+      "type": "class",
+      "stereotype": "none",
+      "attributes": [],
+      "methods": []
+    },
+    {
+      "id": "class_reservation",
+      "name": "Reservation",
+      "type": "class",
+      "stereotype": "none",
+      "attributes": [
+        {
+          "name": "id",
+          "type": "int",
+          "visibility": "public"
+        },
+        {
+          "name": "payment",
+          "type": "int",
+          "visibility": "public"
+        },
+        {
+          "name": "seat",
+          "type": "int",
+          "visibility": "public"
+        }
+      ],
+      "methods": []
+    },
+    {
+      "id": "class_ticketlist",
+      "name": "Ticket List",
+      "type": "class",
+      "stereotype": "none",
+      "attributes": [
+        {
+          "name": "time",
+          "type": "str",
+          "visibility": "public"
+        },
+        {
+          "name": "isActive",
+          "type": "bool",
+          "visibility": "public"
+        }
+      ],
+      "methods": []
+    },
+    {
+      "id": "class_airport",
+      "name": "Airport",
+      "type": "class",
+      "stereotype": "none",
+      "attributes": [
+        {
+          "name": "name",
+          "type": "str",
+          "visibility": "public"
+        },
+        {
+          "name": "phone",
+          "type": "str",
+          "visibility": "public"
+        },
+        {
+          "name": "address",
+          "type": "str",
+          "visibility": "public"
+        }
+      ],
+      "methods": []
+    },
+    {
+      "id": "class_city",
+      "name": "City",
+      "type": "class",
+      "stereotype": "none",
+      "attributes": [
+        {
+          "name": "name",
+          "type": "str",
+          "visibility": "public"
+        }
+      ],
+      "methods": []
+    }
+  ],
+  "relationships": [
+    {
+      "id": "rel_admin_user",
+      "name": "none",
+      "type": "inheritance",
+      "direction": "sourceToTarget",
+      "source": "Admin",
+      "target": "User",
+      "source_cardinality": "none",
+      "target_cardinality": "none"
+    },
+    {
+      "id": "rel_user_reservation",
+      "name": "none",
+      "type": "association",
+      "direction": "none",
+      "source": "User",
+      "target": "Reservation",
+      "source_cardinality": "none",
+      "target_cardinality": "none"
+    },
+    {
+      "id": "rel_reservation_ticketlist",
+      "name": "none",
+      "type": "association",
+      "direction": "none",
+      "source": "Reservation",
+      "target": "Ticket List",
+      "source_cardinality": "none",
+      "target_cardinality": "none"
+    },
+    {
+      "id": "rel_ticketlist_airport",
+      "name": "none",
+      "type": "association",
+      "direction": "none",
+      "source": "Ticket List",
+      "target": "Airport",
+      "source_cardinality": "none",
+      "target_cardinality": "none"
+    },
+    {
+      "id": "rel_airport_city",
+      "name": "none",
+      "type": "association",
+      "direction": "none",
+      "source": "Airport",
+      "target": "City",
+      "source_cardinality": "none",
+      "target_cardinality": "none"
+    }
+  ]
+}

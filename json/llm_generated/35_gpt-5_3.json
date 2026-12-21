@@ -1,0 +1,94 @@
+{
+  "id": "model-1",
+  "name": "",
+  "classes": [
+    {
+      "id": "class-Investor",
+      "name": "Investor",
+      "type": "class",
+      "stereotype": "none",
+      "attributes": [
+        {
+          "name": "name",
+          "type": "String"
+        }
+      ],
+      "methods": []
+    },
+    {
+      "id": "class-Investment",
+      "name": "Investment",
+      "type": "class",
+      "stereotype": "none",
+      "attributes": [
+        {
+          "name": "price",
+          "type": "double"
+        },
+        {
+          "name": "term",
+          "type": "double"
+        }
+      ],
+      "methods": []
+    },
+    {
+      "id": "class-Equity",
+      "name": "Equity",
+      "type": "class",
+      "stereotype": "none",
+      "attributes": [
+        {
+          "name": "symbol",
+          "type": "String"
+        }
+      ],
+      "methods": []
+    },
+    {
+      "id": "class-Bond",
+      "name": "Bond",
+      "type": "class",
+      "stereotype": "none",
+      "attributes": [
+        {
+          "name": "issuer",
+          "type": "String"
+        }
+      ],
+      "methods": []
+    }
+  ],
+  "relationships": [
+    {
+      "id": "rel-Equity-Investment-inheritance",
+      "name": "none",
+      "type": "inheritance",
+      "direction": "sourceToTarget",
+      "source": "Equity",
+      "target": "Investment",
+      "source_cardinality": "none",
+      "target_cardinality": "none"
+    },
+    {
+      "id": "rel-Bond-Investment-inheritance",
+      "name": "none",
+      "type": "inheritance",
+      "direction": "sourceToTarget",
+      "source": "Bond",
+      "target": "Investment",
+      "source_cardinality": "none",
+      "target_cardinality": "none"
+    },
+    {
+      "id": "rel-Investor-Investment-association",
+      "name": "investment",
+      "type": "association",
+      "direction": "none",
+      "source": "Investor",
+      "target": "Investment",
+      "source_cardinality": "*",
+      "target_cardinality": "*"
+    }
+  ]
+}

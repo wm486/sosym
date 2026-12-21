@@ -1,0 +1,49 @@
+{
+  "id": "diagram_001",
+  "name": "Habitante Diagram",
+  "classes": [
+    {
+      "id": "class_habitante",
+      "name": "Habitante",
+      "type": "class",
+      "attributes": [],
+      "methods": []
+    },
+    {
+      "id": "class_aldeano",
+      "name": "Aldeano",
+      "type": "class",
+      "attributes": [],
+      "methods": []
+    },
+    {
+      "id": "class_guerrero",
+      "name": "Guerrero",
+      "type": "class",
+      "attributes": [],
+      "methods": []
+    }
+  ],
+  "relationships": [
+    {
+      "id": "rel_aldeano_habitante",
+      "name": "none",
+      "type": "inheritance",
+      "direction": "sourceToTarget",
+      "source": "Aldeano",
+      "target": "Habitante",
+      "source_cardinality": "none",
+      "target_cardinality": "none"
+    },
+    {
+      "id": "rel_guerrero_habitante",
+      "name": "none",
+      "type": "inheritance",
+      "direction": "sourceToTarget",
+      "source": "Guerrero",
+      "target": "Habitante",
+      "source_cardinality": "none",
+      "target_cardinality": "none"
+    }
+  ]
+}

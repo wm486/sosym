@@ -1,0 +1,69 @@
+@startuml
+' Diagram ID: uml<U+005F>model<U+005F>001
+title 55<U+005F>gemma<U+002D>4<U+005F>3.json
+skinparam classAttributeIconSize 0
+hide empty members
+
+' Class ID: class<U+005F>account
+class "Account" as C1 {
+  {field} +creationDate : string
+  {field} +profilePicture : string
+}
+
+' Class ID: class<U+005F>user
+class "User" as C2 {
+  {field} +name : str
+  {field} +surname : str
+  {field} +dateOfBirth : str
+  {field} +sex : str
+  {field} +email : str
+  {field} +phone : str
+  {field} +address : str
+}
+
+' Class ID: class<U+005F>admin
+class "Admin" as C3 {
+}
+
+' Class ID: class<U+005F>staff
+class "Staff" as C4 {
+}
+
+' Class ID: class<U+005F>patient
+class "Patient" as C5 {
+}
+
+' Class ID: class<U+005F>transport
+class "Transport" as C6 {
+}
+
+' Class ID: class<U+005F>nurse
+class "Nurse" as C7 {
+}
+
+' Class ID: class<U+005F>assistant
+class "Assistant" as C8 {
+}
+
+' Class ID: class<U+005F>doctor
+class "Doctor" as C9 {
+}
+
+' Relationship ID: rel<U+005F>account<U+005F>user
+C1 "1" -- "1" C2
+' Relationship ID: rel<U+005F>admin<U+005F>user
+C3 --|> C2
+' Relationship ID: rel<U+005F>staff<U+005F>user
+C4 --|> C2
+' Relationship ID: rel<U+005F>patient<U+005F>user
+C5 --|> C2
+' Relationship ID: rel<U+005F>transport<U+005F>user
+C6 --|> C2
+' Relationship ID: rel<U+005F>nurse<U+005F>staff
+C7 --|> C4
+' Relationship ID: rel<U+005F>assistant<U+005F>staff
+C8 --|> C4
+' Relationship ID: rel<U+005F>doctor<U+005F>staff
+C9 --|> C4
+
+@enduml

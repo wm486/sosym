@@ -1,0 +1,83 @@
+{
+  "id": "model-1",
+  "name": "Unnamed System",
+  "classes": [
+    {
+      "id": "c1",
+      "name": "Tenant",
+      "type": "class",
+      "attributes": [],
+      "methods": []
+    },
+    {
+      "id": "c2",
+      "name": "House",
+      "type": "class",
+      "attributes": [],
+      "methods": []
+    },
+    {
+      "id": "c3",
+      "name": "RealEstateAgency",
+      "type": "class",
+      "attributes": [],
+      "methods": []
+    },
+    {
+      "id": "c4",
+      "name": "Landlord",
+      "type": "class",
+      "attributes": [],
+      "methods": []
+    },
+    {
+      "id": "c5",
+      "name": "MaintenanceAgency",
+      "type": "class",
+      "attributes": [],
+      "methods": []
+    }
+  ],
+  "relationships": [
+    {
+      "id": "r1",
+      "name": "Lease",
+      "type": "association",
+      "direction": "none",
+      "source": "Tenant",
+      "target": "House",
+      "source_cardinality": "0..1",
+      "target_cardinality": "*"
+    },
+    {
+      "id": "r2",
+      "name": "none",
+      "type": "association",
+      "direction": "none",
+      "source": "House",
+      "target": "RealEstateAgency",
+      "source_cardinality": "*",
+      "target_cardinality": "*"
+    },
+    {
+      "id": "r3",
+      "name": "maintan",
+      "type": "association",
+      "direction": "none",
+      "source": "House",
+      "target": "MaintenanceAgency",
+      "source_cardinality": "*",
+      "target_cardinality": "0..1"
+    },
+    {
+      "id": "r4",
+      "name": "none",
+      "type": "association",
+      "direction": "none",
+      "source": "House",
+      "target": "Landlord",
+      "source_cardinality": "*",
+      "target_cardinality": "*"
+    }
+  ]
+}

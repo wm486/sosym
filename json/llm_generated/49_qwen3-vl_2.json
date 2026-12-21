@@ -1,0 +1,230 @@
+{
+  "id": "uml-sketch-001",
+  "name": "Shareholder Voting System",
+  "classes": [
+    {
+      "id": "class-firm",
+      "name": "Firm",
+      "type": "class",
+      "stereotype": "none",
+      "attributes": [
+        {
+          "name": "name",
+          "type": "String",
+          "visibility": "public"
+        }
+      ],
+      "methods": []
+    },
+    {
+      "id": "class-adminin",
+      "name": "AdminIn",
+      "type": "class",
+      "stereotype": "none",
+      "attributes": [
+        {
+          "name": "name",
+          "type": "String",
+          "visibility": "public"
+        },
+        {
+          "name": "address",
+          "type": "String",
+          "visibility": "public"
+        }
+      ],
+      "methods": []
+    },
+    {
+      "id": "class-shareholder",
+      "name": "Shareholder",
+      "type": "class",
+      "stereotype": "none",
+      "attributes": [
+        {
+          "name": "shares",
+          "type": "int",
+          "visibility": "public"
+        },
+        {
+          "name": "id",
+          "type": "string",
+          "visibility": "public"
+        },
+        {
+          "name": "name",
+          "type": "string",
+          "visibility": "public"
+        }
+      ],
+      "methods": []
+    },
+    {
+      "id": "class-assembly",
+      "name": "Assembly",
+      "type": "class",
+      "stereotype": "none",
+      "attributes": [
+        {
+          "name": "startTime",
+          "type": "String",
+          "visibility": "public"
+        },
+        {
+          "name": "endTime",
+          "type": "String",
+          "visibility": "public"
+        },
+        {
+          "name": "percShares",
+          "type": "String",
+          "visibility": "public"
+        },
+        {
+          "name": "maxNoDeleg",
+          "type": "String",
+          "visibility": "public"
+        }
+      ],
+      "methods": []
+    },
+    {
+      "id": "class-delegation",
+      "name": "Delegation",
+      "type": "class",
+      "stereotype": "none",
+      "attributes": [],
+      "methods": []
+    },
+    {
+      "id": "class-voting",
+      "name": "Voting",
+      "type": "class",
+      "stereotype": "none",
+      "attributes": [
+        {
+          "name": "name",
+          "type": "str",
+          "visibility": "public"
+        },
+        {
+          "name": "choiceA",
+          "type": "str",
+          "visibility": "public"
+        },
+        {
+          "name": "choiceB",
+          "type": "str",
+          "visibility": "public"
+        }
+      ],
+      "methods": []
+    },
+    {
+      "id": "class-vote",
+      "name": "Vote",
+      "type": "class",
+      "stereotype": "none",
+      "attributes": [
+        {
+          "name": "choice",
+          "type": "str",
+          "visibility": "public"
+        }
+      ],
+      "methods": []
+    }
+  ],
+  "relationships": [
+    {
+      "id": "rel-firm-adminin",
+      "name": "none",
+      "type": "association",
+      "direction": "none",
+      "source": "Firm",
+      "target": "AdminIn",
+      "source_cardinality": "none",
+      "target_cardinality": "1"
+    },
+    {
+      "id": "rel-firm-shareholder",
+      "name": "none",
+      "type": "association",
+      "direction": "none",
+      "source": "Firm",
+      "target": "Shareholder",
+      "source_cardinality": "none",
+      "target_cardinality": "1.."
+    },
+    {
+      "id": "rel-firm-assembly",
+      "name": "none",
+      "type": "association",
+      "direction": "none",
+      "source": "Firm",
+      "target": "Assembly",
+      "source_cardinality": "none",
+      "target_cardinality": "0.."
+    },
+    {
+      "id": "rel-shareholder-assembly",
+      "name": "none",
+      "type": "association",
+      "direction": "none",
+      "source": "Shareholder",
+      "target": "Assembly",
+      "source_cardinality": "0..",
+      "target_cardinality": "1"
+    },
+    {
+      "id": "rel-shareholder-delegation",
+      "name": "none",
+      "type": "association",
+      "direction": "none",
+      "source": "Shareholder",
+      "target": "Delegation",
+      "source_cardinality": "none",
+      "target_cardinality": "0.."
+    },
+    {
+      "id": "rel-assembly-delegation",
+      "name": "none",
+      "type": "association",
+      "direction": "none",
+      "source": "Assembly",
+      "target": "Delegation",
+      "source_cardinality": "1",
+      "target_cardinality": "0.."
+    },
+    {
+      "id": "rel-assembly-voting",
+      "name": "none",
+      "type": "association",
+      "direction": "none",
+      "source": "Assembly",
+      "target": "Voting",
+      "source_cardinality": "none",
+      "target_cardinality": "0.."
+    },
+    {
+      "id": "rel-shareholder-vote",
+      "name": "none",
+      "type": "association",
+      "direction": "none",
+      "source": "Shareholder",
+      "target": "Vote",
+      "source_cardinality": "none",
+      "target_cardinality": "none"
+    },
+    {
+      "id": "rel-vote-voting",
+      "name": "none",
+      "type": "association",
+      "direction": "none",
+      "source": "Vote",
+      "target": "Voting",
+      "source_cardinality": "0..1",
+      "target_cardinality": "1"
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+@startuml
+' Diagram ID: university<U+005F>model
+title 33<U+005F>mistral<U+002D>large<U+005F>3.json
+skinparam classAttributeIconSize 0
+hide empty members
+
+' Class ID: student
+class "Student" as C1 {
+  {field} -id : String
+  {field} -name : String
+  {field} -year : int
+}
+
+' Class ID: bsc<U+005F>student
+class "BScStudent" as C2 {
+}
+
+' Class ID: msc<U+005F>student
+class "MScStudent" as C3 {
+}
+
+' Class ID: course
+class "Course" as C4 {
+  {field} -code : String
+  {field} -credits : int
+}
+
+' Relationship ID: student<U+005F>bsc<U+005F>inheritance
+C2 --|> C1
+' Relationship ID: student<U+005F>msc<U+005F>inheritance
+C3 --|> C1
+' Relationship ID: student<U+005F>course<U+005F>attends
+C1 -- C4 : attends
+
+@enduml

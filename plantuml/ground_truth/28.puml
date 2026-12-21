@@ -1,0 +1,17 @@
+@startuml
+' Diagram ID: uml<U+002D>model<U+002D>1
+title 28.json
+skinparam classAttributeIconSize 0
+hide empty members
+
+' Class ID: cls<U+002D>Location
+class "Location" as C1 {
+  {field} x : double
+  {field} y : double
+  {field} label : String
+}
+
+' Relationship ID: rel<U+002D>1
+C1 "<U+002A>" -- "<U+002A>" C1 : neighbour
+
+@enduml

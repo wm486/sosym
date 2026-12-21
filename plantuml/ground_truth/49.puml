@@ -1,0 +1,68 @@
+@startuml
+' Diagram ID: model<U+002D>1
+title 49.json
+skinparam classAttributeIconSize 0
+hide empty members
+
+' Class ID: c1
+class "Firm" as C1 {
+  {field} name : string
+}
+
+' Class ID: c2
+class "Admin" as C2 {
+  {field} name : string
+  {field} address : string
+}
+
+' Class ID: c3
+class "Shareholder" as C3 {
+  {field} shares : int
+  {field} id : string
+  {field} name : string
+}
+
+' Class ID: c4
+class "Assembly" as C4 {
+  {field} startTime
+  {field} endTime
+  {field} percShares
+  {field} maxNoDeleg
+}
+
+' Class ID: c5
+class "Delegation" as C5 {
+}
+
+' Class ID: c6
+class "Voting" as C6 {
+  {field} name : string
+  {field} choiceA : string
+  {field} choiceB : string
+}
+
+' Class ID: c7
+class "Vote" as C7 {
+  {field} choice : string
+}
+
+' Relationship ID: r1
+C1 -- "1" C2
+' Relationship ID: r2
+C1 -- "1..<U+002A>" C3
+' Relationship ID: r3
+C1 -- "0..<U+002A>" C4
+' Relationship ID: r5
+C3 "0..<U+002A>" -- "1" C4
+' Relationship ID: r6
+C4 "1" -- "0..<U+002A>" C5
+' Relationship ID: r7
+C3 "1" -- "0..<U+002A>" C5
+' Relationship ID: r8
+C4 -- "0..<U+002A>" C6
+' Relationship ID: r9
+C3 -- C7
+' Relationship ID: r10
+C7 "0..1" -- "1" C6
+
+@enduml

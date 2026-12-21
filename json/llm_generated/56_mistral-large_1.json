@@ -1,0 +1,189 @@
+{
+  "id": "order_management_system",
+  "name": "OrderManagementSystem",
+  "classes": [
+    {
+      "id": "order",
+      "name": "Order",
+      "type": "class",
+      "stereotype": "none",
+      "attributes": [
+        {
+          "name": "dateReceived",
+          "type": "Date",
+          "visibility": "package"
+        },
+        {
+          "name": "isPrepaid",
+          "type": "Boolean",
+          "visibility": "package"
+        },
+        {
+          "name": "number",
+          "type": "String",
+          "visibility": "package"
+        },
+        {
+          "name": "price",
+          "type": "Double",
+          "visibility": "package"
+        }
+      ],
+      "methods": []
+    },
+    {
+      "id": "order_line",
+      "name": "OrderLine",
+      "type": "class",
+      "stereotype": "none",
+      "attributes": [
+        {
+          "name": "quantity",
+          "type": "Integer",
+          "visibility": "package"
+        },
+        {
+          "name": "price",
+          "type": "Double",
+          "visibility": "package"
+        }
+      ],
+      "methods": []
+    },
+    {
+      "id": "product",
+      "name": "Product",
+      "type": "class",
+      "stereotype": "none",
+      "attributes": [],
+      "methods": []
+    },
+    {
+      "id": "customer",
+      "name": "Customer",
+      "type": "class",
+      "stereotype": "none",
+      "attributes": [
+        {
+          "name": "name",
+          "type": "String",
+          "visibility": "package"
+        },
+        {
+          "name": "address",
+          "type": "String",
+          "visibility": "package"
+        }
+      ],
+      "methods": []
+    },
+    {
+      "id": "corporate_customer",
+      "name": "CorporateCustomer",
+      "type": "class",
+      "stereotype": "none",
+      "attributes": [
+        {
+          "name": "contact",
+          "type": "String",
+          "visibility": "package"
+        },
+        {
+          "name": "creditRate",
+          "type": "Double",
+          "visibility": "package"
+        },
+        {
+          "name": "creditLimit",
+          "type": "Double",
+          "visibility": "package"
+        }
+      ],
+      "methods": []
+    },
+    {
+      "id": "personal_customer",
+      "name": "PersonalCustomer",
+      "type": "class",
+      "stereotype": "none",
+      "attributes": [
+        {
+          "name": "creditCard",
+          "type": "String",
+          "visibility": "package"
+        }
+      ],
+      "methods": []
+    },
+    {
+      "id": "employee",
+      "name": "Employee",
+      "type": "class",
+      "stereotype": "none",
+      "attributes": [],
+      "methods": []
+    }
+  ],
+  "relationships": [
+    {
+      "id": "rel_1",
+      "name": "none",
+      "type": "association",
+      "direction": "sourceToTarget",
+      "source": "Order",
+      "target": "OrderLine",
+      "source_cardinality": "1",
+      "target_cardinality": ""
+    },
+    {
+      "id": "rel_2",
+      "name": "none",
+      "type": "association",
+      "direction": "sourceToTarget",
+      "source": "OrderLine",
+      "target": "Product",
+      "source_cardinality": "",
+      "target_cardinality": "1"
+    },
+    {
+      "id": "rel_3",
+      "name": "none",
+      "type": "association",
+      "direction": "sourceToTarget",
+      "source": "Order",
+      "target": "Customer",
+      "source_cardinality": "",
+      "target_cardinality": "1"
+    },
+    {
+      "id": "rel_4",
+      "name": "none",
+      "type": "inheritance",
+      "direction": "none",
+      "source": "CorporateCustomer",
+      "target": "Customer",
+      "source_cardinality": "none",
+      "target_cardinality": "none"
+    },
+    {
+      "id": "rel_5",
+      "name": "none",
+      "type": "inheritance",
+      "direction": "none",
+      "source": "PersonalCustomer",
+      "target": "Customer",
+      "source_cardinality": "none",
+      "target_cardinality": "none"
+    },
+    {
+      "id": "rel_6",
+      "name": "none",
+      "type": "association",
+      "direction": "sourceToTarget",
+      "source": "CorporateCustomer",
+      "target": "Employee",
+      "source_cardinality": "",
+      "target_cardinality": "0..1"
+    }
+  ]
+}

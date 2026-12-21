@@ -1,0 +1,99 @@
+{
+  "id": "investment_system",
+  "name": "InvestmentSystem",
+  "classes": [
+    {
+      "id": "investor",
+      "name": "Investor",
+      "type": "class",
+      "stereotype": "none",
+      "attributes": [
+        {
+          "name": "name",
+          "type": "String",
+          "visibility": "package"
+        }
+      ],
+      "methods": []
+    },
+    {
+      "id": "investment",
+      "name": "Investment",
+      "type": "class",
+      "stereotype": "none",
+      "attributes": [
+        {
+          "name": "price",
+          "type": "double",
+          "visibility": "package"
+        },
+        {
+          "name": "term",
+          "type": "double",
+          "visibility": "package"
+        }
+      ],
+      "methods": []
+    },
+    {
+      "id": "equity",
+      "name": "Equity",
+      "type": "class",
+      "stereotype": "none",
+      "attributes": [
+        {
+          "name": "symbol",
+          "type": "String",
+          "visibility": "package"
+        }
+      ],
+      "methods": []
+    },
+    {
+      "id": "bond",
+      "name": "Bond",
+      "type": "class",
+      "stereotype": "none",
+      "attributes": [
+        {
+          "name": "issuer",
+          "type": "String",
+          "visibility": "package"
+        }
+      ],
+      "methods": []
+    }
+  ],
+  "relationships": [
+    {
+      "id": "investment_inheritance_equity",
+      "name": "none",
+      "type": "inheritance",
+      "direction": "sourceToTarget",
+      "source": "Equity",
+      "target": "Investment",
+      "source_cardinality": "none",
+      "target_cardinality": "none"
+    },
+    {
+      "id": "investment_inheritance_bond",
+      "name": "none",
+      "type": "inheritance",
+      "direction": "sourceToTarget",
+      "source": "Bond",
+      "target": "Investment",
+      "source_cardinality": "none",
+      "target_cardinality": "none"
+    },
+    {
+      "id": "investor_investment_association",
+      "name": "investment",
+      "type": "association",
+      "direction": "sourceToTarget",
+      "source": "Investor",
+      "target": "Investment",
+      "source_cardinality": "none",
+      "target_cardinality": ""
+    }
+  ]
+}

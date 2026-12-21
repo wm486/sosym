@@ -1,0 +1,23 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<xmi:XMI xmlns:xmi="http://www.omg.org/spec/XMI/20131001" xmlns:uml="http://www.omg.org/spec/UML/20131001" xmlns:StandardProfile="http://www.omg.org/spec/UML/20131001/StandardProfile">
+  <uml:Model xmi:type="uml:Model" xmi:id="_m8b23bab7f4d3c16f485a052aac88dfe8_model" name="22_gpt-5_1.json">
+    <packagedElement xmi:type="uml:Class" xmi:id="_m8b23bab7f4d3c16f485a052aac88dfe8_class_1" name="SystemUser">
+      <ownedAttribute xmi:type="uml:Property" xmi:id="_m8b23bab7f4d3c16f485a052aac88dfe8_class_1_attribute_1" name="code" visibility="package" type="_m8b23bab7f4d3c16f485a052aac88dfe8_type_1" />
+    </packagedElement>
+    <packagedElement xmi:type="uml:Class" xmi:id="_m8b23bab7f4d3c16f485a052aac88dfe8_class_2" name="Customer">
+      <generalization xmi:type="uml:Generalization" xmi:id="_m8b23bab7f4d3c16f485a052aac88dfe8_inheritance_1" general="_m8b23bab7f4d3c16f485a052aac88dfe8_class_1" />
+      <ownedAttribute xmi:type="uml:Property" xmi:id="_m8b23bab7f4d3c16f485a052aac88dfe8_class_2_attribute_1" name="customerNo" visibility="package" type="_m8b23bab7f4d3c16f485a052aac88dfe8_type_2" />
+      <ownedAttribute xmi:type="uml:Property" xmi:id="_m8b23bab7f4d3c16f485a052aac88dfe8_class_2_attribute_2" name="loyaltyCard" visibility="package" type="_m8b23bab7f4d3c16f485a052aac88dfe8_type_3" />
+    </packagedElement>
+    <packagedElement xmi:type="uml:Class" xmi:id="_m8b23bab7f4d3c16f485a052aac88dfe8_class_3" name="Staff">
+      <generalization xmi:type="uml:Generalization" xmi:id="_m8b23bab7f4d3c16f485a052aac88dfe8_inheritance_2" general="_m8b23bab7f4d3c16f485a052aac88dfe8_class_1" />
+      <ownedAttribute xmi:type="uml:Property" xmi:id="_m8b23bab7f4d3c16f485a052aac88dfe8_class_3_attribute_1" name="staffId" visibility="package" type="_m8b23bab7f4d3c16f485a052aac88dfe8_type_2" />
+    </packagedElement>
+    <packagedElement xmi:type="uml:Class" xmi:id="_m8b23bab7f4d3c16f485a052aac88dfe8_class_4" name="Administrator">
+      <generalization xmi:type="uml:Generalization" xmi:id="_m8b23bab7f4d3c16f485a052aac88dfe8_inheritance_3" general="_m8b23bab7f4d3c16f485a052aac88dfe8_class_1" />
+    </packagedElement>
+    <packagedElement xmi:type="uml:PrimitiveType" xmi:id="_m8b23bab7f4d3c16f485a052aac88dfe8_type_1" name="Integer" />
+    <packagedElement xmi:type="uml:PrimitiveType" xmi:id="_m8b23bab7f4d3c16f485a052aac88dfe8_type_2" name="String" />
+    <packagedElement xmi:type="uml:PrimitiveType" xmi:id="_m8b23bab7f4d3c16f485a052aac88dfe8_type_3" name="Boolean" />
+  </uml:Model>
+</xmi:XMI>

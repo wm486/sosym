@@ -1,0 +1,67 @@
+{
+  "id": "diagram_001",
+  "name": "UML Class Diagram",
+  "classes": [
+    {
+      "id": "class_component",
+      "name": "Component",
+      "type": "class",
+      "stereotype": "none",
+      "attributes": [
+        {
+          "name": "attriA",
+          "visibility": "private"
+        }
+      ],
+      "methods": []
+    },
+    {
+      "id": "class_concrete_component",
+      "name": "ConcreteComponent",
+      "type": "class",
+      "stereotype": "none",
+      "attributes": [
+        {
+          "name": "attrB",
+          "visibility": "private"
+        }
+      ],
+      "methods": []
+    },
+    {
+      "id": "class_decorator",
+      "name": "Decorator",
+      "type": "class",
+      "stereotype": "none",
+      "attributes": [
+        {
+          "name": "component",
+          "visibility": "private"
+        }
+      ],
+      "methods": []
+    }
+  ],
+  "relationships": [
+    {
+      "id": "rel_inheritance_1",
+      "name": "none",
+      "type": "inheritance",
+      "direction": "sourceToTarget",
+      "source": "ConcreteComponent",
+      "target": "Component",
+      "source_cardinality": "none",
+      "target_cardinality": "none"
+    },
+    {
+      "id": "rel_inheritance_2",
+      "name": "none",
+      "type": "inheritance",
+      "direction": "sourceToTarget",
+      "source": "Decorator",
+      "target": "Component",
+      "source_cardinality": "none",
+      "target_cardinality": "none"
+    }
+  ]
+}

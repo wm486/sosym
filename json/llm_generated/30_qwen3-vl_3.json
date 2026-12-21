@@ -1,0 +1,61 @@
+{
+  "id": "diagram_001",
+  "name": "Order Management Sketch",
+  "classes": [
+    {
+      "id": "class_order",
+      "name": "Order",
+      "type": "class",
+      "stereotype": "none",
+      "attributes": [
+        {
+          "name": "orderNumber",
+          "type": "String",
+          "visibility": "package"
+        },
+        {
+          "name": "total",
+          "type": "double",
+          "visibility": "package"
+        }
+      ],
+      "methods": []
+    },
+    {
+      "id": "class_orderitem",
+      "name": "OrderItem",
+      "type": "class",
+      "stereotype": "none",
+      "attributes": [
+        {
+          "name": "item",
+          "type": "String",
+          "visibility": "package"
+        },
+        {
+          "name": "quantity",
+          "type": "int",
+          "visibility": "package"
+        },
+        {
+          "name": "price",
+          "type": "double",
+          "visibility": "package"
+        }
+      ],
+      "methods": []
+    }
+  ],
+  "relationships": [
+    {
+      "id": "rel_001",
+      "name": "items",
+      "type": "association",
+      "direction": "none",
+      "source": "Order",
+      "target": "OrderItem",
+      "source_cardinality": "1",
+      "target_cardinality": ""
+    }
+  ]
+}

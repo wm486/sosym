@@ -1,0 +1,168 @@
+{
+  "id": "order_management_system",
+  "name": "OrderManagementSystem",
+  "classes": [
+    {
+      "id": "order",
+      "name": "Order",
+      "type": "class",
+      "stereotype": "none",
+      "attributes": [
+        {
+          "name": "date",
+          "type": "string",
+          "visibility": "public"
+        },
+        {
+          "name": "prepaid",
+          "type": "boolean",
+          "visibility": "public"
+        },
+        {
+          "name": "number",
+          "type": "string",
+          "visibility": "public"
+        },
+        {
+          "name": "price",
+          "type": "double",
+          "visibility": "public"
+        }
+      ],
+      "methods": []
+    },
+    {
+      "id": "order_line",
+      "name": "OrderLine",
+      "type": "class",
+      "stereotype": "none",
+      "attributes": [
+        {
+          "name": "product",
+          "type": "string",
+          "visibility": "public"
+        },
+        {
+          "name": "price",
+          "type": "double",
+          "visibility": "public"
+        },
+        {
+          "name": "quantity",
+          "type": "int",
+          "visibility": "public"
+        }
+      ],
+      "methods": []
+    },
+    {
+      "id": "customer",
+      "name": "Customer",
+      "type": "class",
+      "stereotype": "none",
+      "attributes": [
+        {
+          "name": "name",
+          "type": "string",
+          "visibility": "public"
+        },
+        {
+          "name": "address",
+          "type": "string",
+          "visibility": "public"
+        },
+        {
+          "name": "ratings",
+          "type": "string",
+          "visibility": "public"
+        }
+      ],
+      "methods": []
+    },
+    {
+      "id": "corporate",
+      "name": "Corporate",
+      "type": "class",
+      "stereotype": "none",
+      "attributes": [
+        {
+          "name": "name",
+          "type": "string",
+          "visibility": "public"
+        },
+        {
+          "name": "rating",
+          "type": "string",
+          "visibility": "public"
+        },
+        {
+          "name": "limit",
+          "type": "double",
+          "visibility": "public"
+        }
+      ],
+      "methods": []
+    },
+    {
+      "id": "personal",
+      "name": "Personal",
+      "type": "class",
+      "stereotype": "none",
+      "attributes": [
+        {
+          "name": "id",
+          "type": "string",
+          "visibility": "public"
+        },
+        {
+          "name": "contact",
+          "type": "string",
+          "visibility": "public"
+        }
+      ],
+      "methods": []
+    }
+  ],
+  "relationships": [
+    {
+      "id": "order_to_orderline",
+      "name": "none",
+      "type": "aggregation",
+      "direction": "sourceToTarget",
+      "source": "Order",
+      "target": "OrderLine",
+      "source_cardinality": "1",
+      "target_cardinality": "n"
+    },
+    {
+      "id": "order_to_customer",
+      "name": "none",
+      "type": "association",
+      "direction": "none",
+      "source": "Order",
+      "target": "Customer",
+      "source_cardinality": "n",
+      "target_cardinality": "1"
+    },
+    {
+      "id": "customer_to_corporate",
+      "name": "none",
+      "type": "inheritance",
+      "direction": "sourceToTarget",
+      "source": "Corporate",
+      "target": "Customer",
+      "source_cardinality": "none",
+      "target_cardinality": "none"
+    },
+    {
+      "id": "customer_to_personal",
+      "name": "none",
+      "type": "inheritance",
+      "direction": "sourceToTarget",
+      "source": "Personal",
+      "target": "Customer",
+      "source_cardinality": "none",
+      "target_cardinality": "none"
+    }
+  ]
+}

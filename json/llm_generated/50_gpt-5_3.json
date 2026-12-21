@@ -1,0 +1,67 @@
+{
+  "id": "m1",
+  "name": "UnnamedSystem",
+  "classes": [
+    {
+      "id": "c1",
+      "name": "Worker",
+      "type": "class",
+      "stereotype": "none",
+      "attributes": [
+        {
+          "name": "name",
+          "type": "string"
+        }
+      ],
+      "methods": []
+    },
+    {
+      "id": "c2",
+      "name": "Task",
+      "type": "class",
+      "stereotype": "none",
+      "attributes": [
+        {
+          "name": "name",
+          "type": "string"
+        }
+      ],
+      "methods": []
+    },
+    {
+      "id": "c3",
+      "name": "PeriodicTask",
+      "type": "class",
+      "stereotype": "none",
+      "attributes": [
+        {
+          "name": "periodicity",
+          "type": "string"
+        }
+      ],
+      "methods": []
+    }
+  ],
+  "relationships": [
+    {
+      "id": "r1",
+      "name": "none",
+      "type": "association",
+      "direction": "none",
+      "source": "Worker",
+      "target": "PeriodicTask",
+      "source_cardinality": "0..1",
+      "target_cardinality": "*"
+    },
+    {
+      "id": "r2",
+      "name": "none",
+      "type": "inheritance",
+      "direction": "sourceToTarget",
+      "source": "PeriodicTask",
+      "target": "Task",
+      "source_cardinality": "none",
+      "target_cardinality": "none"
+    }
+  ]
+}

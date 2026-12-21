@@ -1,0 +1,74 @@
+{
+  "id": "M1",
+  "name": "Unnamed",
+  "classes": [
+    {
+      "id": "C1",
+      "name": "Family",
+      "type": "class",
+      "stereotype": "none",
+      "attributes": [
+        {
+          "name": "familyName",
+          "type": "String"
+        }
+      ],
+      "methods": []
+    },
+    {
+      "id": "C2",
+      "name": "FamilyMember",
+      "type": "class",
+      "stereotype": "none",
+      "attributes": [
+        {
+          "name": "memberName",
+          "type": "String"
+        }
+      ],
+      "methods": []
+    }
+  ],
+  "relationships": [
+    {
+      "id": "R1",
+      "name": "father",
+      "type": "association",
+      "direction": "none",
+      "source": "Family",
+      "target": "FamilyMember",
+      "source_cardinality": "*",
+      "target_cardinality": "1"
+    },
+    {
+      "id": "R2",
+      "name": "mother",
+      "type": "association",
+      "direction": "none",
+      "source": "Family",
+      "target": "FamilyMember",
+      "source_cardinality": "*",
+      "target_cardinality": "1"
+    },
+    {
+      "id": "R3",
+      "name": "sons",
+      "type": "association",
+      "direction": "none",
+      "source": "Family",
+      "target": "FamilyMember",
+      "source_cardinality": "0..1",
+      "target_cardinality": "*"
+    },
+    {
+      "id": "R4",
+      "name": "daughters",
+      "type": "association",
+      "direction": "none",
+      "source": "Family",
+      "target": "FamilyMember",
+      "source_cardinality": "0..1",
+      "target_cardinality": "*"
+    }
+  ]
+}

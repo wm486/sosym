@@ -1,0 +1,93 @@
+{
+  "id": "sketch_uml_001",
+  "name": "System User Hierarchy",
+  "classes": [
+    {
+      "id": "cls_1",
+      "name": "SystemUser",
+      "type": "class",
+      "stereotype": "none",
+      "attributes": [
+        {
+          "name": "code",
+          "type": "integer",
+          "visibility": "package"
+        }
+      ],
+      "methods": []
+    },
+    {
+      "id": "cls_2",
+      "name": "Customer",
+      "type": "class",
+      "stereotype": "none",
+      "attributes": [
+        {
+          "name": "customerNo",
+          "type": "String",
+          "visibility": "package"
+        },
+        {
+          "name": "loyaltyCard",
+          "type": "Boolean",
+          "visibility": "package"
+        }
+      ],
+      "methods": []
+    },
+    {
+      "id": "cls_3",
+      "name": "Staff",
+      "type": "class",
+      "stereotype": "none",
+      "attributes": [
+        {
+          "name": "staffId",
+          "type": "String",
+          "visibility": "package"
+        }
+      ],
+      "methods": []
+    },
+    {
+      "id": "cls_4",
+      "name": "Administrator",
+      "type": "class",
+      "stereotype": "none",
+      "attributes": [],
+      "methods": []
+    }
+  ],
+  "relationships": [
+    {
+      "id": "rel_1",
+      "name": "none",
+      "type": "inheritance",
+      "direction": "sourceToTarget",
+      "source": "Customer",
+      "target": "SystemUser",
+      "source_cardinality": "none",
+      "target_cardinality": "none"
+    },
+    {
+      "id": "rel_2",
+      "name": "none",
+      "type": "inheritance",
+      "direction": "sourceToTarget",
+      "source": "Staff",
+      "target": "SystemUser",
+      "source_cardinality": "none",
+      "target_cardinality": "none"
+    },
+    {
+      "id": "rel_3",
+      "name": "none",
+      "type": "inheritance",
+      "direction": "sourceToTarget",
+      "source": "Administrator",
+      "target": "SystemUser",
+      "source_cardinality": "none",
+      "target_cardinality": "none"
+    }
+  ]
+}

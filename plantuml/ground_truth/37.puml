@@ -1,0 +1,25 @@
+@startuml
+' Diagram ID: model<U+002D>1
+title 37.json
+skinparam classAttributeIconSize 0
+hide empty members
+
+' Class ID: cls<U+002D>Engine
+class "Engine" as C1 {
+  {field} rpm : int
+}
+
+' Class ID: cls<U+002D>TemperatureSensor
+class "Temperature Sensor" as C2 {
+}
+
+' Class ID: cls<U+002D>Display
+class "Display" as C3 {
+}
+
+' Relationship ID: rel<U+002D>Engine<U+002D>TemperatureSensor
+C1 "1" -- "1" C2
+' Relationship ID: rel<U+002D>Engine<U+002D>Display
+C1 "1" -- "1" C3
+
+@enduml

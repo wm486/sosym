@@ -1,0 +1,94 @@
+{
+  "id": "model-security-system",
+  "name": "SecuritySystem",
+  "classes": [
+    {
+      "id": "class-SecuritySystem",
+      "name": "SecuritySystem",
+      "type": "class",
+      "stereotype": "none",
+      "attributes": [
+        {
+          "name": "location",
+          "type": "string"
+        }
+      ],
+      "methods": []
+    },
+    {
+      "id": "class-Monitor",
+      "name": "Monitor",
+      "type": "class",
+      "stereotype": "none",
+      "attributes": [
+        {
+          "name": "location",
+          "type": "int"
+        },
+        {
+          "name": "mode",
+          "type": "int"
+        }
+      ],
+      "methods": []
+    },
+    {
+      "id": "class-Alarm",
+      "name": "Alarm",
+      "type": "class",
+      "stereotype": "none",
+      "attributes": [
+        {
+          "name": "on",
+          "type": "Boolean"
+        }
+      ],
+      "methods": []
+    },
+    {
+      "id": "class-Controller",
+      "name": "Controller",
+      "type": "class",
+      "stereotype": "none",
+      "attributes": [
+        {
+          "name": "active",
+          "type": "Boolean"
+        }
+      ],
+      "methods": []
+    }
+  ],
+  "relationships": [
+    {
+      "id": "rel-1",
+      "name": "monitors",
+      "type": "association",
+      "direction": "none",
+      "source": "SecuritySystem",
+      "target": "Monitor",
+      "source_cardinality": "1",
+      "target_cardinality": "*"
+    },
+    {
+      "id": "rel-2",
+      "name": "alarms",
+      "type": "association",
+      "direction": "none",
+      "source": "SecuritySystem",
+      "target": "Alarm",
+      "source_cardinality": "1",
+      "target_cardinality": "*"
+    },
+    {
+      "id": "rel-3",
+      "name": "none",
+      "type": "association",
+      "direction": "none",
+      "source": "SecuritySystem",
+      "target": "Controller",
+      "source_cardinality": "1",
+      "target_cardinality": "1"
+    }
+  ]
+}

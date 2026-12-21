@@ -1,0 +1,84 @@
+{
+  "id": "model-1",
+  "name": "",
+  "classes": [
+    {
+      "id": "c1",
+      "name": "Student",
+      "type": "class",
+      "attributes": [
+        {
+          "name": "id",
+          "type": "String"
+        },
+        {
+          "name": "name",
+          "type": "String"
+        },
+        {
+          "name": "year",
+          "type": "int"
+        }
+      ],
+      "methods": []
+    },
+    {
+      "id": "c2",
+      "name": "Course",
+      "type": "class",
+      "attributes": [
+        {
+          "name": "code",
+          "type": "String"
+        },
+        {
+          "name": "credits",
+          "type": "int"
+        }
+      ],
+      "methods": []
+    },
+    {
+      "id": "c3",
+      "name": "BSc Student",
+      "type": "class",
+      "attributes": [],
+      "methods": []
+    },
+    {
+      "id": "c4",
+      "name": "MSc Student",
+      "type": "class",
+      "attributes": [],
+      "methods": []
+    }
+  ],
+  "relationships": [
+    {
+      "id": "r1",
+      "name": "attends",
+      "type": "association",
+      "direction": "none",
+      "source": "Student",
+      "target": "Course",
+      "source_cardinality": "*",
+      "target_cardinality": "*"
+    },
+    {
+      "id": "r2",
+      "name": "none",
+      "type": "inheritance",
+      "direction": "sourceToTarget",
+      "source": "BSc Student",
+      "target": "Student"
+    },
+    {
+      "id": "r3",
+      "name": "none",
+      "type": "inheritance",
+      "direction": "sourceToTarget",
+      "source": "MSc Student",
+      "target": "Student"
+    }
+  ]
+}

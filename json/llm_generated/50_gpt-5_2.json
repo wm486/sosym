@@ -1,0 +1,67 @@
+{
+  "id": "model-1",
+  "name": "none",
+  "classes": [
+    {
+      "id": "class-Worker",
+      "name": "Worker",
+      "type": "class",
+      "stereotype": "none",
+      "attributes": [
+        {
+          "name": "name",
+          "type": "string"
+        }
+      ],
+      "methods": []
+    },
+    {
+      "id": "class-Task",
+      "name": "Task",
+      "type": "class",
+      "stereotype": "none",
+      "attributes": [
+        {
+          "name": "name",
+          "type": "string"
+        }
+      ],
+      "methods": []
+    },
+    {
+      "id": "class-PeriodicTask",
+      "name": "PeriodicTask",
+      "type": "class",
+      "stereotype": "none",
+      "attributes": [
+        {
+          "name": "periodicity",
+          "type": "string"
+        }
+      ],
+      "methods": []
+    }
+  ],
+  "relationships": [
+    {
+      "id": "rel-1",
+      "name": "none",
+      "type": "inheritance",
+      "direction": "sourceToTarget",
+      "source": "PeriodicTask",
+      "target": "Task",
+      "source_cardinality": "none",
+      "target_cardinality": "none"
+    },
+    {
+      "id": "rel-2",
+      "name": "none",
+      "type": "association",
+      "direction": "none",
+      "source": "Worker",
+      "target": "PeriodicTask",
+      "source_cardinality": "0..1",
+      "target_cardinality": "*"
+    }
+  ]
+}

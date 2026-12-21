@@ -1,0 +1,96 @@
+@startuml
+' Diagram ID: e<U+002D>commerce<U+002D>system
+title 38<U+005F>mistral<U+002D>large<U+005F>2.json
+skinparam classAttributeIconSize 0
+hide empty members
+
+' Class ID: WebUser
+class "Web User" as C1 {
+  {field} +id : string
+  {field} +password : string
+  {field} +State : UserState
+}
+
+' Class ID: Customer
+class "Customer" as C2 {
+  {field} +id : string
+  {field} +address : string
+  {field} +phone : Phone
+  {field} +email : String
+}
+
+' Class ID: ShoppingCart
+class "Shopping Cart" as C3 {
+  {field} +date : string
+}
+
+' Class ID: Account
+class "Account" as C4 {
+  {field} +id : string
+  {field} +address : string
+  {field} +isClosed : boolean
+  {field} +openDate : string
+  {field} +closedDate : string
+}
+
+' Class ID: LineItem
+class "Line Item" as C5 {
+  {field} +quantity : int
+  {field} +price : double
+}
+
+' Class ID: Product
+class "Product" as C6 {
+  {field} +id : string
+  {field} +name : string
+  {field} +Supplier : string
+}
+
+' Class ID: Order
+class "Order" as C7 {
+  {field} +number : string
+  {field} +date : string
+  {field} +shippedDate : string
+  {field} +address : string
+  {field} +status : string
+  {field} +total : double
+}
+
+' Class ID: Payment
+class "Payment" as C8 {
+  {field} +id : string
+  {field} +paidDate : string
+  {field} +total : double
+  {field} +details : string
+}
+
+' Automatically added: referenced by a relationship
+class "WebUser" as C9 {
+}
+
+' Relationship ID: rel1
+C9 "0..1" --> "1" C2
+' Relationship ID: rel2
+C2 "1" --> "1.." C4
+' Automatically added: referenced by a relationship
+class "ShoppingCart" as C10 {
+}
+
+' Relationship ID: rel3
+C2 "1" --> "1" C10
+' Automatically added: referenced by a relationship
+class "LineItem" as C11 {
+}
+
+' Relationship ID: rel4
+C10 "1" --> C11
+' Relationship ID: rel5
+C11 --> "1" C6
+' Relationship ID: rel6
+C4 "1" --> C7
+' Relationship ID: rel7
+C7 "1" --> C11
+' Relationship ID: rel8
+C7 "1" --> C8
+
+@enduml

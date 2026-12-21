@@ -1,0 +1,178 @@
+{
+  "id": "healthcare_system",
+  "name": "HealthcareSystem",
+  "classes": [
+    {
+      "id": "user",
+      "name": "User",
+      "type": "class",
+      "stereotype": "none",
+      "attributes": [
+        {
+          "name": "creationDate",
+          "type": "Date",
+          "visibility": "public"
+        },
+        {
+          "name": "profilePicture",
+          "type": "Image",
+          "visibility": "public"
+        },
+        {
+          "name": "name",
+          "type": "Str",
+          "visibility": "public"
+        },
+        {
+          "name": "surname",
+          "type": "Str",
+          "visibility": "public"
+        },
+        {
+          "name": "dateOfBirth",
+          "type": "Date",
+          "visibility": "public"
+        },
+        {
+          "name": "sex",
+          "type": "str",
+          "visibility": "public"
+        },
+        {
+          "name": "email",
+          "type": "str",
+          "visibility": "public"
+        },
+        {
+          "name": "phone",
+          "type": "str",
+          "visibility": "public"
+        },
+        {
+          "name": "address",
+          "type": "str",
+          "visibility": "public"
+        }
+      ],
+      "methods": []
+    },
+    {
+      "id": "admin",
+      "name": "Admin",
+      "type": "class",
+      "stereotype": "none",
+      "attributes": [],
+      "methods": []
+    },
+    {
+      "id": "staff",
+      "name": "Staff",
+      "type": "class",
+      "stereotype": "none",
+      "attributes": [],
+      "methods": []
+    },
+    {
+      "id": "nurse",
+      "name": "Nurse",
+      "type": "class",
+      "stereotype": "none",
+      "attributes": [],
+      "methods": []
+    },
+    {
+      "id": "assistant",
+      "name": "Assistant",
+      "type": "class",
+      "stereotype": "none",
+      "attributes": [],
+      "methods": []
+    },
+    {
+      "id": "doctor",
+      "name": "Doctor",
+      "type": "class",
+      "stereotype": "none",
+      "attributes": [],
+      "methods": []
+    },
+    {
+      "id": "patient",
+      "name": "Patient",
+      "type": "class",
+      "stereotype": "none",
+      "attributes": [],
+      "methods": []
+    },
+    {
+      "id": "transport",
+      "name": "Transport",
+      "type": "class",
+      "stereotype": "none",
+      "attributes": [],
+      "methods": []
+    }
+  ],
+  "relationships": [
+    {
+      "id": "user_admin",
+      "name": "none",
+      "type": "inheritance",
+      "direction": "sourceToTarget",
+      "source": "Admin",
+      "target": "User",
+      "source_cardinality": "none",
+      "target_cardinality": "none"
+    },
+    {
+      "id": "user_staff",
+      "name": "none",
+      "type": "inheritance",
+      "direction": "sourceToTarget",
+      "source": "Staff",
+      "target": "User",
+      "source_cardinality": "none",
+      "target_cardinality": "none"
+    },
+    {
+      "id": "staff_nurse",
+      "name": "none",
+      "type": "inheritance",
+      "direction": "sourceToTarget",
+      "source": "Nurse",
+      "target": "Staff",
+      "source_cardinality": "none",
+      "target_cardinality": "none"
+    },
+    {
+      "id": "staff_assistant",
+      "name": "none",
+      "type": "inheritance",
+      "direction": "sourceToTarget",
+      "source": "Assistant",
+      "target": "Staff",
+      "source_cardinality": "none",
+      "target_cardinality": "none"
+    },
+    {
+      "id": "staff_doctor",
+      "name": "none",
+      "type": "inheritance",
+      "direction": "sourceToTarget",
+      "source": "Doctor",
+      "target": "Staff",
+      "source_cardinality": "none",
+      "target_cardinality": "none"
+    },
+    {
+      "id": "user_patient",
+      "name": "none",
+      "type": "inheritance",
+      "direction": "sourceToTarget",
+      "source": "Patient",
+      "target": "User",
+      "source_cardinality": "none",
+      "target_cardinality": "none"
+    }
+  ]
+}

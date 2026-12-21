@@ -1,0 +1,80 @@
+{
+  "id": "uml-sketch-001",
+  "name": "RealEstateSystem",
+  "classes": [
+    {
+      "id": "class-1",
+      "name": "Property",
+      "type": "class",
+      "stereotype": "none",
+      "attributes": [
+        {
+          "name": "price",
+          "type": "double",
+          "visibility": "public"
+        },
+        {
+          "name": "postcode",
+          "type": "String",
+          "visibility": "public"
+        }
+      ],
+      "methods": []
+    },
+    {
+      "id": "class-2",
+      "name": "Vendor",
+      "type": "class",
+      "stereotype": "none",
+      "attributes": [
+        {
+          "name": "name",
+          "type": "String",
+          "visibility": "public"
+        }
+      ],
+      "methods": []
+    },
+    {
+      "id": "class-3",
+      "name": "Estate Agent",
+      "type": "class",
+      "stereotype": "none",
+      "attributes": [
+        {
+          "name": "name",
+          "type": "String",
+          "visibility": "public"
+        },
+        {
+          "name": "email",
+          "type": "String",
+          "visibility": "public"
+        }
+      ],
+      "methods": []
+    }
+  ],
+  "relationships": [
+    {
+      "id": "rel-1",
+      "name": "sells",
+      "type": "association",
+      "direction": "none",
+      "source": "Property",
+      "target": "Vendor",
+      "source_cardinality": "",
+      "target_cardinality": ""
+    },
+    {
+      "id": "rel-2",
+      "name": "none",
+      "type": "association",
+      "direction": "none",
+      "source": "Estate Agent",
+      "target": "Property",
+      "source_cardinality": "0..1",
+      "target_cardinality": ""
+    }
+  ]
+}

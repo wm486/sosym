@@ -1,0 +1,167 @@
+{
+  "id": "diagram_001",
+  "name": "Order Payment System",
+  "classes": [
+    {
+      "id": "class_customer",
+      "name": "Customer",
+      "type": "class",
+      "stereotype": "none",
+      "attributes": [
+        {
+          "name": "name",
+          "type": "",
+          "visibility": ""
+        },
+        {
+          "name": "address",
+          "type": "",
+          "visibility": ""
+        }
+      ],
+      "methods": []
+    },
+    {
+      "id": "class_order",
+      "name": "Order",
+      "type": "class",
+      "stereotype": "none",
+      "attributes": [
+        {
+          "name": "date",
+          "type": "",
+          "visibility": ""
+        },
+        {
+          "name": "status",
+          "type": "",
+          "visibility": ""
+        }
+      ],
+      "methods": []
+    },
+    {
+      "id": "class_payment",
+      "name": "Payment",
+      "type": "class",
+      "stereotype": "none",
+      "attributes": [
+        {
+          "name": "amount",
+          "type": "",
+          "visibility": ""
+        }
+      ],
+      "methods": []
+    },
+    {
+      "id": "class_credit",
+      "name": "Credit",
+      "type": "class",
+      "stereotype": "none",
+      "attributes": [
+        {
+          "name": "number",
+          "type": "",
+          "visibility": ""
+        },
+        {
+          "name": "type",
+          "type": "",
+          "visibility": ""
+        },
+        {
+          "name": "ExpDate",
+          "type": "",
+          "visibility": ""
+        }
+      ],
+      "methods": []
+    },
+    {
+      "id": "class_cash",
+      "name": "Cash",
+      "type": "class",
+      "stereotype": "none",
+      "attributes": [
+        {
+          "name": "cashtender",
+          "type": "",
+          "visibility": ""
+        }
+      ],
+      "methods": []
+    },
+    {
+      "id": "class_check",
+      "name": "Check",
+      "type": "class",
+      "stereotype": "none",
+      "attributes": [
+        {
+          "name": "name",
+          "type": "",
+          "visibility": ""
+        },
+        {
+          "name": "bank",
+          "type": "",
+          "visibility": ""
+        }
+      ],
+      "methods": []
+    }
+  ],
+  "relationships": [
+    {
+      "id": "rel_customer_order",
+      "name": "none",
+      "type": "association",
+      "direction": "none",
+      "source": "Customer",
+      "target": "Order",
+      "source_cardinality": "1",
+      "target_cardinality": "0.."
+    },
+    {
+      "id": "rel_order_payment",
+      "name": "none",
+      "type": "association",
+      "direction": "none",
+      "source": "Order",
+      "target": "Payment",
+      "source_cardinality": "1",
+      "target_cardinality": "1.."
+    },
+    {
+      "id": "rel_credit_payment",
+      "name": "none",
+      "type": "inheritance",
+      "direction": "sourceToTarget",
+      "source": "Credit",
+      "target": "Payment",
+      "source_cardinality": "none",
+      "target_cardinality": "none"
+    },
+    {
+      "id": "rel_cash_payment",
+      "name": "none",
+      "type": "inheritance",
+      "direction": "sourceToTarget",
+      "source": "Cash",
+      "target": "Payment",
+      "source_cardinality": "none",
+      "target_cardinality": "none"
+    },
+    {
+      "id": "rel_check_payment",
+      "name": "none",
+      "type": "inheritance",
+      "direction": "sourceToTarget",
+      "source": "Check",
+      "target": "Payment",
+      "source_cardinality": "none",
+      "target_cardinality": "none"
+    }
+  ]
+}

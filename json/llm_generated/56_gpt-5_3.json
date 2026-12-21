@@ -1,0 +1,154 @@
+{
+  "id": "model-1",
+  "name": "UnnamedSystem",
+  "classes": [
+    {
+      "id": "cls-1",
+      "name": "Order",
+      "type": "class",
+      "attributes": [
+        {
+          "name": "dateReceived"
+        },
+        {
+          "name": "isPrepaid"
+        },
+        {
+          "name": "number"
+        },
+        {
+          "name": "price"
+        }
+      ],
+      "methods": []
+    },
+    {
+      "id": "cls-2",
+      "name": "Customer",
+      "type": "class",
+      "attributes": [
+        {
+          "name": "name"
+        },
+        {
+          "name": "address"
+        }
+      ],
+      "methods": []
+    },
+    {
+      "id": "cls-3",
+      "name": "Corporate Customer",
+      "type": "class",
+      "attributes": [
+        {
+          "name": "contact"
+        },
+        {
+          "name": "creditRate"
+        },
+        {
+          "name": "creditLimit"
+        }
+      ],
+      "methods": []
+    },
+    {
+      "id": "cls-4",
+      "name": "Personal Customer",
+      "type": "class",
+      "attributes": [
+        {
+          "name": "creditCard"
+        }
+      ],
+      "methods": []
+    },
+    {
+      "id": "cls-5",
+      "name": "OrderLine",
+      "type": "class",
+      "attributes": [
+        {
+          "name": "quantity"
+        },
+        {
+          "name": "price"
+        }
+      ],
+      "methods": []
+    },
+    {
+      "id": "cls-6",
+      "name": "Product",
+      "type": "class",
+      "attributes": [],
+      "methods": []
+    },
+    {
+      "id": "cls-7",
+      "name": "Employee",
+      "type": "class",
+      "attributes": [],
+      "methods": []
+    }
+  ],
+  "relationships": [
+    {
+      "id": "rel-1",
+      "name": "none",
+      "type": "association",
+      "direction": "none",
+      "source": "Order",
+      "target": "Customer",
+      "source_cardinality": "*",
+      "target_cardinality": "1"
+    },
+    {
+      "id": "rel-2",
+      "name": "none",
+      "type": "association",
+      "direction": "none",
+      "source": "Order",
+      "target": "OrderLine",
+      "source_cardinality": "none",
+      "target_cardinality": "*"
+    },
+    {
+      "id": "rel-3",
+      "name": "none",
+      "type": "association",
+      "direction": "none",
+      "source": "OrderLine",
+      "target": "Product",
+      "source_cardinality": "*",
+      "target_cardinality": "1"
+    },
+    {
+      "id": "rel-4",
+      "name": "none",
+      "type": "association",
+      "direction": "none",
+      "source": "Corporate Customer",
+      "target": "Employee",
+      "source_cardinality": "*",
+      "target_cardinality": "0..1"
+    },
+    {
+      "id": "rel-5",
+      "name": "none",
+      "type": "inheritance",
+      "direction": "none",
+      "source": "Corporate Customer",
+      "target": "Customer"
+    },
+    {
+      "id": "rel-6",
+      "name": "none",
+      "type": "inheritance",
+      "direction": "none",
+      "source": "Personal Customer",
+      "target": "Customer"
+    }
+  ]
+}

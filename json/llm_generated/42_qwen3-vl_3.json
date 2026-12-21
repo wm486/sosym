@@ -1,0 +1,88 @@
+{
+  "id": "sketch-uml-001",
+  "name": "Property Management System",
+  "classes": [
+    {
+      "id": "class-1",
+      "name": "Tenant",
+      "type": "class",
+      "stereotype": "none",
+      "attributes": [],
+      "methods": []
+    },
+    {
+      "id": "class-2",
+      "name": "House",
+      "type": "class",
+      "stereotype": "none",
+      "attributes": [],
+      "methods": []
+    },
+    {
+      "id": "class-3",
+      "name": "Maintenance Agency",
+      "type": "class",
+      "stereotype": "none",
+      "attributes": [],
+      "methods": []
+    },
+    {
+      "id": "class-4",
+      "name": "Real Estate Agency",
+      "type": "class",
+      "stereotype": "none",
+      "attributes": [],
+      "methods": []
+    },
+    {
+      "id": "class-5",
+      "name": "Landlord",
+      "type": "class",
+      "stereotype": "none",
+      "attributes": [],
+      "methods": []
+    }
+  ],
+  "relationships": [
+    {
+      "id": "rel-1",
+      "name": "lease",
+      "type": "association",
+      "direction": "none",
+      "source": "Tenant",
+      "target": "House",
+      "source_cardinality": "0..1",
+      "target_cardinality": ""
+    },
+    {
+      "id": "rel-2",
+      "name": "maintain",
+      "type": "association",
+      "direction": "none",
+      "source": "Maintenance Agency",
+      "target": "House",
+      "source_cardinality": "0..1",
+      "target_cardinality": ""
+    },
+    {
+      "id": "rel-3",
+      "name": "none",
+      "type": "association",
+      "direction": "none",
+      "source": "House",
+      "target": "Real Estate Agency",
+      "source_cardinality": "",
+      "target_cardinality": ""
+    },
+    {
+      "id": "rel-4",
+      "name": "none",
+      "type": "association",
+      "direction": "none",
+      "source": "House",
+      "target": "Landlord",
+      "source_cardinality": "",
+      "target_cardinality": ""
+    }
+  ]
+}

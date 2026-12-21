@@ -1,0 +1,42 @@
+{
+  "id": "diagram_001",
+  "name": "Location Diagram",
+  "classes": [
+    {
+      "id": "class_location",
+      "name": "Location",
+      "type": "class",
+      "stereotype": "none",
+      "attributes": [
+        {
+          "name": "x",
+          "type": "double",
+          "visibility": "package"
+        },
+        {
+          "name": "y",
+          "type": "double",
+          "visibility": "package"
+        },
+        {
+          "name": "label",
+          "type": "String",
+          "visibility": "package"
+        }
+      ],
+      "methods": []
+    }
+  ],
+  "relationships": [
+    {
+      "id": "rel_001",
+      "name": "neighbour",
+      "type": "association",
+      "direction": "none",
+      "source": "Location",
+      "target": "Location",
+      "source_cardinality": "",
+      "target_cardinality": ""
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "id": "system_01",
+  "name": "Company Management System",
+  "classes": [
+    {
+      "id": "class_01",
+      "name": "Company",
+      "type": "class",
+      "stereotype": "none",
+      "attributes": [],
+      "methods": []
+    },
+    {
+      "id": "class_02",
+      "name": "Division",
+      "type": "class",
+      "stereotype": "none",
+      "attributes": [],
+      "methods": []
+    }
+  ],
+  "relationships": [
+    {
+      "id": "rel_01",
+      "name": "divisions",
+      "type": "association",
+      "direction": "sourceToTarget",
+      "source": "Company",
+      "target": "Division",
+      "source_cardinality": "none",
+      "target_cardinality": ""
+    }
+  ]
+}

@@ -1,0 +1,275 @@
+{
+  "id": "system_001",
+  "name": "Restaurant Management System",
+  "classes": [
+    {
+      "id": "cls_person",
+      "name": "Person",
+      "type": "class",
+      "stereotype": "none",
+      "attributes": [
+        {
+          "name": "name",
+          "type": "string",
+          "visibility": "public"
+        },
+        {
+          "name": "address",
+          "type": "string",
+          "visibility": "public"
+        },
+        {
+          "name": "phone",
+          "type": "string",
+          "visibility": "public"
+        }
+      ],
+      "methods": []
+    },
+    {
+      "id": "cls_restaurant",
+      "name": "Restaurant",
+      "type": "class",
+      "stereotype": "none",
+      "attributes": [
+        {
+          "name": "name",
+          "type": "string",
+          "visibility": "public"
+        },
+        {
+          "name": "address",
+          "type": "string",
+          "visibility": "public"
+        },
+        {
+          "name": "phone",
+          "type": "string",
+          "visibility": "public"
+        },
+        {
+          "name": "website",
+          "type": "string",
+          "visibility": "public"
+        }
+      ],
+      "methods": []
+    },
+    {
+      "id": "cls_customer",
+      "name": "Customer",
+      "type": "class",
+      "stereotype": "none",
+      "attributes": [
+        {
+          "name": "name",
+          "type": "string",
+          "visibility": "public"
+        },
+        {
+          "name": "reservation",
+          "type": "string",
+          "visibility": "public"
+        },
+        {
+          "name": "allergies",
+          "type": "string",
+          "visibility": "public"
+        }
+      ],
+      "methods": []
+    },
+    {
+      "id": "cls_staff",
+      "name": "Staff",
+      "type": "class",
+      "stereotype": "none",
+      "attributes": [
+        {
+          "name": "name",
+          "type": "str",
+          "visibility": "public"
+        },
+        {
+          "name": "address",
+          "type": "str",
+          "visibility": "public"
+        },
+        {
+          "name": "phone",
+          "type": "str",
+          "visibility": "public"
+        }
+      ],
+      "methods": []
+    },
+    {
+      "id": "cls_waiting_staff",
+      "name": "Waiting Staff",
+      "type": "class",
+      "stereotype": "none",
+      "attributes": [],
+      "methods": []
+    },
+    {
+      "id": "cls_cleaning_staff",
+      "name": "Cleaning Staff",
+      "type": "class",
+      "stereotype": "none",
+      "attributes": [],
+      "methods": []
+    },
+    {
+      "id": "cls_cooking_staff",
+      "name": "Cooking Staff",
+      "type": "class",
+      "stereotype": "none",
+      "attributes": [],
+      "methods": []
+    },
+    {
+      "id": "cls_waiter",
+      "name": "Waiter",
+      "type": "class",
+      "stereotype": "none",
+      "attributes": [],
+      "methods": []
+    },
+    {
+      "id": "cls_sommelier",
+      "name": "Sommelier",
+      "type": "class",
+      "stereotype": "none",
+      "attributes": [],
+      "methods": []
+    },
+    {
+      "id": "cls_cleaner",
+      "name": "Cleaner",
+      "type": "class",
+      "stereotype": "none",
+      "attributes": [],
+      "methods": []
+    },
+    {
+      "id": "cls_souschef",
+      "name": "Sous-chef",
+      "type": "class",
+      "stereotype": "none",
+      "attributes": [],
+      "methods": []
+    }
+  ],
+  "relationships": [
+    {
+      "id": "rel_001",
+      "name": "none",
+      "type": "association",
+      "direction": "none",
+      "source": "Person",
+      "target": "Restaurant",
+      "source_cardinality": "",
+      "target_cardinality": ""
+    },
+    {
+      "id": "rel_002",
+      "name": "none",
+      "type": "inheritance",
+      "direction": "targetToSource",
+      "source": "Customer",
+      "target": "Person",
+      "source_cardinality": "none",
+      "target_cardinality": "none"
+    },
+    {
+      "id": "rel_003",
+      "name": "none",
+      "type": "inheritance",
+      "direction": "targetToSource",
+      "source": "Staff",
+      "target": "Person",
+      "source_cardinality": "none",
+      "target_cardinality": "none"
+    },
+    {
+      "id": "rel_004",
+      "name": "none",
+      "type": "association",
+      "direction": "none",
+      "source": "Customer",
+      "target": "Waiting Staff",
+      "source_cardinality": "",
+      "target_cardinality": ""
+    },
+    {
+      "id": "rel_005",
+      "name": "none",
+      "type": "inheritance",
+      "direction": "targetToSource",
+      "source": "Waiting Staff",
+      "target": "Staff",
+      "source_cardinality": "none",
+      "target_cardinality": "none"
+    },
+    {
+      "id": "rel_006",
+      "name": "none",
+      "type": "inheritance",
+      "direction": "targetToSource",
+      "source": "Cleaning Staff",
+      "target": "Staff",
+      "source_cardinality": "none",
+      "target_cardinality": "none"
+    },
+    {
+      "id": "rel_007",
+      "name": "none",
+      "type": "inheritance",
+      "direction": "targetToSource",
+      "source": "Cooking Staff",
+      "target": "Staff",
+      "source_cardinality": "none",
+      "target_cardinality": "none"
+    },
+    {
+      "id": "rel_008",
+      "name": "none",
+      "type": "inheritance",
+      "direction": "targetToSource",
+      "source": "Waiter",
+      "target": "Waiting Staff",
+      "source_cardinality": "none",
+      "target_cardinality": "none"
+    },
+    {
+      "id": "rel_009",
+      "name": "none",
+      "type": "inheritance",
+      "direction": "targetToSource",
+      "source": "Sommelier",
+      "target": "Waiting Staff",
+      "source_cardinality": "none",
+      "target_cardinality": "none"
+    },
+    {
+      "id": "rel_010",
+      "name": "none",
+      "type": "inheritance",
+      "direction": "targetToSource",
+      "source": "Cleaner",
+      "target": "Cleaning Staff",
+      "source_cardinality": "none",
+      "target_cardinality": "none"
+    },
+    {
+      "id": "rel_011",
+      "name": "none",
+      "type": "inheritance",
+      "direction": "targetToSource",
+      "source": "Sous-chef",
+      "target": "Cooking Staff",
+      "source_cardinality": "none",
+      "target_cardinality": "none"
+    }
+  ]
+}

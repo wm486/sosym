@@ -1,0 +1,46 @@
+@startuml
+' Diagram ID: university<U+005F>model
+title 53<U+005F>mistral<U+002D>large<U+005F>2.json
+skinparam classAttributeIconSize 0
+hide empty members
+
+' Class ID: student
+class "Student" as C1 {
+  {field} +name : string
+  {field} +address : string
+  {field} +phone : string
+  {field} +id : string
+  {field} +mark : float
+}
+
+' Class ID: enrollment
+class "Enrollment" as C2 {
+  {field} +marks : float
+}
+
+' Class ID: seminar
+class "Seminar" as C3 {
+  {field} +name : string
+  {field} +id : string
+  {field} +fees : float
+}
+
+' Class ID: professor
+class "Professor" as C4 {
+  {field} +name : string
+  {field} +address : string
+  {field} +phone : string
+  {field} +email : string
+  {field} +salary : float
+}
+
+' Relationship ID: enrollment<U+005F>student
+C1 "1" --> C2 : enrolled
+' Relationship ID: enrollment<U+005F>seminar
+C2 --> "1" C3 : in
+' Relationship ID: seminar<U+005F>professor
+C4 "1" --> C3 : instructs
+' Relationship ID: student<U+005F>waiting<U+005F>list
+C1 "0.." -- "0.." C3 : on waiting list
+
+@enduml

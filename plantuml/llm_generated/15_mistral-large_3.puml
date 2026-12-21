@@ -1,0 +1,29 @@
+@startuml
+' Diagram ID: decorator<U+005F>pattern<U+005F>sketch
+title 15<U+005F>mistral<U+002D>large<U+005F>3.json
+skinparam classAttributeIconSize 0
+hide empty members
+
+' Class ID: component
+interface "Component" as C1 {
+  {field} -attrA : string
+}
+
+' Class ID: concrete<U+005F>component
+class "ConcreteComponent" as C2 {
+  {field} -attrB : string
+}
+
+' Class ID: decorator
+class "Decorator" as C3 {
+  {field} -component : Component
+}
+
+' Relationship ID: inheritance<U+005F>1
+C2 --|> C1
+' Relationship ID: inheritance<U+005F>2
+C3 --|> C1
+' Relationship ID: association<U+005F>1
+C3 -- C1
+
+@enduml

@@ -1,0 +1,51 @@
+@startuml
+' Diagram ID: uml<U+005F>model<U+005F>01
+title 1<U+005F>gemma<U+002D>4<U+005F>1.json
+skinparam classAttributeIconSize 0
+hide empty members
+
+' Class ID: cls<U+005F>order
+class "Order" as C1 {
+  {field} +date
+  {field} +prepared
+  {field} +number
+  {field} +price
+}
+
+' Class ID: cls<U+005F>customer
+class "Customer" as C2 {
+  {field} +name
+  {field} +address
+  {field} +ratings
+}
+
+' Class ID: cls<U+005F>orderline
+class "OrderLine" as C3 {
+  {field} +Product
+  {field} +Price
+  {field} +Quantity
+}
+
+' Class ID: cls<U+005F>corporate
+class "Corporate" as C4 {
+  {field} +name
+  {field} +rating
+  {field} +limit
+}
+
+' Class ID: cls<U+005F>personal
+class "Personal" as C5 {
+  {field} +Id
+  {field} +contact
+}
+
+' Relationship ID: rel<U+005F>order<U+005F>customer
+C1 "n" -- "1" C2
+' Relationship ID: rel<U+005F>order<U+005F>orderline
+C1 "1" -- "n" C3
+' Relationship ID: rel<U+005F>corporate<U+005F>customer
+C4 --|> C2
+' Relationship ID: rel<U+005F>personal<U+005F>customer
+C5 --|> C2
+
+@enduml

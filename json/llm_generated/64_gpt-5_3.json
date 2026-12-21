@@ -1,0 +1,122 @@
+{
+  "id": "model-journey-route-1",
+  "name": "Unspecified",
+  "classes": [
+    {
+      "id": "cls-journey",
+      "name": "Journey",
+      "type": "class",
+      "attributes": [
+        {
+          "name": "jId",
+          "type": "String"
+        }
+      ],
+      "methods": []
+    },
+    {
+      "id": "cls-route",
+      "name": "Route",
+      "type": "class",
+      "attributes": [
+        {
+          "name": "rId",
+          "type": "String"
+        }
+      ],
+      "methods": []
+    },
+    {
+      "id": "cls-place",
+      "name": "Place",
+      "type": "class",
+      "attributes": [
+        {
+          "name": "pId",
+          "type": "String"
+        },
+        {
+          "name": "name",
+          "type": "String"
+        },
+        {
+          "name": "x",
+          "type": "double"
+        },
+        {
+          "name": "y",
+          "type": "double"
+        }
+      ],
+      "methods": []
+    },
+    {
+      "id": "cls-transportmode",
+      "name": "TransportMode",
+      "type": "class",
+      "attributes": [
+        {
+          "name": "name",
+          "type": "String"
+        },
+        {
+          "name": "emissions",
+          "type": "double"
+        }
+      ],
+      "methods": []
+    }
+  ],
+  "relationships": [
+    {
+      "id": "rel-journey-route",
+      "name": "possibleRoutes",
+      "type": "association",
+      "direction": "none",
+      "source": "Journey",
+      "target": "Route",
+      "source_cardinality": "1",
+      "target_cardinality": "*"
+    },
+    {
+      "id": "rel-route-place-locations",
+      "name": "locations",
+      "type": "association",
+      "direction": "none",
+      "source": "Route",
+      "target": "Place",
+      "source_cardinality": "*",
+      "target_cardinality": "*"
+    },
+    {
+      "id": "rel-route-place-from",
+      "name": "from",
+      "type": "association",
+      "direction": "none",
+      "source": "Route",
+      "target": "Place",
+      "source_cardinality": "1",
+      "target_cardinality": "*"
+    },
+    {
+      "id": "rel-route-place-to",
+      "name": "to",
+      "type": "association",
+      "direction": "none",
+      "source": "Route",
+      "target": "Place",
+      "source_cardinality": "1",
+      "target_cardinality": "*"
+    },
+    {
+      "id": "rel-route-transportmode",
+      "name": "none",
+      "type": "association",
+      "direction": "none",
+      "source": "Route",
+      "target": "TransportMode",
+      "source_cardinality": "*",
+      "target_cardinality": "*"
+    }
+  ]
+}

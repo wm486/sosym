@@ -1,0 +1,46 @@
+{
+  "id": "system_01",
+  "name": "Task Management System",
+  "classes": [
+    {
+      "id": "class_01",
+      "name": "Task",
+      "type": "class",
+      "stereotype": "none",
+      "attributes": [
+        {
+          "name": "name",
+          "type": "string",
+          "visibility": "public"
+        }
+      ],
+      "methods": []
+    },
+    {
+      "id": "class_02",
+      "name": "Periodic Task",
+      "type": "class",
+      "stereotype": "none",
+      "attributes": [
+        {
+          "name": "periodicity",
+          "type": "String",
+          "visibility": "public"
+        }
+      ],
+      "methods": []
+    }
+  ],
+  "relationships": [
+    {
+      "id": "rel_01",
+      "name": "none",
+      "type": "inheritance",
+      "direction": "sourceToTarget",
+      "source": "Periodic Task",
+      "target": "Task",
+      "source_cardinality": "none",
+      "target_cardinality": "none"
+    }
+  ]
+}

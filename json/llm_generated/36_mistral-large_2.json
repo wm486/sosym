@@ -1,0 +1,289 @@
+{
+  "id": "hotel_management_system",
+  "name": "HotelManagementSystem",
+  "classes": [
+    {
+      "id": "manager",
+      "name": "Manager",
+      "type": "class",
+      "stereotype": "none",
+      "attributes": [
+        {
+          "name": "name",
+          "type": "string",
+          "visibility": "private"
+        },
+        {
+          "name": "id",
+          "type": "int",
+          "visibility": "private"
+        },
+        {
+          "name": "phone",
+          "type": "int",
+          "visibility": "private"
+        },
+        {
+          "name": "location",
+          "type": "string",
+          "visibility": "private"
+        }
+      ],
+      "methods": []
+    },
+    {
+      "id": "guest",
+      "name": "Guest",
+      "type": "class",
+      "stereotype": "none",
+      "attributes": [
+        {
+          "name": "name",
+          "type": "string",
+          "visibility": "private"
+        },
+        {
+          "name": "id",
+          "type": "int",
+          "visibility": "private"
+        },
+        {
+          "name": "phone",
+          "type": "string",
+          "visibility": "private"
+        },
+        {
+          "name": "address",
+          "type": "string",
+          "visibility": "private"
+        },
+        {
+          "name": "room",
+          "type": "int",
+          "visibility": "private"
+        }
+      ],
+      "methods": []
+    },
+    {
+      "id": "inventory",
+      "name": "Inventory",
+      "type": "class",
+      "stereotype": "none",
+      "attributes": [
+        {
+          "name": "type",
+          "type": "string",
+          "visibility": "private"
+        },
+        {
+          "name": "status",
+          "type": "string",
+          "visibility": "private"
+        }
+      ],
+      "methods": []
+    },
+    {
+      "id": "rooms",
+      "name": "Rooms",
+      "type": "class",
+      "stereotype": "none",
+      "attributes": [
+        {
+          "name": "number",
+          "type": "int",
+          "visibility": "private"
+        },
+        {
+          "name": "location",
+          "type": "string",
+          "visibility": "private"
+        }
+      ],
+      "methods": []
+    },
+    {
+      "id": "food",
+      "name": "Food",
+      "type": "class",
+      "stereotype": "none",
+      "attributes": [
+        {
+          "name": "id",
+          "type": "int",
+          "visibility": "private"
+        },
+        {
+          "name": "name",
+          "type": "string",
+          "visibility": "private"
+        }
+      ],
+      "methods": []
+    },
+    {
+      "id": "chef",
+      "name": "Chef",
+      "type": "class",
+      "stereotype": "none",
+      "attributes": [
+        {
+          "name": "name",
+          "type": "string",
+          "visibility": "private"
+        },
+        {
+          "name": "id",
+          "type": "int",
+          "visibility": "private"
+        },
+        {
+          "name": "location",
+          "type": "string",
+          "visibility": "private"
+        }
+      ],
+      "methods": []
+    },
+    {
+      "id": "receptionist",
+      "name": "Receptionist",
+      "type": "class",
+      "stereotype": "none",
+      "attributes": [
+        {
+          "name": "name",
+          "type": "string",
+          "visibility": "private"
+        },
+        {
+          "name": "id",
+          "type": "int",
+          "visibility": "private"
+        },
+        {
+          "name": "number",
+          "type": "string",
+          "visibility": "private"
+        },
+        {
+          "name": "location",
+          "type": "string",
+          "visibility": "private"
+        }
+      ],
+      "methods": []
+    },
+    {
+      "id": "bill",
+      "name": "Bill",
+      "type": "class",
+      "stereotype": "none",
+      "attributes": [
+        {
+          "name": "number",
+          "type": "int",
+          "visibility": "private"
+        },
+        {
+          "name": "guestName",
+          "type": "string",
+          "visibility": "private"
+        }
+      ],
+      "methods": []
+    },
+    {
+      "id": "housekeeping",
+      "name": "Housekeeping",
+      "type": "class",
+      "stereotype": "none",
+      "attributes": [
+        {
+          "name": "name",
+          "type": "string",
+          "visibility": "private"
+        },
+        {
+          "name": "id",
+          "type": "int",
+          "visibility": "private"
+        }
+      ],
+      "methods": []
+    }
+  ],
+  "relationships": [
+    {
+      "id": "rel1",
+      "name": "none",
+      "type": "association",
+      "direction": "none",
+      "source": "Manager",
+      "target": "Guest",
+      "source_cardinality": "1",
+      "target_cardinality": ""
+    },
+    {
+      "id": "rel2",
+      "name": "none",
+      "type": "association",
+      "direction": "none",
+      "source": "Manager",
+      "target": "Inventory",
+      "source_cardinality": "1",
+      "target_cardinality": "1.."
+    },
+    {
+      "id": "rel3",
+      "name": "none",
+      "type": "association",
+      "direction": "none",
+      "source": "Guest",
+      "target": "Rooms",
+      "source_cardinality": "",
+      "target_cardinality": ""
+    },
+    {
+      "id": "rel4",
+      "name": "none",
+      "type": "association",
+      "direction": "none",
+      "source": "Guest",
+      "target": "Bill",
+      "source_cardinality": "",
+      "target_cardinality": ""
+    },
+    {
+      "id": "rel5",
+      "name": "none",
+      "type": "association",
+      "direction": "none",
+      "source": "Receptionist",
+      "target": "Bill",
+      "source_cardinality": "1",
+      "target_cardinality": ""
+    },
+    {
+      "id": "rel6",
+      "name": "none",
+      "type": "association",
+      "direction": "none",
+      "source": "Chef",
+      "target": "Food",
+      "source_cardinality": "1..",
+      "target_cardinality": ""
+    },
+    {
+      "id": "rel7",
+      "name": "none",
+      "type": "association",
+      "direction": "none",
+      "source": "Housekeeping",
+      "target": "Rooms",
+      "source_cardinality": "1..",
+      "target_cardinality": ""
+    }
+  ]
+}

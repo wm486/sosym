@@ -1,0 +1,27 @@
+@startuml
+' Diagram ID: uml<U+005F>model<U+005F>01
+title 50<U+005F>gemma<U+002D>4<U+005F>1.json
+skinparam classAttributeIconSize 0
+hide empty members
+
+' Class ID: class<U+005F>task
+class "Task" as C1 {
+  {field} +name : string
+}
+
+' Class ID: class<U+005F>periodictask
+class "PeriodicTask" as C2 {
+  {field} +periodicity : string
+}
+
+' Class ID: class<U+005F>worker
+class "Worker" as C3 {
+  {field} +name : string
+}
+
+' Relationship ID: rel<U+005F>periodic<U+005F>task<U+005F>inheritance
+C2 --|> C1
+' Relationship ID: rel<U+005F>worker<U+005F>periodictask<U+005F>assoc
+C3 "0..1" -- C2
+
+@enduml

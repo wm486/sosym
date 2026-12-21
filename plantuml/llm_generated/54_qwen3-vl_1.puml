@@ -1,0 +1,53 @@
+@startuml
+' Diagram ID: sketch<U+005F>uml<U+005F>001
+title 54<U+005F>qwen3<U+002D>vl<U+005F>1.json
+skinparam classAttributeIconSize 0
+hide empty members
+
+' Class ID: class<U+005F>customer
+class "Customer" as C1 {
+  {field} +name : string
+  {field} +address : string
+}
+
+' Class ID: class<U+005F>order
+class "Order" as C2 {
+  {field} +date : Date
+  {field} +status : string
+}
+
+' Class ID: class<U+005F>payment
+class "Payment" as C3 {
+  {field} +amount : double
+}
+
+' Class ID: class<U+005F>credit
+class "Credit" as C4 {
+  {field} +number : string
+  {field} +type : string
+  {field} +ExpDate : Date
+}
+
+' Class ID: class<U+005F>cash
+class "Cash" as C5 {
+  {field} +cashtender : string
+}
+
+' Class ID: class<U+005F>check
+class "Check" as C6 {
+  {field} +name : string
+  {field} +bank : string
+}
+
+' Relationship ID: rel<U+005F>customer<U+005F>order
+C1 "1" -- "0.." C2
+' Relationship ID: rel<U+005F>order<U+005F>payment
+C2 "1" -- "1.." C3
+' Relationship ID: rel<U+005F>credit<U+005F>payment
+C4 --|> C3
+' Relationship ID: rel<U+005F>cash<U+005F>payment
+C5 --|> C3
+' Relationship ID: rel<U+005F>check<U+005F>payment
+C6 --|> C3
+
+@enduml

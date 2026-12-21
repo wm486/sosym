@@ -1,0 +1,42 @@
+{
+  "id": "uml_sketch_001",
+  "name": "Location Diagram",
+  "classes": [
+    {
+      "id": "class_location_01",
+      "name": "Location",
+      "type": "class",
+      "stereotype": "none",
+      "attributes": [
+        {
+          "name": "x",
+          "type": "double",
+          "visibility": "package"
+        },
+        {
+          "name": "y",
+          "type": "double",
+          "visibility": "package"
+        },
+        {
+          "name": "label",
+          "type": "String",
+          "visibility": "package"
+        }
+      ],
+      "methods": []
+    }
+  ],
+  "relationships": [
+    {
+      "id": "rel_01",
+      "name": "neighbour",
+      "type": "association",
+      "direction": "none",
+      "source": "Location",
+      "target": "Location",
+      "source_cardinality": "",
+      "target_cardinality": ""
+    }
+  ]
+}

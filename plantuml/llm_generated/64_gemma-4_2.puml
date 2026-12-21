@@ -1,0 +1,40 @@
+@startuml
+' Diagram ID: system<U+005F>01
+title 64<U+005F>gemma<U+002D>4<U+005F>2.json
+skinparam classAttributeIconSize 0
+hide empty members
+
+' Class ID: class<U+005F>journey
+class "Journey" as C1 {
+  {field} +jId : String
+}
+
+' Class ID: class<U+005F>route
+class "Route" as C2 {
+  {field} +rId : String
+}
+
+' Class ID: class<U+005F>place
+class "Place" as C3 {
+  {field} +pId : String
+  {field} +name : String
+  {field} +x : double
+  {field} +y : double
+}
+
+' Class ID: class<U+005F>transport<U+005F>mode
+class "TransportMode" as C4 {
+  {field} +name : String
+  {field} +emissions : double
+}
+
+' Relationship ID: rel<U+005F>journey<U+005F>route
+C1 "1" -- C2 : possibleRoutes
+' Relationship ID: rel<U+005F>route<U+005F>place
+C2 -- C3 : locations
+' Relationship ID: rel<U+005F>place<U+005F>transport<U+005F>from
+C3 "1" --> C4 : from
+' Relationship ID: rel<U+005F>place<U+005F>transport<U+005F>to
+C3 "1" --> C4 : to
+
+@enduml

@@ -1,0 +1,38 @@
+@startuml
+' Diagram ID: sys<U+005F>001
+title 24<U+005F>gemma<U+002D>4<U+005F>1.json
+skinparam classAttributeIconSize 0
+hide empty members
+
+' Class ID: cls<U+005F>conference
+class "Conference" as C1 {
+  {field} +location : String
+  {field} +name : String
+  {field} +date : Date
+}
+
+' Class ID: cls<U+005F>session
+class "Session" as C2 {
+  {field} +time : int
+  {field} +title : String
+}
+
+' Class ID: cls<U+005F>talk
+class "Talk" as C3 {
+  {field} +title : String
+  {field} +length : int
+}
+
+' Class ID: cls<U+005F>speaker
+class "Speaker" as C4 {
+  {field} +name : String
+}
+
+' Relationship ID: rel<U+005F>conf<U+005F>session
+C1 "1" --> C2 : sessions
+' Relationship ID: rel<U+005F>session<U+005F>talk
+C2 "1" --> C3 : talks
+' Relationship ID: rel<U+005F>speaker<U+005F>talk
+C4 "1" --> C3 : presenter
+
+@enduml

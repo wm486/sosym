@@ -1,0 +1,36 @@
+@startuml
+' Diagram ID: model<U+002D>uml<U+002D>001
+title 48.json
+skinparam classAttributeIconSize 0
+hide empty members
+
+' Class ID: class<U+002D>AccountHolder
+class "AccountHolder" as C1 {
+  {field} id : int
+  {field} address : str
+}
+
+' Class ID: class<U+002D>IndividualHolder
+class "IndividualHolder" as C2 {
+  {field} name : string
+  {field} SSN : string
+}
+
+' Class ID: class<U+002D>CorporateHolder
+class "CorporateHolder" as C3 {
+  {field} contact : string
+}
+
+' Class ID: class<U+002D>Account
+class "Account" as C4 {
+  {field} balance : float
+}
+
+' Relationship ID: rel<U+002D>AccountHolder<U+002D>Account
+C1 "1" -- "1..<U+002A>" C4
+' Relationship ID: rel<U+002D>IndividualHolder<U+002D>AccountHolder
+C2 --|> C1
+' Relationship ID: rel<U+002D>CorporateHolder<U+002D>AccountHolder
+C3 --|> C1
+
+@enduml

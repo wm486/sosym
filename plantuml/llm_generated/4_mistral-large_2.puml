@@ -1,0 +1,45 @@
+@startuml
+' Diagram ID: order<U+005F>payment<U+005F>model
+title 4<U+005F>mistral<U+002D>large<U+005F>2.json
+skinparam classAttributeIconSize 0
+hide empty members
+
+' Class ID: order
+class "Order" as C1 {
+  {field} ~date : string
+  {field} ~status : string
+}
+
+' Class ID: payment
+class "Payment" as C2 {
+  {field} ~amount : double
+}
+
+' Class ID: cash
+class "Cash" as C3 {
+  {field} ~cash : double
+}
+
+' Class ID: check
+class "Check" as C4 {
+  {field} ~name : string
+  {field} ~id : string
+}
+
+' Class ID: credit
+class "Credit" as C5 {
+  {field} ~number : string
+  {field} ~type : string
+  {field} ~date : string
+}
+
+' Relationship ID: payment<U+005F>inheritance
+C3 --|> C2
+' Relationship ID: payment<U+005F>inheritance<U+005F>check
+C4 --|> C2
+' Relationship ID: payment<U+005F>inheritance<U+005F>credit
+C5 --|> C2
+' Relationship ID: order<U+005F>payment<U+005F>association
+C1 "1" --> "1" C2
+
+@enduml

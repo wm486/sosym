@@ -1,0 +1,34 @@
+{
+  "id": "model_001",
+  "name": "Product Model",
+  "classes": [
+    {
+      "id": "class_1",
+      "name": "Product",
+      "type": "class",
+      "stereotype": "none",
+      "attributes": [],
+      "methods": []
+    },
+    {
+      "id": "class_2",
+      "name": "ConcreteProduct",
+      "type": "class",
+      "stereotype": "none",
+      "attributes": [],
+      "methods": []
+    }
+  ],
+  "relationships": [
+    {
+      "id": "rel_1",
+      "name": "none",
+      "type": "inheritance",
+      "direction": "sourceToTarget",
+      "source": "ConcreteProduct",
+      "target": "Product",
+      "source_cardinality": "none",
+      "target_cardinality": "none"
+    }
+  ]
+}

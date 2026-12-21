@@ -1,0 +1,28 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<xmi:XMI xmlns:xmi="http://www.omg.org/spec/XMI/20131001" xmlns:uml="http://www.omg.org/spec/UML/20131001" xmlns:StandardProfile="http://www.omg.org/spec/UML/20131001/StandardProfile">
+  <uml:Model xmi:type="uml:Model" xmi:id="_mf1f99c86af19599f4b8972b57e239739_model" name="35_qwen3-vl_2.json">
+    <packagedElement xmi:type="uml:Class" xmi:id="_mf1f99c86af19599f4b8972b57e239739_class_1" name="Investor">
+      <ownedAttribute xmi:type="uml:Property" xmi:id="_mf1f99c86af19599f4b8972b57e239739_class_1_attribute_1" name="name" visibility="public" type="_mf1f99c86af19599f4b8972b57e239739_type_1" />
+      <ownedAttribute xmi:type="uml:Property" xmi:id="_mf1f99c86af19599f4b8972b57e239739_association_1_target_end" visibility="private" type="_mf1f99c86af19599f4b8972b57e239739_class_2" association="_mf1f99c86af19599f4b8972b57e239739_association_1" aggregation="none" />
+    </packagedElement>
+    <packagedElement xmi:type="uml:Class" xmi:id="_mf1f99c86af19599f4b8972b57e239739_class_2" name="Investment">
+      <ownedAttribute xmi:type="uml:Property" xmi:id="_mf1f99c86af19599f4b8972b57e239739_class_2_attribute_1" name="price" visibility="public" type="_mf1f99c86af19599f4b8972b57e239739_type_2" />
+      <ownedAttribute xmi:type="uml:Property" xmi:id="_mf1f99c86af19599f4b8972b57e239739_class_2_attribute_2" name="term" visibility="public" type="_mf1f99c86af19599f4b8972b57e239739_type_2" />
+      <ownedAttribute xmi:type="uml:Property" xmi:id="_mf1f99c86af19599f4b8972b57e239739_association_1_source_end" visibility="private" type="_mf1f99c86af19599f4b8972b57e239739_class_1" association="_mf1f99c86af19599f4b8972b57e239739_association_1" aggregation="none" />
+    </packagedElement>
+    <packagedElement xmi:type="uml:Class" xmi:id="_mf1f99c86af19599f4b8972b57e239739_class_3" name="Equity">
+      <generalization xmi:type="uml:Generalization" xmi:id="_mf1f99c86af19599f4b8972b57e239739_inheritance_2" general="_mf1f99c86af19599f4b8972b57e239739_class_2" />
+      <ownedAttribute xmi:type="uml:Property" xmi:id="_mf1f99c86af19599f4b8972b57e239739_class_3_attribute_1" name="symbol" visibility="public" type="_mf1f99c86af19599f4b8972b57e239739_type_1" />
+    </packagedElement>
+    <packagedElement xmi:type="uml:Class" xmi:id="_mf1f99c86af19599f4b8972b57e239739_class_4" name="Bond">
+      <generalization xmi:type="uml:Generalization" xmi:id="_mf1f99c86af19599f4b8972b57e239739_inheritance_3" general="_mf1f99c86af19599f4b8972b57e239739_class_2" />
+      <ownedAttribute xmi:type="uml:Property" xmi:id="_mf1f99c86af19599f4b8972b57e239739_class_4_attribute_1" name="issuer" visibility="public" type="_mf1f99c86af19599f4b8972b57e239739_type_1" />
+    </packagedElement>
+    <packagedElement xmi:type="uml:PrimitiveType" xmi:id="_mf1f99c86af19599f4b8972b57e239739_type_1" name="String" />
+    <packagedElement xmi:type="uml:PrimitiveType" xmi:id="_mf1f99c86af19599f4b8972b57e239739_type_2" name="Real" />
+    <packagedElement xmi:type="uml:Association" xmi:id="_mf1f99c86af19599f4b8972b57e239739_association_1" name="investment">
+      <memberEnd xmi:idref="_mf1f99c86af19599f4b8972b57e239739_association_1_target_end" />
+      <memberEnd xmi:idref="_mf1f99c86af19599f4b8972b57e239739_association_1_source_end" />
+    </packagedElement>
+  </uml:Model>
+</xmi:XMI>

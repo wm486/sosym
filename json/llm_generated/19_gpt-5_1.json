@@ -1,0 +1,45 @@
+{
+  "id": "model-1",
+  "name": "",
+  "classes": [
+    {
+      "id": "class-Student",
+      "name": "Student",
+      "type": "class",
+      "attributes": [],
+      "methods": []
+    },
+    {
+      "id": "class-MScStudent",
+      "name": "MScStudent",
+      "type": "class",
+      "attributes": [],
+      "methods": []
+    },
+    {
+      "id": "class-BScStudent",
+      "name": "BScStudent",
+      "type": "class",
+      "attributes": [],
+      "methods": []
+    }
+  ],
+  "relationships": [
+    {
+      "id": "rel-1",
+      "name": "none",
+      "type": "inheritance",
+      "direction": "sourceToTarget",
+      "source": "MScStudent",
+      "target": "Student"
+    },
+    {
+      "id": "rel-2",
+      "name": "none",
+      "type": "inheritance",
+      "direction": "sourceToTarget",
+      "source": "BScStudent",
+      "target": "Student"
+    }
+  ]
+}

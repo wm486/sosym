@@ -1,0 +1,154 @@
+{
+  "id": "sketch-reverse-engineering-001",
+  "name": "Seminar Management System",
+  "classes": [
+    {
+      "id": "class_1",
+      "name": "Student",
+      "type": "class",
+      "stereotype": "none",
+      "attributes": [
+        {
+          "name": "name",
+          "type": "",
+          "visibility": "public"
+        },
+        {
+          "name": "address",
+          "type": "",
+          "visibility": "public"
+        },
+        {
+          "name": "phone",
+          "type": "",
+          "visibility": "public"
+        },
+        {
+          "name": "id",
+          "type": "",
+          "visibility": "public"
+        },
+        {
+          "name": "mark",
+          "type": "",
+          "visibility": "public"
+        }
+      ],
+      "methods": []
+    },
+    {
+      "id": "class_2",
+      "name": "Enrollment",
+      "type": "class",
+      "stereotype": "none",
+      "attributes": [
+        {
+          "name": "marks",
+          "type": "",
+          "visibility": "public"
+        }
+      ],
+      "methods": []
+    },
+    {
+      "id": "class_3",
+      "name": "Seminar",
+      "type": "class",
+      "stereotype": "none",
+      "attributes": [
+        {
+          "name": "name",
+          "type": "",
+          "visibility": "public"
+        },
+        {
+          "name": "id",
+          "type": "",
+          "visibility": "protected"
+        },
+        {
+          "name": "fees",
+          "type": "",
+          "visibility": "public"
+        }
+      ],
+      "methods": []
+    },
+    {
+      "id": "class_4",
+      "name": "Professor",
+      "type": "class",
+      "stereotype": "none",
+      "attributes": [
+        {
+          "name": "name",
+          "type": "",
+          "visibility": "public"
+        },
+        {
+          "name": "address",
+          "type": "",
+          "visibility": "public"
+        },
+        {
+          "name": "phone",
+          "type": "",
+          "visibility": "public"
+        },
+        {
+          "name": "email",
+          "type": "",
+          "visibility": "public"
+        },
+        {
+          "name": "salary",
+          "type": "",
+          "visibility": "public"
+        }
+      ],
+      "methods": []
+    }
+  ],
+  "relationships": [
+    {
+      "id": "rel_1",
+      "name": "enrolled",
+      "type": "association",
+      "direction": "none",
+      "source": "Student",
+      "target": "Enrollment",
+      "source_cardinality": "1",
+      "target_cardinality": "1.."
+    },
+    {
+      "id": "rel_2",
+      "name": "in",
+      "type": "association",
+      "direction": "none",
+      "source": "Enrollment",
+      "target": "Seminar",
+      "source_cardinality": "1..",
+      "target_cardinality": "1"
+    },
+    {
+      "id": "rel_3",
+      "name": "on waiting list",
+      "type": "association",
+      "direction": "none",
+      "source": "Student",
+      "target": "Seminar",
+      "source_cardinality": "0..",
+      "target_cardinality": "0.."
+    },
+    {
+      "id": "rel_4",
+      "name": "instructs",
+      "type": "association",
+      "direction": "none",
+      "source": "Seminar",
+      "target": "Professor",
+      "source_cardinality": "0..",
+      "target_cardinality": "1"
+    }
+  ]
+}

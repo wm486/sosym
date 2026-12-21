@@ -1,0 +1,146 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xmi:XMI xmlns:StandardProfile="http://www.omg.org/spec/UML/20131001/StandardProfile"
+          xmlns:uml="http://www.omg.org/spec/UML/20131001"
+          xmlns:xmi="http://www.omg.org/spec/XMI/20131001">
+   <xmi:documentation xmi:type="xmi:Documentation">
+      <xmi:exporter>MagicDraw Clean XMI Exporter</xmi:exporter>
+      <xmi:exporterVersion>2024x v6</xmi:exporterVersion>
+   </xmi:documentation>
+   <uml:Model xmi:type="uml:Model"
+               xmi:id="eee_1045467100313_135436_1"
+               name="Model">
+      <ownedComment xmi:type="uml:Comment"
+                     xmi:id="_18_1beta_8c90288_1415101994820_370998_4336"
+                     body="Author:wmelo.&#xA;Created:12/7/26, 3:07 PM.&#xA;Title:.&#xA;Comment:.&#xA;">
+         <annotatedElement xmi:idref="eee_1045467100313_135436_1"/>
+      </ownedComment>
+      <packagedElement xmi:type="uml:Class"
+                        xmi:id="_2024x_3_6820225_1796674063775_580790_1351"
+                        name="Order">
+         <ownedAttribute xmi:type="uml:Property"
+                          xmi:id="_2024x_3_6820225_1796674086400_590784_1372"
+                          name="date"
+                          visibility="package"/>
+         <ownedAttribute xmi:type="uml:Property"
+                          xmi:id="_2024x_3_6820225_1796674141091_765930_1374"
+                          name="prepaid"
+                          visibility="package"/>
+         <ownedAttribute xmi:type="uml:Property"
+                          xmi:id="_2024x_3_6820225_1796674158530_86801_1376"
+                          name="number"
+                          visibility="package"/>
+         <ownedAttribute xmi:type="uml:Property"
+                          xmi:id="_2024x_3_6820225_1796674172304_272169_1378"
+                          name="price"
+                          visibility="package"/>
+         <ownedAttribute xmi:type="uml:Property"
+                          xmi:id="_2024x_3_6820225_1796674398129_267306_1495"
+                          visibility="private"
+                          type="_2024x_3_6820225_1796674189648_796865_1381"
+                          association="_2024x_3_6820225_1796674398129_671469_1494"/>
+         <ownedAttribute xmi:type="uml:Property"
+                          xmi:id="_2024x_3_6820225_1796674461959_73909_1518"
+                          visibility="private"
+                          type="_2024x_3_6820225_1796674239055_110099_1409"
+                          association="_2024x_3_6820225_1796674461959_427889_1517">
+            <lowerValue xmi:type="uml:LiteralUnlimitedNatural"
+                         xmi:id="_2024x_3_6820225_1796674484022_494500_1530"/>
+            <upperValue xmi:type="uml:LiteralUnlimitedNatural"
+                         xmi:id="_2024x_3_6820225_1796674484023_366955_1531"
+                         value="*"/>
+         </ownedAttribute>
+      </packagedElement>
+      <packagedElement xmi:type="uml:Class"
+                        xmi:id="_2024x_3_6820225_1796674189648_796865_1381"
+                        name="Customner">
+         <ownedAttribute xmi:type="uml:Property"
+                          xmi:id="_2024x_3_6820225_1796674198936_287025_1402"
+                          name="name"
+                          visibility="package"/>
+         <ownedAttribute xmi:type="uml:Property"
+                          xmi:id="_2024x_3_6820225_1796674211448_115639_1404"
+                          name="address"
+                          visibility="package"/>
+         <ownedAttribute xmi:type="uml:Property"
+                          xmi:id="_2024x_3_6820225_1796674221193_754638_1406"
+                          name="rating"
+                          visibility="package"/>
+         <ownedAttribute xmi:type="uml:Property"
+                          xmi:id="_2024x_3_6820225_1796674398130_684854_1496"
+                          visibility="private"
+                          type="_2024x_3_6820225_1796674063775_580790_1351"
+                          association="_2024x_3_6820225_1796674398129_671469_1494">
+            <lowerValue xmi:type="uml:LiteralUnlimitedNatural"
+                         xmi:id="_2024x_3_6820225_1796674441171_517179_1512"/>
+            <upperValue xmi:type="uml:LiteralUnlimitedNatural"
+                         xmi:id="_2024x_3_6820225_1796674424087_367169_1508"
+                         value="*"/>
+         </ownedAttribute>
+      </packagedElement>
+      <packagedElement xmi:type="uml:Class"
+                        xmi:id="_2024x_3_6820225_1796674239055_110099_1409"
+                        name="Order LIne">
+         <ownedAttribute xmi:type="uml:Property"
+                          xmi:id="_2024x_3_6820225_1796674247718_361429_1430"
+                          name="product"
+                          visibility="package"/>
+         <ownedAttribute xmi:type="uml:Property"
+                          xmi:id="_2024x_3_6820225_1796674260575_635775_1432"
+                          name="price"
+                          visibility="package"/>
+         <ownedAttribute xmi:type="uml:Property"
+                          xmi:id="_2024x_3_6820225_1796674268870_88759_1434"
+                          name="quantity"
+                          visibility="package"/>
+         <ownedAttribute xmi:type="uml:Property"
+                          xmi:id="_2024x_3_6820225_1796674461959_88284_1519"
+                          visibility="private"
+                          type="_2024x_3_6820225_1796674063775_580790_1351"
+                          association="_2024x_3_6820225_1796674461959_427889_1517"/>
+      </packagedElement>
+      <packagedElement xmi:type="uml:Class"
+                        xmi:id="_2024x_3_6820225_1796674291741_286673_1437"
+                        name="Corporate">
+         <generalization xmi:type="uml:Generalization"
+                          xmi:id="_2024x_3_6820225_1796674525338_580093_1539"
+                          general="_2024x_3_6820225_1796674189648_796865_1381"/>
+         <ownedAttribute xmi:type="uml:Property"
+                          xmi:id="_2024x_3_6820225_1796674314080_106012_1458"
+                          name="name"
+                          visibility="package"/>
+         <ownedAttribute xmi:type="uml:Property"
+                          xmi:id="_2024x_3_6820225_1796674320653_328987_1460"
+                          name="rating"
+                          visibility="package"/>
+         <ownedAttribute xmi:type="uml:Property"
+                          xmi:id="_2024x_3_6820225_1796674329076_439054_1462"
+                          name="limit"
+                          visibility="private"/>
+      </packagedElement>
+      <packagedElement xmi:type="uml:Class"
+                        xmi:id="_2024x_3_6820225_1796674342496_73108_1465"
+                        name="Personal">
+         <generalization xmi:type="uml:Generalization"
+                          xmi:id="_2024x_3_6820225_1796674517502_866671_1536"
+                          general="_2024x_3_6820225_1796674189648_796865_1381"/>
+         <ownedAttribute xmi:type="uml:Property"
+                          xmi:id="_2024x_3_6820225_1796674355815_159630_1486"
+                          name="id"
+                          visibility="package"/>
+         <ownedAttribute xmi:type="uml:Property"
+                          xmi:id="_2024x_3_6820225_1796674365811_664902_1488"
+                          name="contact"
+                          visibility="private"/>
+      </packagedElement>
+      <packagedElement xmi:type="uml:Association"
+                        xmi:id="_2024x_3_6820225_1796674398129_671469_1494">
+         <memberEnd xmi:idref="_2024x_3_6820225_1796674398129_267306_1495"/>
+         <memberEnd xmi:idref="_2024x_3_6820225_1796674398130_684854_1496"/>
+      </packagedElement>
+      <packagedElement xmi:type="uml:Association"
+                        xmi:id="_2024x_3_6820225_1796674461959_427889_1517">
+         <memberEnd xmi:idref="_2024x_3_6820225_1796674461959_73909_1518"/>
+         <memberEnd xmi:idref="_2024x_3_6820225_1796674461959_88284_1519"/>
+      </packagedElement>
+   </uml:Model>
+</xmi:XMI>

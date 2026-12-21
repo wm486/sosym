@@ -1,0 +1,56 @@
+@startuml
+' Diagram ID: diagram<U+005F>001
+title 46<U+005F>qwen3<U+002D>vl<U+005F>2.json
+skinparam classAttributeIconSize 0
+hide empty members
+
+' Class ID: class<U+005F>1
+class "LivingBeing" as C1 {
+}
+
+' Class ID: class<U+005F>2
+class "Mammal" as C2 {
+}
+
+' Class ID: class<U+005F>3
+class "Plant" as C3 {
+}
+
+' Class ID: class<U+005F>4
+class "Tiger" as C4 {
+}
+
+' Class ID: class<U+005F>5
+class "Human" as C5 {
+}
+
+' Class ID: class<U+005F>6
+class "Dog" as C6 {
+}
+
+' Class ID: class<U+005F>7
+class "Address" as C7 {
+}
+
+' Class ID: class<U+005F>8
+class "Car" as C8 {
+}
+
+' Relationship ID: rel<U+005F>1
+C2 --|> C1
+' Relationship ID: rel<U+005F>2
+C3 --|> C1
+' Relationship ID: rel<U+005F>3
+C4 --|> C2
+' Relationship ID: rel<U+005F>4
+C5 --|> C2
+' Relationship ID: rel<U+005F>5
+C6 --|> C2
+' Relationship ID: rel<U+005F>6
+C5 -- C6
+' Relationship ID: rel<U+005F>7
+C5 -- C7
+' Relationship ID: rel<U+005F>8
+C5 -- C8
+
+@enduml

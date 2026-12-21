@@ -1,0 +1,61 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<xmi:XMI xmlns:xmi="http://www.omg.org/spec/XMI/20131001" xmlns:uml="http://www.omg.org/spec/UML/20131001" xmlns:StandardProfile="http://www.omg.org/spec/UML/20131001/StandardProfile">
+  <uml:Model xmi:type="uml:Model" xmi:id="_mca83411ac9289493f5e259eb98cba317_model" name="46_mistral-large_1.json">
+    <packagedElement xmi:type="uml:Class" xmi:id="_mca83411ac9289493f5e259eb98cba317_class_1" name="LivingBeing" />
+    <packagedElement xmi:type="uml:Class" xmi:id="_mca83411ac9289493f5e259eb98cba317_class_2" name="Mammal">
+      <generalization xmi:type="uml:Generalization" xmi:id="_mca83411ac9289493f5e259eb98cba317_inheritance_1" general="_mca83411ac9289493f5e259eb98cba317_class_1" />
+    </packagedElement>
+    <packagedElement xmi:type="uml:Class" xmi:id="_mca83411ac9289493f5e259eb98cba317_class_3" name="Plant">
+      <generalization xmi:type="uml:Generalization" xmi:id="_mca83411ac9289493f5e259eb98cba317_inheritance_2" general="_mca83411ac9289493f5e259eb98cba317_class_1" />
+    </packagedElement>
+    <packagedElement xmi:type="uml:Class" xmi:id="_mca83411ac9289493f5e259eb98cba317_class_4" name="Tiger">
+      <generalization xmi:type="uml:Generalization" xmi:id="_mca83411ac9289493f5e259eb98cba317_inheritance_3" general="_mca83411ac9289493f5e259eb98cba317_class_2" />
+    </packagedElement>
+    <packagedElement xmi:type="uml:Class" xmi:id="_mca83411ac9289493f5e259eb98cba317_class_5" name="Human">
+      <generalization xmi:type="uml:Generalization" xmi:id="_mca83411ac9289493f5e259eb98cba317_inheritance_4" general="_mca83411ac9289493f5e259eb98cba317_class_2" />
+      <ownedAttribute xmi:type="uml:Property" xmi:id="_mca83411ac9289493f5e259eb98cba317_association_6_target_end" visibility="private" type="_mca83411ac9289493f5e259eb98cba317_class_7" association="_mca83411ac9289493f5e259eb98cba317_association_6" aggregation="none">
+        <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_mca83411ac9289493f5e259eb98cba317_association_6_target_end_lower" value="1" />
+        <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_mca83411ac9289493f5e259eb98cba317_association_6_target_end_upper" value="1" />
+      </ownedAttribute>
+      <ownedAttribute xmi:type="uml:Property" xmi:id="_mca83411ac9289493f5e259eb98cba317_association_7_target_end" visibility="private" type="_mca83411ac9289493f5e259eb98cba317_class_8" association="_mca83411ac9289493f5e259eb98cba317_association_7" aggregation="none">
+        <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_mca83411ac9289493f5e259eb98cba317_association_7_target_end_lower" value="1" />
+        <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_mca83411ac9289493f5e259eb98cba317_association_7_target_end_upper" value="1" />
+      </ownedAttribute>
+      <ownedAttribute xmi:type="uml:Property" xmi:id="_mca83411ac9289493f5e259eb98cba317_association_8_target_end" visibility="private" type="_mca83411ac9289493f5e259eb98cba317_class_6" association="_mca83411ac9289493f5e259eb98cba317_association_8" aggregation="none">
+        <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_mca83411ac9289493f5e259eb98cba317_association_8_target_end_lower" value="0" />
+        <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_mca83411ac9289493f5e259eb98cba317_association_8_target_end_upper" value="*" />
+      </ownedAttribute>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Class" xmi:id="_mca83411ac9289493f5e259eb98cba317_class_6" name="Dog">
+      <generalization xmi:type="uml:Generalization" xmi:id="_mca83411ac9289493f5e259eb98cba317_inheritance_5" general="_mca83411ac9289493f5e259eb98cba317_class_2" />
+    </packagedElement>
+    <packagedElement xmi:type="uml:Class" xmi:id="_mca83411ac9289493f5e259eb98cba317_class_7" name="Address">
+      <ownedAttribute xmi:type="uml:Property" xmi:id="_mca83411ac9289493f5e259eb98cba317_association_6_source_end" visibility="private" type="_mca83411ac9289493f5e259eb98cba317_class_5" association="_mca83411ac9289493f5e259eb98cba317_association_6" aggregation="none">
+        <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_mca83411ac9289493f5e259eb98cba317_association_6_source_end_lower" value="1" />
+        <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_mca83411ac9289493f5e259eb98cba317_association_6_source_end_upper" value="1" />
+      </ownedAttribute>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Class" xmi:id="_mca83411ac9289493f5e259eb98cba317_class_8" name="Car">
+      <ownedAttribute xmi:type="uml:Property" xmi:id="_mca83411ac9289493f5e259eb98cba317_association_7_source_end" visibility="private" type="_mca83411ac9289493f5e259eb98cba317_class_5" association="_mca83411ac9289493f5e259eb98cba317_association_7" aggregation="none">
+        <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_mca83411ac9289493f5e259eb98cba317_association_7_source_end_lower" value="1" />
+        <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_mca83411ac9289493f5e259eb98cba317_association_7_source_end_upper" value="1" />
+      </ownedAttribute>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Association" xmi:id="_mca83411ac9289493f5e259eb98cba317_association_6">
+      <memberEnd xmi:idref="_mca83411ac9289493f5e259eb98cba317_association_6_target_end" />
+      <memberEnd xmi:idref="_mca83411ac9289493f5e259eb98cba317_association_6_source_end" />
+    </packagedElement>
+    <packagedElement xmi:type="uml:Association" xmi:id="_mca83411ac9289493f5e259eb98cba317_association_7">
+      <memberEnd xmi:idref="_mca83411ac9289493f5e259eb98cba317_association_7_target_end" />
+      <memberEnd xmi:idref="_mca83411ac9289493f5e259eb98cba317_association_7_source_end" />
+    </packagedElement>
+    <packagedElement xmi:type="uml:Association" xmi:id="_mca83411ac9289493f5e259eb98cba317_association_8" name="owns">
+      <memberEnd xmi:idref="_mca83411ac9289493f5e259eb98cba317_association_8_target_end" />
+      <memberEnd xmi:idref="_mca83411ac9289493f5e259eb98cba317_association_8_source_end" />
+      <ownedEnd xmi:type="uml:Property" xmi:id="_mca83411ac9289493f5e259eb98cba317_association_8_source_end" visibility="private" type="_mca83411ac9289493f5e259eb98cba317_class_5" association="_mca83411ac9289493f5e259eb98cba317_association_8" aggregation="none">
+        <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_mca83411ac9289493f5e259eb98cba317_association_8_source_end_lower" value="1" />
+        <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_mca83411ac9289493f5e259eb98cba317_association_8_source_end_upper" value="1" />
+      </ownedEnd>
+    </packagedElement>
+  </uml:Model>
+</xmi:XMI>

@@ -1,0 +1,52 @@
+{
+  "id": "model-1",
+  "name": "",
+  "classes": [
+    {
+      "id": "cls-State",
+      "name": "State",
+      "type": "class",
+      "attributes": [
+        {
+          "name": "name",
+          "type": "String"
+        }
+      ],
+      "methods": []
+    },
+    {
+      "id": "cls-Transition",
+      "name": "Transition",
+      "type": "class",
+      "attributes": [
+        {
+          "name": "trigger",
+          "type": "String"
+        }
+      ],
+      "methods": []
+    }
+  ],
+  "relationships": [
+    {
+      "id": "rel-source",
+      "name": "source",
+      "type": "association",
+      "direction": "none",
+      "source": "Transition",
+      "target": "State",
+      "source_cardinality": "*",
+      "target_cardinality": "1"
+    },
+    {
+      "id": "rel-target",
+      "name": "target",
+      "type": "association",
+      "direction": "none",
+      "source": "Transition",
+      "target": "State",
+      "source_cardinality": "*",
+      "target_cardinality": "1"
+    }
+  ]
+}

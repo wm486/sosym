@@ -1,0 +1,52 @@
+{
+  "id": "diagram_001",
+  "name": "CitizenForgiverModel",
+  "classes": [
+    {
+      "id": "class_001",
+      "name": "Citizen",
+      "type": "class",
+      "stereotype": "none",
+      "attributes": [],
+      "methods": []
+    },
+    {
+      "id": "class_002",
+      "name": "Person",
+      "type": "class",
+      "stereotype": "none",
+      "attributes": [],
+      "methods": []
+    },
+    {
+      "id": "class_003",
+      "name": "Forgiver",
+      "type": "class",
+      "stereotype": "none",
+      "attributes": [],
+      "methods": []
+    }
+  ],
+  "relationships": [
+    {
+      "id": "rel_001",
+      "name": "none",
+      "type": "inheritance",
+      "direction": "sourceToTarget",
+      "source": "Citizen",
+      "target": "Person",
+      "source_cardinality": "none",
+      "target_cardinality": "none"
+    },
+    {
+      "id": "rel_002",
+      "name": "none",
+      "type": "inheritance",
+      "direction": "sourceToTarget",
+      "source": "Forgiver",
+      "target": "Person",
+      "source_cardinality": "none",
+      "target_cardinality": "none"
+    }
+  ]
+}

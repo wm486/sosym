@@ -1,0 +1,203 @@
+{
+  "id": "expanded-demo",
+  "name": "Expanded UML example",
+  "classes": [
+    {
+      "id": "cls-Entity",
+      "name": "Entity",
+      "type": "class",
+      "attributes": [
+        {
+          "name": "id",
+          "type": "String"
+        }
+      ],
+      "methods": []
+    },
+    {
+      "id": "cls-Order",
+      "name": "Order",
+      "type": "class",
+      "attributes": [
+        {
+          "name": "number",
+          "type": "String"
+        },
+        {
+          "name": "active",
+          "type": "Boolean"
+        },
+        {
+          "name": "totalAmount",
+          "type": "Money",
+          "visibility": "private"
+        }
+      ],
+      "methods": [
+        {
+          "name": "addLine",
+          "parameters": [
+            {
+              "name": "line",
+              "type": "Order Line"
+            }
+          ],
+          "returnType": "void"
+        },
+        {
+          "name": "total",
+          "parameters": [],
+          "returnType": "Real"
+        }
+      ]
+    },
+    {
+      "id": "cls-Order-Line",
+      "name": "Order Line",
+      "type": "class",
+      "attributes": [
+        {
+          "name": "quantity",
+          "type": "Integer"
+        },
+        {
+          "name": "price",
+          "type": "Real"
+        }
+      ],
+      "methods": []
+    },
+    {
+      "id": "cls-Repository",
+      "name": "Repository",
+      "type": "interface",
+      "attributes": [],
+      "methods": [
+        {
+          "name": "find",
+          "parameters": [
+            {
+              "name": "id",
+              "type": "String"
+            }
+          ],
+          "returnType": "Order"
+        }
+      ]
+    },
+    {
+      "id": "cls-CachingRepository",
+      "name": "CachingRepository",
+      "type": "interface",
+      "attributes": [],
+      "methods": [
+        {
+          "name": "clear",
+          "parameters": [],
+          "returnType": "void"
+        }
+      ]
+    },
+    {
+      "id": "cls-MemoryRepository",
+      "name": "MemoryRepository",
+      "type": "class",
+      "attributes": [
+        {
+          "name": "state",
+          "type": "Map<String, Order>"
+        }
+      ],
+      "methods": [
+        {
+          "name": "find",
+          "parameters": [
+            {
+              "name": "id",
+              "type": "String"
+            }
+          ],
+          "returnType": "Order"
+        },
+        {
+          "name": "clear",
+          "parameters": [],
+          "returnType": "void"
+        }
+      ],
+      "stereotype": "repository"
+    },
+    {
+      "id": "cls-RepositorySpec",
+      "name": "RepositorySpec",
+      "type": "class",
+      "attributes": [],
+      "methods": []
+    }
+  ],
+  "relationships": [
+    {
+      "id": "rel-1",
+      "type": "inheritance",
+      "source": "Order",
+      "target": "Entity"
+    },
+    {
+      "id": "rel-2",
+      "type": "inheritance",
+      "source": "CachingRepository",
+      "target": "Repository"
+    },
+    {
+      "id": "rel-3",
+      "type": "realization",
+      "source": "MemoryRepository",
+      "target": "CachingRepository",
+      "name": "implements"
+    },
+    {
+      "id": "rel-4",
+      "type": "composition",
+      "source": "Order",
+      "target": "Order Line",
+      "name": "lines",
+      "direction": "sourceToTarget",
+      "source_cardinality": "1",
+      "target_cardinality": "n"
+    },
+    {
+      "id": "rel-5",
+      "type": "aggregation",
+      "source": "MemoryRepository",
+      "target": "Order",
+      "name": "cachedOrders",
+      "direction": "none",
+      "source_cardinality": "0..1",
+      "target_cardinality": "n"
+    },
+    {
+      "id": "rel-6",
+      "type": "association",
+      "source": "Entity",
+      "target": "Order",
+      "name": "relatedOrders",
+      "direction": "targetToSource",
+      "source_cardinality": "1",
+      "target_cardinality": "0..*"
+    },
+    {
+      "id": "rel-7",
+      "type": "dependency",
+      "source": "MemoryRepository",
+      "target": "Order",
+      "name": "uses"
+    },
+    {
+      "id": "rel-8",
+      "type": "realization",
+      "source": "MemoryRepository",
+      "target": "RepositorySpec",
+      "name": "fulfills"
+    }
+  ]
+}

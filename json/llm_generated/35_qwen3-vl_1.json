@@ -1,0 +1,99 @@
+{
+  "id": "uml_sketch_001",
+  "name": "Investment System Diagram",
+  "classes": [
+    {
+      "id": "class_001",
+      "name": "Investor",
+      "type": "class",
+      "stereotype": "none",
+      "attributes": [
+        {
+          "name": "name",
+          "type": "String",
+          "visibility": "public"
+        }
+      ],
+      "methods": []
+    },
+    {
+      "id": "class_002",
+      "name": "Investment",
+      "type": "class",
+      "stereotype": "none",
+      "attributes": [
+        {
+          "name": "price",
+          "type": "double",
+          "visibility": "public"
+        },
+        {
+          "name": "term",
+          "type": "double",
+          "visibility": "public"
+        }
+      ],
+      "methods": []
+    },
+    {
+      "id": "class_003",
+      "name": "Equity",
+      "type": "class",
+      "stereotype": "none",
+      "attributes": [
+        {
+          "name": "symbol",
+          "type": "String",
+          "visibility": "public"
+        }
+      ],
+      "methods": []
+    },
+    {
+      "id": "class_004",
+      "name": "Bond",
+      "type": "class",
+      "stereotype": "none",
+      "attributes": [
+        {
+          "name": "issuer",
+          "type": "String",
+          "visibility": "public"
+        }
+      ],
+      "methods": []
+    }
+  ],
+  "relationships": [
+    {
+      "id": "rel_001",
+      "name": "investment",
+      "type": "association",
+      "direction": "none",
+      "source": "Investor",
+      "target": "Investment",
+      "source_cardinality": "",
+      "target_cardinality": ""
+    },
+    {
+      "id": "rel_002",
+      "name": "none",
+      "type": "inheritance",
+      "direction": "sourceToTarget",
+      "source": "Equity",
+      "target": "Investment",
+      "source_cardinality": "none",
+      "target_cardinality": "none"
+    },
+    {
+      "id": "rel_003",
+      "name": "none",
+      "type": "inheritance",
+      "direction": "sourceToTarget",
+      "source": "Bond",
+      "target": "Investment",
+      "source_cardinality": "none",
+      "target_cardinality": "none"
+    }
+  ]
+}

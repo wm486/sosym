@@ -1,0 +1,154 @@
+{
+  "id": "university_model",
+  "name": "University Enrollment System",
+  "classes": [
+    {
+      "id": "student",
+      "name": "Student",
+      "type": "class",
+      "stereotype": "none",
+      "attributes": [
+        {
+          "name": "name",
+          "type": "string",
+          "visibility": "public"
+        },
+        {
+          "name": "address",
+          "type": "string",
+          "visibility": "public"
+        },
+        {
+          "name": "phone",
+          "type": "string",
+          "visibility": "public"
+        },
+        {
+          "name": "id",
+          "type": "string",
+          "visibility": "public"
+        },
+        {
+          "name": "mark",
+          "type": "float",
+          "visibility": "public"
+        }
+      ],
+      "methods": []
+    },
+    {
+      "id": "enrollment",
+      "name": "Enrollment",
+      "type": "class",
+      "stereotype": "none",
+      "attributes": [
+        {
+          "name": "marks",
+          "type": "float",
+          "visibility": "public"
+        }
+      ],
+      "methods": []
+    },
+    {
+      "id": "seminar",
+      "name": "Seminar",
+      "type": "class",
+      "stereotype": "none",
+      "attributes": [
+        {
+          "name": "name",
+          "type": "string",
+          "visibility": "public"
+        },
+        {
+          "name": "id",
+          "type": "string",
+          "visibility": "public"
+        },
+        {
+          "name": "fees",
+          "type": "float",
+          "visibility": "public"
+        }
+      ],
+      "methods": []
+    },
+    {
+      "id": "professor",
+      "name": "Professor",
+      "type": "class",
+      "stereotype": "none",
+      "attributes": [
+        {
+          "name": "name",
+          "type": "string",
+          "visibility": "public"
+        },
+        {
+          "name": "address",
+          "type": "string",
+          "visibility": "public"
+        },
+        {
+          "name": "phone",
+          "type": "string",
+          "visibility": "public"
+        },
+        {
+          "name": "email",
+          "type": "string",
+          "visibility": "public"
+        },
+        {
+          "name": "salary",
+          "type": "float",
+          "visibility": "public"
+        }
+      ],
+      "methods": []
+    }
+  ],
+  "relationships": [
+    {
+      "id": "enrollment_student",
+      "name": "enrolled",
+      "type": "association",
+      "direction": "sourceToTarget",
+      "source": "Student",
+      "target": "Enrollment",
+      "source_cardinality": "1",
+      "target_cardinality": ""
+    },
+    {
+      "id": "enrollment_seminar",
+      "name": "in",
+      "type": "association",
+      "direction": "sourceToTarget",
+      "source": "Enrollment",
+      "target": "Seminar",
+      "source_cardinality": "",
+      "target_cardinality": "1"
+    },
+    {
+      "id": "seminar_professor",
+      "name": "instructs",
+      "type": "association",
+      "direction": "sourceToTarget",
+      "source": "Professor",
+      "target": "Seminar",
+      "source_cardinality": "1",
+      "target_cardinality": ""
+    },
+    {
+      "id": "student_waiting_list",
+      "name": "on waiting list",
+      "type": "association",
+      "direction": "none",
+      "source": "Student",
+      "target": "Seminar",
+      "source_cardinality": "0..",
+      "target_cardinality": "0.."
+    }
+  ]
+}

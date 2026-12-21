@@ -1,0 +1,38 @@
+@startuml
+' Diagram ID: uml<U+005F>model<U+005F>001
+title 29<U+005F>gemma<U+002D>4<U+005F>3.json
+skinparam classAttributeIconSize 0
+hide empty members
+
+' Class ID: class<U+005F>interaction
+class "Interaction" as C1 {
+  {field} +processId : String
+}
+
+' Class ID: class<U+005F>lifeline
+class "LifeLine" as C2 {
+  {field} +terminates : boolean
+}
+
+' Class ID: class<U+005F>object
+class "Object" as C3 {
+  {field} +name : String
+  {field} +class : String
+}
+
+' Class ID: class<U+005F>message
+class "Message" as C4 {
+  {field} +operation : String
+  {field} +sequenceNumber : String
+}
+
+' Relationship ID: rel<U+005F>interaction<U+005F>lifeline
+C1 "1" --> C2 : instances
+' Relationship ID: rel<U+005F>lifeline<U+005F>object
+C2 "1" --> "1" C3 : object
+' Relationship ID: rel<U+005F>lifeline<U+005F>message<U+005F>from
+C2 "1" --> C4 : from
+' Relationship ID: rel<U+005F>lifeline<U+005F>message<U+005F>to
+C2 "1" --> C4 : to
+
+@enduml

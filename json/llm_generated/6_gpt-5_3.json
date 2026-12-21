@@ -1,0 +1,82 @@
+{
+  "id": "model-1",
+  "name": "Unspecified",
+  "classes": [
+    {
+      "id": "cls1",
+      "name": "Person",
+      "type": "class",
+      "stereotype": "none",
+      "attributes": [
+        {
+          "name": "name"
+        },
+        {
+          "name": "number"
+        },
+        {
+          "name": "email"
+        }
+      ],
+      "methods": []
+    },
+    {
+      "id": "cls2",
+      "name": "Student",
+      "type": "class",
+      "stereotype": "none",
+      "attributes": [
+        {
+          "name": "number"
+        },
+        {
+          "name": "mark"
+        }
+      ],
+      "methods": []
+    },
+    {
+      "id": "cls3",
+      "name": "Address",
+      "type": "class",
+      "stereotype": "none",
+      "attributes": [
+        {
+          "name": "street"
+        },
+        {
+          "name": "city"
+        },
+        {
+          "name": "state"
+        },
+        {
+          "name": "postcode"
+        }
+      ],
+      "methods": []
+    }
+  ],
+  "relationships": [
+    {
+      "id": "rel1",
+      "name": "none",
+      "type": "inheritance",
+      "direction": "sourceToTarget",
+      "source": "Student",
+      "target": "Person",
+      "source_cardinality": "none",
+      "target_cardinality": "none"
+    },
+    {
+      "id": "rel2",
+      "name": "none",
+      "type": "association",
+      "direction": "none",
+      "source": "Person",
+      "target": "Address",
+      "source_cardinality": "0..1",
+      "target_cardinality": "1"
+    }
+  ]
+}

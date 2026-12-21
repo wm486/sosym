@@ -1,0 +1,21 @@
+@startuml
+' Diagram ID: model<U+005F>01
+title 28<U+005F>gemma<U+002D>4<U+005F>1.json
+skinparam classAttributeIconSize 0
+hide empty members
+
+' Class ID: class<U+005F>location
+class "Location" as C1 {
+  {field} +x : double
+  {field} +y : double
+  {field} +label : String
+}
+
+' Class ID: class<U+005F>unknown
+class "UnknownClass" as C2 {
+}
+
+' Relationship ID: rel<U+005F>01
+C2 -- C1 : neighbor
+
+@enduml

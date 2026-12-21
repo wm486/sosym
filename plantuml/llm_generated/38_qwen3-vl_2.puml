@@ -1,0 +1,88 @@
+@startuml
+' Diagram ID: sys<U+005F>001
+title 38<U+005F>qwen3<U+002D>vl<U+005F>2.json
+skinparam classAttributeIconSize 0
+hide empty members
+
+' Class ID: cls<U+005F>web<U+005F>user
+class "Web User" as C1 {
+  {field} +id : string
+  {field} +password : string
+  {field} +state : UserState
+}
+
+' Class ID: cls<U+005F>customer
+class "Customer" as C2 {
+  {field} +id : string
+  {field} +address : string
+  {field} +phone : Phone
+  {field} +email : string
+}
+
+' Class ID: cls<U+005F>shopping<U+005F>cart
+class "Shopping Cart" as C3 {
+  {field} +date : string
+}
+
+' Class ID: cls<U+005F>account
+class "Account" as C4 {
+  {field} +id : string
+  {field} +address
+  {field} +isClosed : boolean
+  {field} +openDate
+  {field} +closedDate
+}
+
+' Class ID: cls<U+005F>payment
+class "Payment" as C5 {
+  {field} +id : string
+  {field} +paidDate
+  {field} +total
+  {field} +details
+}
+
+' Class ID: cls<U+005F>line<U+005F>item
+class "Line Item" as C6 {
+  {field} +quantity
+  {field} +price
+}
+
+' Class ID: cls<U+005F>order
+class "Order" as C7 {
+  {field} +number
+  {field} +date
+  {field} +shippedDate
+  {field} +address
+  {field} +status
+  {field} +total
+}
+
+' Class ID: cls<U+005F>product
+class "Product" as C8 {
+  {field} +id
+  {field} +name
+  {field} +supplier
+}
+
+' Relationship ID: rel<U+005F>web<U+005F>user<U+005F>customer
+C1 "0..1" -- "1" C2
+' Relationship ID: rel<U+005F>web<U+005F>user<U+005F>shopping<U+005F>cart
+C1 "1" -- "0..1" C3
+' Relationship ID: rel<U+005F>shopping<U+005F>cart<U+005F>account
+C3 "1" -- "1" C4
+' Relationship ID: rel<U+005F>customer<U+005F>account
+C2 "1" -- "1" C4
+' Relationship ID: rel<U+005F>account<U+005F>payment
+C4 "1" -- "0..1" C5
+' Relationship ID: rel<U+005F>account<U+005F>order
+C4 "1" -- C7
+' Relationship ID: rel<U+005F>shopping<U+005F>cart<U+005F>line<U+005F>item
+C3 "1" -- C6
+' Relationship ID: rel<U+005F>line<U+005F>item<U+005F>product
+C6 -- "1" C8
+' Relationship ID: rel<U+005F>line<U+005F>item<U+005F>order
+C6 -- "1" C7
+' Relationship ID: rel<U+005F>order<U+005F>payment
+C7 "1" -- C5
+
+@enduml

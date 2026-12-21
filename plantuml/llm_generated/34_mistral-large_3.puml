@@ -1,0 +1,31 @@
+@startuml
+' Diagram ID: sketch<U+005F>uml<U+005F>model
+title 34<U+005F>mistral<U+002D>large<U+005F>3.json
+skinparam classAttributeIconSize 0
+hide empty members
+
+' Class ID: customer
+class "Customer" as C1 {
+  {field} -customerId : String
+}
+
+' Class ID: order
+class "Order" as C2 {
+  {field} -orderNo : int
+  {field} -total : double
+}
+
+' Class ID: orderItem
+class "Order Item" as C3 {
+  {field} -productId : int
+  {field} -product : String
+  {field} -price : int
+  {field} -quantity : int
+}
+
+' Relationship ID: rel<U+005F>1
+C1 "1" --> C2 : purchaser
+' Relationship ID: rel<U+005F>2
+C2 "1" --> C3 : items
+
+@enduml

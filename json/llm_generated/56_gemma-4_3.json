@@ -1,0 +1,189 @@
+{
+  "id": "system_01",
+  "name": "Order Management System",
+  "classes": [
+    {
+      "id": "cls_order",
+      "name": "Order",
+      "type": "class",
+      "stereotype": "none",
+      "attributes": [
+        {
+          "name": "dateReceived",
+          "type": "string",
+          "visibility": "public"
+        },
+        {
+          "name": "isPrepaid",
+          "type": "boolean",
+          "visibility": "public"
+        },
+        {
+          "name": "number",
+          "type": "string",
+          "visibility": "public"
+        },
+        {
+          "name": "price",
+          "type": "float",
+          "visibility": "public"
+        }
+      ],
+      "methods": []
+    },
+    {
+      "id": "cls_customer",
+      "name": "Customer",
+      "type": "class",
+      "stereotype": "none",
+      "attributes": [
+        {
+          "name": "name",
+          "type": "string",
+          "visibility": "public"
+        },
+        {
+          "name": "address",
+          "type": "string",
+          "visibility": "public"
+        }
+      ],
+      "methods": []
+    },
+    {
+      "id": "cls_corporate_customer",
+      "name": "Corporate Customer",
+      "type": "class",
+      "stereotype": "none",
+      "attributes": [
+        {
+          "name": "contact",
+          "type": "string",
+          "visibility": "public"
+        },
+        {
+          "name": "creditRate",
+          "type": "float",
+          "visibility": "public"
+        },
+        {
+          "name": "creditLimit",
+          "type": "float",
+          "visibility": "public"
+        }
+      ],
+      "methods": []
+    },
+    {
+      "id": "cls_personal_customer",
+      "name": "Personal Customer",
+      "type": "class",
+      "stereotype": "none",
+      "attributes": [
+        {
+          "name": "Credit Card",
+          "type": "string",
+          "visibility": "public"
+        }
+      ],
+      "methods": []
+    },
+    {
+      "id": "cls_order_line",
+      "name": "OrderLine",
+      "type": "class",
+      "stereotype": "none",
+      "attributes": [
+        {
+          "name": "quantity",
+          "type": "int",
+          "visibility": "public"
+        },
+        {
+          "name": "price",
+          "type": "float",
+          "visibility": "public"
+        }
+      ],
+      "methods": []
+    },
+    {
+      "id": "cls_product",
+      "name": "Product",
+      "type": "class",
+      "stereotype": "none",
+      "attributes": [],
+      "methods": []
+    },
+    {
+      "id": "cls_employee",
+      "name": "Employee",
+      "type": "class",
+      "stereotype": "none",
+      "attributes": [],
+      "methods": []
+    }
+  ],
+  "relationships": [
+    {
+      "id": "rel_order_customer",
+      "name": "none",
+      "type": "association",
+      "direction": "none",
+      "source": "Order",
+      "target": "Customer",
+      "source_cardinality": "",
+      "target_cardinality": "1"
+    },
+    {
+      "id": "rel_corp_cust_customer",
+      "name": "none",
+      "type": "inheritance",
+      "direction": "sourceToTarget",
+      "source": "Corporate Customer",
+      "target": "Customer",
+      "source_cardinality": "none",
+      "target_cardinality": "none"
+    },
+    {
+      "id": "rel_pers_cust_customer",
+      "name": "none",
+      "type": "inheritance",
+      "direction": "sourceToTarget",
+      "source": "Personal Customer",
+      "target": "Customer",
+      "source_cardinality": "none",
+      "target_cardinality": "none"
+    },
+    {
+      "id": "rel_order_orderline",
+      "name": "none",
+      "type": "association",
+      "direction": "none",
+      "source": "Order",
+      "target": "OrderLine",
+      "source_cardinality": "1",
+      "target_cardinality": ""
+    },
+    {
+      "id": "rel_orderline_product",
+      "name": "none",
+      "type": "association",
+      "direction": "none",
+      "source": "OrderLine",
+      "target": "Product",
+      "source_cardinality": "",
+      "target_cardinality": "1"
+    },
+    {
+      "id": "rel_corp_cust_employee",
+      "name": "none",
+      "type": "association",
+      "direction": "none",
+      "source": "Corporate Customer",
+      "target": "Employee",
+      "source_cardinality": "",
+      "target_cardinality": "0..1"
+    }
+  ]
+}

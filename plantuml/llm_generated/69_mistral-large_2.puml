@@ -1,0 +1,33 @@
+@startuml
+' Diagram ID: security<U+005F>system<U+005F>diagram
+title 69<U+005F>mistral<U+002D>large<U+005F>2.json
+skinparam classAttributeIconSize 0
+hide empty members
+
+' Class ID: security<U+005F>system
+class "SecuritySystem" as C1 {
+  {field} ~location : String
+}
+
+' Class ID: monitor
+class "Monitor" as C2 {
+  {field} ~location : int
+  {field} ~mode : int
+}
+
+' Class ID: alarm
+class "Alarm" as C3 {
+  {field} ~on : Boolean
+}
+
+' Class ID: controller
+class "Controller" as C4 {
+  {field} ~active : Boolean
+}
+
+' Relationship ID: monitors<U+005F>relationship
+C1 "1" --> C2 : monitors
+' Relationship ID: alarms<U+005F>relationship
+C1 "1" o--> C3 : alarms
+
+@enduml

@@ -1,0 +1,99 @@
+{
+  "id": "sys_001",
+  "name": "Security System",
+  "classes": [
+    {
+      "id": "cls_001",
+      "name": "SecuritySystem",
+      "type": "class",
+      "stereotype": "none",
+      "attributes": [
+        {
+          "name": "location",
+          "type": "String",
+          "visibility": "public"
+        }
+      ],
+      "methods": []
+    },
+    {
+      "id": "cls_002",
+      "name": "Monitor",
+      "type": "class",
+      "stereotype": "none",
+      "attributes": [
+        {
+          "name": "location",
+          "type": "int",
+          "visibility": "public"
+        },
+        {
+          "name": "mode",
+          "type": "int",
+          "visibility": "public"
+        }
+      ],
+      "methods": []
+    },
+    {
+      "id": "cls_003",
+      "name": "Alarm",
+      "type": "class",
+      "stereotype": "none",
+      "attributes": [
+        {
+          "name": "on",
+          "type": "Boolean",
+          "visibility": "public"
+        }
+      ],
+      "methods": []
+    },
+    {
+      "id": "cls_004",
+      "name": "Controller",
+      "type": "class",
+      "stereotype": "none",
+      "attributes": [
+        {
+          "name": "active",
+          "type": "Boolean",
+          "visibility": "public"
+        }
+      ],
+      "methods": []
+    }
+  ],
+  "relationships": [
+    {
+      "id": "rel_001",
+      "name": "monitors",
+      "type": "association",
+      "direction": "sourceToTarget",
+      "source": "SecuritySystem",
+      "target": "Monitor",
+      "source_cardinality": "1",
+      "target_cardinality": ""
+    },
+    {
+      "id": "rel_002",
+      "name": "alarms",
+      "type": "association",
+      "direction": "sourceToTarget",
+      "source": "SecuritySystem",
+      "target": "Alarm",
+      "source_cardinality": "1",
+      "target_cardinality": ""
+    },
+    {
+      "id": "rel_003",
+      "name": "none",
+      "type": "association",
+      "direction": "sourceToTarget",
+      "source": "SecuritySystem",
+      "target": "Controller",
+      "source_cardinality": "1",
+      "target_cardinality": "1"
+    }
+  ]
+}

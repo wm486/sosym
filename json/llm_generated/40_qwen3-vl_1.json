@@ -1,0 +1,241 @@
+{
+  "id": "uml-sketch-001",
+  "name": "Banking System Diagram",
+  "classes": [
+    {
+      "id": "class_1",
+      "name": "Bank",
+      "type": "class",
+      "stereotype": "none",
+      "attributes": [
+        {
+          "name": "code",
+          "type": "",
+          "visibility": "package"
+        },
+        {
+          "name": "address",
+          "type": "",
+          "visibility": "package"
+        }
+      ],
+      "methods": []
+    },
+    {
+      "id": "class_2",
+      "name": "ATM",
+      "type": "class",
+      "stereotype": "none",
+      "attributes": [
+        {
+          "name": "location",
+          "type": "",
+          "visibility": "package"
+        },
+        {
+          "name": "manager",
+          "type": "",
+          "visibility": "package"
+        }
+      ],
+      "methods": []
+    },
+    {
+      "id": "class_3",
+      "name": "Customer",
+      "type": "class",
+      "stereotype": "none",
+      "attributes": [
+        {
+          "name": "name",
+          "type": "",
+          "visibility": "package"
+        },
+        {
+          "name": "address",
+          "type": "",
+          "visibility": "package"
+        },
+        {
+          "name": "dob",
+          "type": "",
+          "visibility": "package"
+        },
+        {
+          "name": "card number",
+          "type": "",
+          "visibility": "package"
+        },
+        {
+          "name": "pin",
+          "type": "",
+          "visibility": "package"
+        }
+      ],
+      "methods": []
+    },
+    {
+      "id": "class_4",
+      "name": "Account",
+      "type": "class",
+      "stereotype": "none",
+      "attributes": [
+        {
+          "name": "number",
+          "type": "",
+          "visibility": "package"
+        },
+        {
+          "name": "balance",
+          "type": "",
+          "visibility": "package"
+        }
+      ],
+      "methods": []
+    },
+    {
+      "id": "class_5",
+      "name": "Transactions",
+      "type": "class",
+      "stereotype": "none",
+      "attributes": [
+        {
+          "name": "id",
+          "type": "",
+          "visibility": "package"
+        },
+        {
+          "name": "date",
+          "type": "",
+          "visibility": "package"
+        },
+        {
+          "name": "type",
+          "type": "",
+          "visibility": "package"
+        },
+        {
+          "name": "amount",
+          "type": "",
+          "visibility": "package"
+        },
+        {
+          "name": "balance",
+          "type": "",
+          "visibility": "package"
+        }
+      ],
+      "methods": []
+    },
+    {
+      "id": "class_6",
+      "name": "CurrentAccount",
+      "type": "class",
+      "stereotype": "none",
+      "attributes": [
+        {
+          "name": "number",
+          "type": "",
+          "visibility": "package"
+        },
+        {
+          "name": "balance",
+          "type": "",
+          "visibility": "package"
+        }
+      ],
+      "methods": []
+    },
+    {
+      "id": "class_7",
+      "name": "Savings Account",
+      "type": "class",
+      "stereotype": "none",
+      "attributes": [
+        {
+          "name": "account n",
+          "type": "",
+          "visibility": "package"
+        },
+        {
+          "name": "balance",
+          "type": "",
+          "visibility": "package"
+        }
+      ],
+      "methods": []
+    }
+  ],
+  "relationships": [
+    {
+      "id": "rel_1",
+      "name": "none",
+      "type": "association",
+      "direction": "none",
+      "source": "Bank",
+      "target": "ATM",
+      "source_cardinality": "none",
+      "target_cardinality": "none"
+    },
+    {
+      "id": "rel_2",
+      "name": "none",
+      "type": "association",
+      "direction": "none",
+      "source": "Bank",
+      "target": "Account",
+      "source_cardinality": "none",
+      "target_cardinality": "none"
+    },
+    {
+      "id": "rel_3",
+      "name": "none",
+      "type": "association",
+      "direction": "none",
+      "source": "Customer",
+      "target": "Account",
+      "source_cardinality": "1",
+      "target_cardinality": "1"
+    },
+    {
+      "id": "rel_4",
+      "name": "none",
+      "type": "association",
+      "direction": "none",
+      "source": "Account",
+      "target": "Transactions",
+      "source_cardinality": "",
+      "target_cardinality": ""
+    },
+    {
+      "id": "rel_5",
+      "name": "none",
+      "type": "inheritance",
+      "direction": "sourceToTarget",
+      "source": "CurrentAccount",
+      "target": "Account",
+      "source_cardinality": "none",
+      "target_cardinality": "none"
+    },
+    {
+      "id": "rel_6",
+      "name": "none",
+      "type": "inheritance",
+      "direction": "sourceToTarget",
+      "source": "Savings Account",
+      "target": "Account",
+      "source_cardinality": "none",
+      "target_cardinality": "none"
+    },
+    {
+      "id": "rel_7",
+      "name": "none",
+      "type": "association",
+      "direction": "none",
+      "source": "CurrentAccount",
+      "target": "Savings Account",
+      "source_cardinality": "1",
+      "target_cardinality": "1"
+    }
+  ]
+}

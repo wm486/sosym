@@ -1,0 +1,84 @@
+@startuml
+' Diagram ID: uml<U+005F>model<U+005F>001
+title 38<U+005F>gemma<U+002D>4<U+005F>1.json
+skinparam classAttributeIconSize 0
+hide empty members
+
+' Class ID: class<U+005F>web<U+005F>user
+class "Web User" as C1 {
+  {field} +id : string
+  {field} +password : string
+  {field} +state : UserState
+}
+
+' Class ID: class<U+005F>customer
+class "Customer" as C2 {
+  {field} +id : string
+  {field} +address : string
+  {field} +phone : Phone
+  {field} +email : string
+}
+
+' Class ID: class<U+005F>account
+class "Account" as C3 {
+  {field} +id : string
+  {field} +address : string
+  {field} +isclosed : boolean
+  {field} +openDate : string
+  {field} +closedDate : string
+}
+
+' Class ID: class<U+005F>payment
+class "Payment" as C4 {
+  {field} +id : string
+  {field} +paidDate : string
+  {field} +total : string
+  {field} +details : string
+}
+
+' Class ID: class<U+005F>shopping<U+005F>cart
+class "Shopping Cart" as C5 {
+  {field} +date : string
+}
+
+' Class ID: class<U+005F>order
+class "Order" as C6 {
+  {field} +number : string
+  {field} +date : string
+  {field} +shippedDate : string
+  {field} +address : string
+  {field} +status : string
+  {field} +total : string
+}
+
+' Class ID: class<U+005F>line<U+005F>item
+class "Line Item" as C7 {
+  {field} +quantity : string
+  {field} +price : string
+}
+
+' Class ID: class<U+005F>product
+class "Product" as C8 {
+  {field} +id : string
+  {field} +name : string
+  {field} +Supplier : string
+}
+
+' Relationship ID: rel<U+005F>webuser<U+005F>customer
+C1 "1" -- "0..1" C2
+' Relationship ID: rel<U+005F>customer<U+005F>account
+C2 -- C3
+' Relationship ID: rel<U+005F>account<U+005F>payment
+C3 -- "0.." C4
+' Relationship ID: rel<U+005F>account<U+005F>shoppingcart
+C3 -- C5
+' Relationship ID: rel<U+005F>shoppingcart<U+005F>lineitem
+C5 -- C7
+' Relationship ID: rel<U+005F>order<U+005F>payment
+C6 -- C4
+' Relationship ID: rel<U+005F>order<U+005F>lineitem
+C6 -- C7
+' Relationship ID: rel<U+005F>lineitem<U+005F>product
+C7 -- C8
+
+@enduml

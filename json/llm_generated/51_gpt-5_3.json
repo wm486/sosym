@@ -1,0 +1,139 @@
+{
+  "id": "m1",
+  "name": "Order-Payment UML Model",
+  "classes": [
+    {
+      "id": "c1",
+      "name": "Customer",
+      "type": "class",
+      "stereotype": "none",
+      "attributes": [
+        {
+          "name": "name"
+        },
+        {
+          "name": "address"
+        }
+      ],
+      "methods": []
+    },
+    {
+      "id": "c2",
+      "name": "Order",
+      "type": "class",
+      "stereotype": "none",
+      "attributes": [
+        {
+          "name": "date"
+        },
+        {
+          "name": "status"
+        }
+      ],
+      "methods": []
+    },
+    {
+      "id": "c3",
+      "name": "Payment",
+      "type": "class",
+      "stereotype": "none",
+      "attributes": [
+        {
+          "name": "amount"
+        }
+      ],
+      "methods": []
+    },
+    {
+      "id": "c4",
+      "name": "Credit",
+      "type": "class",
+      "stereotype": "none",
+      "attributes": [
+        {
+          "name": "number"
+        },
+        {
+          "name": "type"
+        },
+        {
+          "name": "expDate"
+        }
+      ],
+      "methods": []
+    },
+    {
+      "id": "c5",
+      "name": "Cash",
+      "type": "class",
+      "stereotype": "none",
+      "attributes": [
+        {
+          "name": "cashTender"
+        }
+      ],
+      "methods": []
+    },
+    {
+      "id": "c6",
+      "name": "Check",
+      "type": "class",
+      "stereotype": "none",
+      "attributes": [
+        {
+          "name": "name"
+        },
+        {
+          "name": "bank"
+        }
+      ],
+      "methods": []
+    }
+  ],
+  "relationships": [
+    {
+      "id": "r1",
+      "name": "none",
+      "type": "association",
+      "direction": "none",
+      "source": "Customer",
+      "target": "Order",
+      "source_cardinality": "1",
+      "target_cardinality": "0..*"
+    },
+    {
+      "id": "r2",
+      "name": "none",
+      "type": "association",
+      "direction": "none",
+      "source": "Order",
+      "target": "Payment",
+      "source_cardinality": "1",
+      "target_cardinality": "1..*"
+    },
+    {
+      "id": "r3",
+      "name": "none",
+      "type": "inheritance",
+      "direction": "sourceToTarget",
+      "source": "Credit",
+      "target": "Payment"
+    },
+    {
+      "id": "r4",
+      "name": "none",
+      "type": "inheritance",
+      "direction": "sourceToTarget",
+      "source": "Cash",
+      "target": "Payment"
+    },
+    {
+      "id": "r5",
+      "name": "none",
+      "type": "inheritance",
+      "direction": "sourceToTarget",
+      "source": "Check",
+      "target": "Payment"
+    }
+  ]
+}

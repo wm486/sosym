@@ -1,0 +1,29 @@
+@startuml
+' Diagram ID: diagram<U+005F>001
+title 39<U+005F>qwen3<U+002D>vl<U+005F>1.json
+skinparam classAttributeIconSize 0
+hide empty members
+
+' Class ID: class<U+005F>document
+class "Document" as C1 {
+  {field} ~authors : string
+  {field} ~date : string
+}
+
+' Class ID: class<U+005F>book
+class "Book" as C2 {
+  {field} ~title : string
+}
+
+' Class ID: class<U+005F>email
+class "Email" as C3 {
+  {field} ~subject : string
+  {field} ~to : string
+}
+
+' Relationship ID: rel<U+005F>book<U+005F>document
+C2 --|> C1
+' Relationship ID: rel<U+005F>email<U+005F>document
+C3 --|> C1
+
+@enduml

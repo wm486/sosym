@@ -1,0 +1,104 @@
+{
+  "id": "bank_system_01",
+  "name": "Banking System",
+  "classes": [
+    {
+      "id": "c1",
+      "name": "AccountHolder",
+      "type": "class",
+      "stereotype": "none",
+      "attributes": [
+        {
+          "name": "id",
+          "type": "int",
+          "visibility": "public"
+        },
+        {
+          "name": "address",
+          "type": "str",
+          "visibility": "public"
+        }
+      ],
+      "methods": []
+    },
+    {
+      "id": "c2",
+      "name": "IndividualHolder",
+      "type": "class",
+      "stereotype": "none",
+      "attributes": [
+        {
+          "name": "home",
+          "type": "string",
+          "visibility": "public"
+        },
+        {
+          "name": "SSN",
+          "type": "string",
+          "visibility": "public"
+        }
+      ],
+      "methods": []
+    },
+    {
+      "id": "c3",
+      "name": "CorporateHolder",
+      "type": "class",
+      "stereotype": "none",
+      "attributes": [
+        {
+          "name": "contact",
+          "type": "string",
+          "visibility": "public"
+        }
+      ],
+      "methods": []
+    },
+    {
+      "id": "c4",
+      "name": "Account",
+      "type": "class",
+      "stereotype": "none",
+      "attributes": [
+        {
+          "name": "balance",
+          "type": "float",
+          "visibility": "public"
+        }
+      ],
+      "methods": []
+    }
+  ],
+  "relationships": [
+    {
+      "id": "r1",
+      "name": "none",
+      "type": "inheritance",
+      "direction": "sourceToTarget",
+      "source": "IndividualHolder",
+      "target": "AccountHolder",
+      "source_cardinality": "none",
+      "target_cardinality": "none"
+    },
+    {
+      "id": "r2",
+      "name": "none",
+      "type": "inheritance",
+      "direction": "sourceToTarget",
+      "source": "CorporateHolder",
+      "target": "AccountHolder",
+      "source_cardinality": "none",
+      "target_cardinality": "none"
+    },
+    {
+      "id": "r3",
+      "name": "holder - accounts",
+      "type": "association",
+      "direction": "none",
+      "source": "AccountHolder",
+      "target": "Account",
+      "source_cardinality": "1",
+      "target_cardinality": "1.."
+    }
+  ]
+}

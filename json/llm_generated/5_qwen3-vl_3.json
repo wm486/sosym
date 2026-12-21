@@ -1,0 +1,52 @@
+{
+  "id": "uml_sketch_001",
+  "name": "Person Hierarchy Diagram",
+  "classes": [
+    {
+      "id": "class_1",
+      "name": "Citizen",
+      "type": "class",
+      "stereotype": "none",
+      "attributes": [],
+      "methods": []
+    },
+    {
+      "id": "class_2",
+      "name": "Foreigner",
+      "type": "class",
+      "stereotype": "none",
+      "attributes": [],
+      "methods": []
+    },
+    {
+      "id": "class_3",
+      "name": "Person",
+      "type": "class",
+      "stereotype": "none",
+      "attributes": [],
+      "methods": []
+    }
+  ],
+  "relationships": [
+    {
+      "id": "rel_1",
+      "name": "none",
+      "type": "inheritance",
+      "direction": "sourceToTarget",
+      "source": "Citizen",
+      "target": "Person",
+      "source_cardinality": "none",
+      "target_cardinality": "none"
+    },
+    {
+      "id": "rel_2",
+      "name": "none",
+      "type": "inheritance",
+      "direction": "sourceToTarget",
+      "source": "Foreigner",
+      "target": "Person",
+      "source_cardinality": "none",
+      "target_cardinality": "none"
+    }
+  ]
+}

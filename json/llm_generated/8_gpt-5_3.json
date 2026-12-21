@@ -1,0 +1,92 @@
+{
+  "id": "model-uml-1",
+  "name": "Unnamed System",
+  "classes": [
+    {
+      "id": "cls-1",
+      "name": "Customer",
+      "type": "class",
+      "stereotype": "none",
+      "attributes": [
+        {
+          "name": "name"
+        },
+        {
+          "name": "adres"
+        }
+      ],
+      "methods": []
+    },
+    {
+      "id": "cls-2",
+      "name": "Order",
+      "type": "class",
+      "stereotype": "none",
+      "attributes": [
+        {
+          "name": "date"
+        },
+        {
+          "name": "status"
+        }
+      ],
+      "methods": []
+    },
+    {
+      "id": "cls-3",
+      "name": "Detail",
+      "type": "class",
+      "stereotype": "none",
+      "attributes": [
+        {
+          "name": "quality"
+        }
+      ],
+      "methods": []
+    },
+    {
+      "id": "cls-4",
+      "name": "Item",
+      "type": "class",
+      "stereotype": "none",
+      "attributes": [
+        {
+          "name": "description"
+        }
+      ],
+      "methods": []
+    }
+  ],
+  "relationships": [
+    {
+      "id": "rel-1",
+      "name": "none",
+      "type": "association",
+      "direction": "none",
+      "source": "Customer",
+      "target": "Order",
+      "source_cardinality": "1",
+      "target_cardinality": "*"
+    },
+    {
+      "id": "rel-2",
+      "name": "none",
+      "type": "association",
+      "direction": "none",
+      "source": "Order",
+      "target": "Detail",
+      "source_cardinality": "1",
+      "target_cardinality": "*"
+    },
+    {
+      "id": "rel-3",
+      "name": "none",
+      "type": "association",
+      "direction": "none",
+      "source": "Detail",
+      "target": "Item",
+      "source_cardinality": "0..1",
+      "target_cardinality": "1"
+    }
+  ]
+}

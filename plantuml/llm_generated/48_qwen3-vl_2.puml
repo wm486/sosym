@@ -1,0 +1,36 @@
+@startuml
+' Diagram ID: diagram<U+005F>001
+title 48<U+005F>qwen3<U+002D>vl<U+005F>2.json
+skinparam classAttributeIconSize 0
+hide empty members
+
+' Class ID: class<U+005F>1
+class "AccountHolder" as C1 {
+  {field} id : int
+  {field} address : str
+}
+
+' Class ID: class<U+005F>2
+class "IndividualHolder" as C2 {
+  {field} home : string
+  {field} SSN : string
+}
+
+' Class ID: class<U+005F>3
+class "CorporateHolder" as C3 {
+  {field} contact : string
+}
+
+' Class ID: class<U+005F>4
+class "Account" as C4 {
+  {field} balance : float
+}
+
+' Relationship ID: rel<U+005F>1
+C2 --|> C1
+' Relationship ID: rel<U+005F>2
+C3 --|> C1
+' Relationship ID: rel<U+005F>3
+C1 "1" -- "1.." C4
+
+@enduml

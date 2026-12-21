@@ -1,0 +1,33 @@
+@startuml
+' Diagram ID: stock<U+002D>management<U+002D>sketch<U+002D>001
+title 43<U+005F>qwen3<U+002D>vl<U+005F>1.json
+skinparam classAttributeIconSize 0
+hide empty members
+
+' Class ID: class<U+005F>stockmanager
+class "StockManager" as C1 {
+}
+
+' Class ID: class<U+005F>part
+class "Part" as C2 {
+  {field} +name : string
+}
+
+' Class ID: class<U+005F>basicpart
+class "BasicPart" as C3 {
+  {field} +unitPrice : double
+}
+
+' Class ID: class<U+005F>compoundpart
+class "CompoundPart" as C4 {
+  {field} +cost : double
+}
+
+' Relationship ID: rel<U+005F>stockmanager<U+005F>part
+C1 "0..1" -- C2
+' Relationship ID: rel<U+005F>basicpart<U+005F>part
+C3 --|> C2
+' Relationship ID: rel<U+005F>compoundpart<U+005F>part
+C4 --|> C2
+
+@enduml

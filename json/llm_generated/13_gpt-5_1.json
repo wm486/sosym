@@ -1,0 +1,32 @@
+{
+  "id": "model-1",
+  "name": "Unspecified System",
+  "classes": [
+    {
+      "id": "cls-Product",
+      "name": "Product",
+      "type": "class",
+      "stereotype": "none",
+      "attributes": [],
+      "methods": []
+    },
+    {
+      "id": "cls-ConcreteProduct",
+      "name": "Concrete Product",
+      "type": "class",
+      "stereotype": "none",
+      "attributes": [],
+      "methods": []
+    }
+  ],
+  "relationships": [
+    {
+      "id": "rel-1",
+      "name": "none",
+      "type": "inheritance",
+      "direction": "sourceToTarget",
+      "source": "Concrete Product",
+      "target": "Product"
+    }
+  ]
+}

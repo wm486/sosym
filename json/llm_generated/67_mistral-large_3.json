@@ -1,0 +1,134 @@
+{
+  "id": "bank_system",
+  "name": "BankSystem",
+  "classes": [
+    {
+      "id": "bank",
+      "name": "Bank",
+      "type": "class",
+      "stereotype": "none",
+      "attributes": [
+        {
+          "name": "name",
+          "type": "String",
+          "visibility": "public"
+        }
+      ],
+      "methods": []
+    },
+    {
+      "id": "customer",
+      "name": "Customer",
+      "type": "class",
+      "stereotype": "none",
+      "attributes": [
+        {
+          "name": "name",
+          "type": "String",
+          "visibility": "public"
+        },
+        {
+          "name": "cId",
+          "type": "int",
+          "visibility": "public"
+        }
+      ],
+      "methods": []
+    },
+    {
+      "id": "branch",
+      "name": "Branch",
+      "type": "class",
+      "stereotype": "none",
+      "attributes": [
+        {
+          "name": "soCode",
+          "type": "int",
+          "visibility": "public"
+        },
+        {
+          "name": "addrss",
+          "type": "String",
+          "visibility": "public"
+        }
+      ],
+      "methods": []
+    },
+    {
+      "id": "account",
+      "name": "Account",
+      "type": "class",
+      "stereotype": "none",
+      "attributes": [
+        {
+          "name": "number",
+          "type": "int",
+          "visibility": "public"
+        },
+        {
+          "name": "balance",
+          "type": "double",
+          "visibility": "public"
+        },
+        {
+          "name": "overdrawn",
+          "type": "boolean",
+          "visibility": "public"
+        }
+      ],
+      "methods": []
+    }
+  ],
+  "relationships": [
+    {
+      "id": "rel1",
+      "name": "branches",
+      "type": "aggregation",
+      "direction": "sourceToTarget",
+      "source": "Bank",
+      "target": "Branch",
+      "source_cardinality": "1",
+      "target_cardinality": ""
+    },
+    {
+      "id": "rel2",
+      "name": "customers",
+      "type": "association",
+      "direction": "sourceToTarget",
+      "source": "Bank",
+      "target": "Customer",
+      "source_cardinality": "1",
+      "target_cardinality": ""
+    },
+    {
+      "id": "rel3",
+      "name": "accounts",
+      "type": "association",
+      "direction": "sourceToTarget",
+      "source": "Bank",
+      "target": "Account",
+      "source_cardinality": "1",
+      "target_cardinality": ""
+    },
+    {
+      "id": "rel4",
+      "name": "hosted",
+      "type": "association",
+      "direction": "sourceToTarget",
+      "source": "Branch",
+      "target": "Account",
+      "source_cardinality": "1",
+      "target_cardinality": ""
+    },
+    {
+      "id": "rel5",
+      "name": "owners",
+      "type": "association",
+      "direction": "sourceToTarget",
+      "source": "Customer",
+      "target": "Account",
+      "source_cardinality": "1..",
+      "target_cardinality": ""
+    }
+  ]
+}

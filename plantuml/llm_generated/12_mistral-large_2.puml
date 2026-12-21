@@ -1,0 +1,33 @@
+@startuml
+' Diagram ID: library<U+005F>material<U+005F>model
+title 12<U+005F>mistral<U+002D>large<U+005F>2.json
+skinparam classAttributeIconSize 0
+hide empty members
+
+' Class ID: lib<U+005F>material
+class "LibMaterial" as C1 {
+  {field} -id : string
+  {field} -available : boolean
+  {field} -author : string
+}
+
+' Class ID: text
+class "Text" as C2 {
+}
+
+' Class ID: audio
+class "Audio" as C3 {
+}
+
+' Class ID: video
+class "Video" as C4 {
+}
+
+' Relationship ID: lib<U+005F>material<U+005F>text<U+005F>inheritance
+C2 --|> C1
+' Relationship ID: lib<U+005F>material<U+005F>audio<U+005F>inheritance
+C3 --|> C1
+' Relationship ID: lib<U+005F>material<U+005F>video<U+005F>inheritance
+C4 --|> C1
+
+@enduml

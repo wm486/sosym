@@ -1,0 +1,28 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<xmi:XMI xmlns:xmi="http://www.omg.org/spec/XMI/20131001" xmlns:uml="http://www.omg.org/spec/UML/20131001" xmlns:StandardProfile="http://www.omg.org/spec/UML/20131001/StandardProfile">
+  <uml:Model xmi:type="uml:Model" xmi:id="_me4762897b0740b7680ceedad3f1f74bc_model" name="33_qwen3-vl_3.json">
+    <packagedElement xmi:type="uml:Class" xmi:id="_me4762897b0740b7680ceedad3f1f74bc_class_1" name="Student">
+      <ownedAttribute xmi:type="uml:Property" xmi:id="_me4762897b0740b7680ceedad3f1f74bc_class_1_attribute_1" name="id" visibility="public" type="_me4762897b0740b7680ceedad3f1f74bc_type_1" />
+      <ownedAttribute xmi:type="uml:Property" xmi:id="_me4762897b0740b7680ceedad3f1f74bc_class_1_attribute_2" name="name" visibility="public" type="_me4762897b0740b7680ceedad3f1f74bc_type_1" />
+      <ownedAttribute xmi:type="uml:Property" xmi:id="_me4762897b0740b7680ceedad3f1f74bc_class_1_attribute_3" name="year" visibility="public" type="_me4762897b0740b7680ceedad3f1f74bc_type_2" />
+      <ownedAttribute xmi:type="uml:Property" xmi:id="_me4762897b0740b7680ceedad3f1f74bc_association_3_target_end" visibility="private" type="_me4762897b0740b7680ceedad3f1f74bc_class_2" association="_me4762897b0740b7680ceedad3f1f74bc_association_3" aggregation="none" />
+    </packagedElement>
+    <packagedElement xmi:type="uml:Class" xmi:id="_me4762897b0740b7680ceedad3f1f74bc_class_2" name="Course">
+      <ownedAttribute xmi:type="uml:Property" xmi:id="_me4762897b0740b7680ceedad3f1f74bc_class_2_attribute_1" name="code" visibility="public" type="_me4762897b0740b7680ceedad3f1f74bc_type_1" />
+      <ownedAttribute xmi:type="uml:Property" xmi:id="_me4762897b0740b7680ceedad3f1f74bc_class_2_attribute_2" name="credits" visibility="public" type="_me4762897b0740b7680ceedad3f1f74bc_type_2" />
+      <ownedAttribute xmi:type="uml:Property" xmi:id="_me4762897b0740b7680ceedad3f1f74bc_association_3_source_end" visibility="private" type="_me4762897b0740b7680ceedad3f1f74bc_class_1" association="_me4762897b0740b7680ceedad3f1f74bc_association_3" aggregation="none" />
+    </packagedElement>
+    <packagedElement xmi:type="uml:Class" xmi:id="_me4762897b0740b7680ceedad3f1f74bc_class_3" name="BScStudent">
+      <generalization xmi:type="uml:Generalization" xmi:id="_me4762897b0740b7680ceedad3f1f74bc_inheritance_1" general="_me4762897b0740b7680ceedad3f1f74bc_class_1" />
+    </packagedElement>
+    <packagedElement xmi:type="uml:Class" xmi:id="_me4762897b0740b7680ceedad3f1f74bc_class_4" name="MScStudent">
+      <generalization xmi:type="uml:Generalization" xmi:id="_me4762897b0740b7680ceedad3f1f74bc_inheritance_2" general="_me4762897b0740b7680ceedad3f1f74bc_class_1" />
+    </packagedElement>
+    <packagedElement xmi:type="uml:PrimitiveType" xmi:id="_me4762897b0740b7680ceedad3f1f74bc_type_1" name="String" />
+    <packagedElement xmi:type="uml:PrimitiveType" xmi:id="_me4762897b0740b7680ceedad3f1f74bc_type_2" name="Integer" />
+    <packagedElement xmi:type="uml:Association" xmi:id="_me4762897b0740b7680ceedad3f1f74bc_association_3" name="attends">
+      <memberEnd xmi:idref="_me4762897b0740b7680ceedad3f1f74bc_association_3_target_end" />
+      <memberEnd xmi:idref="_me4762897b0740b7680ceedad3f1f74bc_association_3_source_end" />
+    </packagedElement>
+  </uml:Model>
+</xmi:XMI>

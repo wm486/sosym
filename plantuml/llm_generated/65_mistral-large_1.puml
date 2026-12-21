@@ -1,0 +1,29 @@
+@startuml
+' Diagram ID: sketch<U+005F>uml<U+005F>diagram
+title 65<U+005F>mistral<U+002D>large<U+005F>1.json
+skinparam classAttributeIconSize 0
+hide empty members
+
+' Class ID: regim
+class "Regim" as C1 {
+  {field} ~x1 : int
+  {field} ~y1 : int
+  {field} ~x2 : int
+  {field} ~y2 : int
+}
+
+' Class ID: content
+class "Content" as C2 {
+  {field} ~text : String
+}
+
+' Class ID: ocr
+class "OCR" as C3 {
+}
+
+' Relationship ID: rel1
+C3 "1" --> C1 : regims
+' Relationship ID: rel2
+C3 "1" --> C2 : content
+
+@enduml

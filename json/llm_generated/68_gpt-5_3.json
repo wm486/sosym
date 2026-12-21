@@ -1,0 +1,62 @@
+{
+  "id": "model-1",
+  "name": "",
+  "classes": [
+    {
+      "id": "c1",
+      "name": "Program",
+      "type": "class",
+      "stereotype": "none",
+      "attributes": [
+        {
+          "name": "Language",
+          "type": "String"
+        }
+      ],
+      "methods": []
+    },
+    {
+      "id": "c2",
+      "name": "Procedure",
+      "type": "class",
+      "stereotype": "none",
+      "attributes": [
+        {
+          "name": "sequential",
+          "type": "boolean"
+        }
+      ],
+      "methods": []
+    },
+    {
+      "id": "c3",
+      "name": "Statement",
+      "type": "class",
+      "stereotype": "none",
+      "attributes": [],
+      "methods": []
+    }
+  ],
+  "relationships": [
+    {
+      "id": "r1",
+      "name": "procedures",
+      "type": "association",
+      "direction": "none",
+      "source": "Program",
+      "target": "Procedure",
+      "source_cardinality": "1",
+      "target_cardinality": "*"
+    },
+    {
+      "id": "r2",
+      "name": "statement",
+      "type": "association",
+      "direction": "none",
+      "source": "Procedure",
+      "target": "Statement",
+      "source_cardinality": "1",
+      "target_cardinality": "*"
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<xmi:XMI xmlns:xmi="http://www.omg.org/spec/XMI/20131001" xmlns:uml="http://www.omg.org/spec/UML/20131001" xmlns:StandardProfile="http://www.omg.org/spec/UML/20131001/StandardProfile">
+  <uml:Model xmi:type="uml:Model" xmi:id="_mc9e117932a48abd57a7253fdff0738fd_model" name="4_gemma-4_3.json">
+    <packagedElement xmi:type="uml:Class" xmi:id="_mc9e117932a48abd57a7253fdff0738fd_class_1" name="Order">
+      <ownedAttribute xmi:type="uml:Property" xmi:id="_mc9e117932a48abd57a7253fdff0738fd_class_1_attribute_1" name="date" visibility="public" />
+      <ownedAttribute xmi:type="uml:Property" xmi:id="_mc9e117932a48abd57a7253fdff0738fd_class_1_attribute_2" name="status" visibility="public" />
+      <ownedAttribute xmi:type="uml:Property" xmi:id="_mc9e117932a48abd57a7253fdff0738fd_association_1_target_end" visibility="private" type="_mc9e117932a48abd57a7253fdff0738fd_class_2" association="_mc9e117932a48abd57a7253fdff0738fd_association_1" aggregation="none" />
+    </packagedElement>
+    <packagedElement xmi:type="uml:Class" xmi:id="_mc9e117932a48abd57a7253fdff0738fd_class_2" name="Payment">
+      <ownedAttribute xmi:type="uml:Property" xmi:id="_mc9e117932a48abd57a7253fdff0738fd_class_2_attribute_1" name="amount" visibility="public" />
+    </packagedElement>
+    <packagedElement xmi:type="uml:Class" xmi:id="_mc9e117932a48abd57a7253fdff0738fd_class_3" name="Cash">
+      <generalization xmi:type="uml:Generalization" xmi:id="_mc9e117932a48abd57a7253fdff0738fd_inheritance_2" general="_mc9e117932a48abd57a7253fdff0738fd_class_2" />
+      <ownedAttribute xmi:type="uml:Property" xmi:id="_mc9e117932a48abd57a7253fdff0738fd_class_3_attribute_1" name="cash" visibility="public" />
+    </packagedElement>
+    <packagedElement xmi:type="uml:Class" xmi:id="_mc9e117932a48abd57a7253fdff0738fd_class_4" name="Check">
+      <generalization xmi:type="uml:Generalization" xmi:id="_mc9e117932a48abd57a7253fdff0738fd_inheritance_3" general="_mc9e117932a48abd57a7253fdff0738fd_class_2" />
+      <ownedAttribute xmi:type="uml:Property" xmi:id="_mc9e117932a48abd57a7253fdff0738fd_class_4_attribute_1" name="name" visibility="public" />
+      <ownedAttribute xmi:type="uml:Property" xmi:id="_mc9e117932a48abd57a7253fdff0738fd_class_4_attribute_2" name="id" visibility="public" />
+    </packagedElement>
+    <packagedElement xmi:type="uml:Class" xmi:id="_mc9e117932a48abd57a7253fdff0738fd_class_5" name="Credit">
+      <generalization xmi:type="uml:Generalization" xmi:id="_mc9e117932a48abd57a7253fdff0738fd_inheritance_4" general="_mc9e117932a48abd57a7253fdff0738fd_class_2" />
+      <ownedAttribute xmi:type="uml:Property" xmi:id="_mc9e117932a48abd57a7253fdff0738fd_class_5_attribute_1" name="number" visibility="public" />
+      <ownedAttribute xmi:type="uml:Property" xmi:id="_mc9e117932a48abd57a7253fdff0738fd_class_5_attribute_2" name="type" visibility="public" />
+      <ownedAttribute xmi:type="uml:Property" xmi:id="_mc9e117932a48abd57a7253fdff0738fd_class_5_attribute_3" name="date" visibility="public" />
+    </packagedElement>
+    <packagedElement xmi:type="uml:Association" xmi:id="_mc9e117932a48abd57a7253fdff0738fd_association_1">
+      <memberEnd xmi:idref="_mc9e117932a48abd57a7253fdff0738fd_association_1_target_end" />
+      <memberEnd xmi:idref="_mc9e117932a48abd57a7253fdff0738fd_association_1_source_end" />
+      <ownedEnd xmi:type="uml:Property" xmi:id="_mc9e117932a48abd57a7253fdff0738fd_association_1_source_end" visibility="private" type="_mc9e117932a48abd57a7253fdff0738fd_class_1" association="_mc9e117932a48abd57a7253fdff0738fd_association_1" aggregation="none">
+        <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_mc9e117932a48abd57a7253fdff0738fd_association_1_source_end_lower" value="1" />
+        <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_mc9e117932a48abd57a7253fdff0738fd_association_1_source_end_upper" value="1" />
+      </ownedEnd>
+    </packagedElement>
+  </uml:Model>
+</xmi:XMI>

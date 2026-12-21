@@ -1,0 +1,102 @@
+{
+  "id": "model-1",
+  "name": "unspecified",
+  "classes": [
+    {
+      "id": "cls1",
+      "name": "Conference",
+      "type": "class",
+      "attributes": [
+        {
+          "name": "location",
+          "type": "String"
+        },
+        {
+          "name": "name",
+          "type": "String"
+        },
+        {
+          "name": "date",
+          "type": "Date"
+        }
+      ],
+      "methods": []
+    },
+    {
+      "id": "cls2",
+      "name": "Session",
+      "type": "class",
+      "attributes": [
+        {
+          "name": "time",
+          "type": "int"
+        },
+        {
+          "name": "title",
+          "type": "String"
+        }
+      ],
+      "methods": []
+    },
+    {
+      "id": "cls3",
+      "name": "Talk",
+      "type": "class",
+      "attributes": [
+        {
+          "name": "title",
+          "type": "String"
+        },
+        {
+          "name": "length",
+          "type": "int"
+        }
+      ],
+      "methods": []
+    },
+    {
+      "id": "cls4",
+      "name": "Speaker",
+      "type": "class",
+      "attributes": [
+        {
+          "name": "name",
+          "type": "String"
+        }
+      ],
+      "methods": []
+    }
+  ],
+  "relationships": [
+    {
+      "id": "rel1",
+      "name": "sessions",
+      "type": "association",
+      "direction": "none",
+      "source": "Conference",
+      "target": "Session",
+      "source_cardinality": "1",
+      "target_cardinality": "*"
+    },
+    {
+      "id": "rel2",
+      "name": "talks",
+      "type": "association",
+      "direction": "none",
+      "source": "Session",
+      "target": "Talk",
+      "source_cardinality": "1",
+      "target_cardinality": "*"
+    },
+    {
+      "id": "rel3",
+      "name": "presenter",
+      "type": "association",
+      "direction": "none",
+      "source": "Talk",
+      "target": "Speaker",
+      "source_cardinality": "*",
+      "target_cardinality": "1"
+    }
+  ]
+}

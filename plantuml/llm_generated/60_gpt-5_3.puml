@@ -1,0 +1,29 @@
+@startuml
+' Diagram ID: model<U+002D>1
+title 60<U+005F>gpt<U+002D>5<U+005F>3.json
+skinparam classAttributeIconSize 0
+hide empty members
+
+' Class ID: class<U+002D>Property
+class "Property" as C1 {
+  {field} price : double
+  {field} postcode : String
+}
+
+' Class ID: class<U+002D>Vendor
+class "Vendor" as C2 {
+  {field} name : String
+}
+
+' Class ID: class<U+002D>EstateAgent
+class "Estate Agent" as C3 {
+  {field} name : String
+  {field} email : String
+}
+
+' Relationship ID: rel<U+002D>1
+C2 "<U+002A>" -- "<U+002A>" C1 : sells
+' Relationship ID: rel<U+002D>2
+C1 -- "0..1" C3
+
+@enduml

@@ -1,0 +1,45 @@
+{
+  "id": "model-1",
+  "name": "",
+  "classes": [
+    {
+      "id": "c1",
+      "name": "Habitante",
+      "type": "class",
+      "attributes": [],
+      "methods": []
+    },
+    {
+      "id": "c2",
+      "name": "Aldeano",
+      "type": "class",
+      "attributes": [],
+      "methods": []
+    },
+    {
+      "id": "c3",
+      "name": "Guerrero",
+      "type": "class",
+      "attributes": [],
+      "methods": []
+    }
+  ],
+  "relationships": [
+    {
+      "id": "r1",
+      "name": "none",
+      "type": "inheritance",
+      "direction": "sourceToTarget",
+      "source": "Aldeano",
+      "target": "Habitante"
+    },
+    {
+      "id": "r2",
+      "name": "none",
+      "type": "inheritance",
+      "direction": "sourceToTarget",
+      "source": "Guerrero",
+      "target": "Habitante"
+    }
+  ]
+}

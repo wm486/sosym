@@ -1,0 +1,47 @@
+{
+  "id": "model-1",
+  "name": "UnnamedSystem",
+  "classes": [
+    {
+      "id": "c-habitante",
+      "name": "Habitante",
+      "type": "class",
+      "attributes": [],
+      "methods": []
+    },
+    {
+      "id": "c-aldeano",
+      "name": "Aldeano",
+      "type": "class",
+      "attributes": [],
+      "methods": []
+    },
+    {
+      "id": "c-guerrero",
+      "name": "Guerrero",
+      "type": "class",
+      "attributes": [],
+      "methods": []
+    }
+  ],
+  "relationships": [
+    {
+      "id": "r-aldeano-habitante",
+      "name": "none",
+      "type": "inheritance",
+      "direction": "sourceToTarget",
+      "source": "Aldeano",
+      "target": "Habitante",
+      "source_cardinality": "none",
+      "target_cardinality": "none"
+    },
+    {
+      "id": "r-guerrero-habitante",
+      "name": "none",
+      "type": "inheritance",
+      "direction": "sourceToTarget",
+      "source": "Guerrero",
+      "target": "Habitante"
+    }
+  ]
+}

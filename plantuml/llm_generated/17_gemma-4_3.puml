@@ -1,0 +1,33 @@
+@startuml
+' Diagram ID: lang<U+005F>model<U+005F>001
+title 17<U+005F>gemma<U+002D>4<U+005F>3.json
+skinparam classAttributeIconSize 0
+hide empty members
+
+' Class ID: class<U+005F>language
+class "Language" as C1 {
+  {field} +name : String
+  {field} +numberofspeakers : int
+}
+
+' Class ID: class<U+005F>ukenglish
+class "UKEnglish" as C2 {
+}
+
+' Class ID: class<U+005F>usenglish
+class "USEnglish" as C3 {
+}
+
+' Class ID: class<U+005F>french
+class "French" as C4 {
+  {field} +dialect : string
+}
+
+' Relationship ID: rel<U+005F>uk<U+005F>lang
+C2 --|> C1
+' Relationship ID: rel<U+005F>us<U+005F>lang
+C3 --|> C1
+' Relationship ID: rel<U+005F>fr<U+005F>lang
+C4 --|> C1
+
+@enduml

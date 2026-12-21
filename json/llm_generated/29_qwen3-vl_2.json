@@ -1,0 +1,115 @@
+{
+  "id": "uml-sketch-001",
+  "name": "Interaction Model",
+  "classes": [
+    {
+      "id": "class_1",
+      "name": "Interaction",
+      "type": "class",
+      "stereotype": "none",
+      "attributes": [
+        {
+          "name": "processId",
+          "type": "String",
+          "visibility": "public"
+        }
+      ],
+      "methods": []
+    },
+    {
+      "id": "class_2",
+      "name": "LifeLine",
+      "type": "class",
+      "stereotype": "none",
+      "attributes": [],
+      "methods": [
+        {
+          "name": "terminate",
+          "returnType": "boolean",
+          "visibility": "public",
+          "parameters": []
+        }
+      ]
+    },
+    {
+      "id": "class_3",
+      "name": "Object",
+      "type": "class",
+      "stereotype": "none",
+      "attributes": [
+        {
+          "name": "name",
+          "type": "String",
+          "visibility": "public"
+        },
+        {
+          "name": "class",
+          "type": "String",
+          "visibility": "public"
+        }
+      ],
+      "methods": []
+    },
+    {
+      "id": "class_4",
+      "name": "Message",
+      "type": "class",
+      "stereotype": "none",
+      "attributes": [
+        {
+          "name": "operation",
+          "type": "String",
+          "visibility": "public"
+        },
+        {
+          "name": "sequenceNumber",
+          "type": "String",
+          "visibility": "public"
+        }
+      ],
+      "methods": []
+    }
+  ],
+  "relationships": [
+    {
+      "id": "rel_1",
+      "name": "instances",
+      "type": "association",
+      "direction": "none",
+      "source": "Interaction",
+      "target": "LifeLine",
+      "source_cardinality": "1",
+      "target_cardinality": ""
+    },
+    {
+      "id": "rel_2",
+      "name": "object",
+      "type": "association",
+      "direction": "none",
+      "source": "LifeLine",
+      "target": "Object",
+      "source_cardinality": "0..1",
+      "target_cardinality": "1"
+    },
+    {
+      "id": "rel_3",
+      "name": "from",
+      "type": "association",
+      "direction": "none",
+      "source": "LifeLine",
+      "target": "Message",
+      "source_cardinality": "1",
+      "target_cardinality": ""
+    },
+    {
+      "id": "rel_4",
+      "name": "to",
+      "type": "association",
+      "direction": "none",
+      "source": "LifeLine",
+      "target": "Message",
+      "source_cardinality": "1",
+      "target_cardinality": ""
+    }
+  ]
+}

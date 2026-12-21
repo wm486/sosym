@@ -1,0 +1,104 @@
+{
+  "id": "uml_model_001",
+  "name": "Customer Order System",
+  "classes": [
+    {
+      "id": "class_customer",
+      "name": "Customer",
+      "type": "class",
+      "stereotype": "none",
+      "attributes": [
+        {
+          "name": "name",
+          "type": "",
+          "visibility": "public"
+        },
+        {
+          "name": "adres",
+          "type": "",
+          "visibility": "public"
+        }
+      ],
+      "methods": []
+    },
+    {
+      "id": "class_order",
+      "name": "Order",
+      "type": "class",
+      "stereotype": "none",
+      "attributes": [
+        {
+          "name": "date",
+          "type": "",
+          "visibility": "public"
+        },
+        {
+          "name": "status",
+          "type": "",
+          "visibility": "public"
+        }
+      ],
+      "methods": []
+    },
+    {
+      "id": "class_detail",
+      "name": "Detail",
+      "type": "class",
+      "stereotype": "none",
+      "attributes": [
+        {
+          "name": "quality",
+          "type": "",
+          "visibility": "public"
+        }
+      ],
+      "methods": []
+    },
+    {
+      "id": "class_item",
+      "name": "Item",
+      "type": "class",
+      "stereotype": "none",
+      "attributes": [
+        {
+          "name": "description",
+          "type": "",
+          "visibility": "public"
+        }
+      ],
+      "methods": []
+    }
+  ],
+  "relationships": [
+    {
+      "id": "rel_customer_order",
+      "name": "none",
+      "type": "association",
+      "direction": "none",
+      "source": "Customer",
+      "target": "Order",
+      "source_cardinality": "1",
+      "target_cardinality": ""
+    },
+    {
+      "id": "rel_order_detail",
+      "name": "none",
+      "type": "association",
+      "direction": "none",
+      "source": "Order",
+      "target": "Detail",
+      "source_cardinality": "1",
+      "target_cardinality": ""
+    },
+    {
+      "id": "rel_detail_item",
+      "name": "none",
+      "type": "association",
+      "direction": "none",
+      "source": "Detail",
+      "target": "Item",
+      "source_cardinality": "0..1",
+      "target_cardinality": "1"
+    }
+  ]
+}

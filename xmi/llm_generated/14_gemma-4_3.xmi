@@ -1,0 +1,13 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<xmi:XMI xmlns:xmi="http://www.omg.org/spec/XMI/20131001" xmlns:uml="http://www.omg.org/spec/UML/20131001" xmlns:StandardProfile="http://www.omg.org/spec/UML/20131001/StandardProfile">
+  <uml:Model xmi:type="uml:Model" xmi:id="_mfacb0569a7cdeba2f520e36732e7c2c3_model" name="14_gemma-4_3.json">
+    <packagedElement xmi:type="uml:Class" xmi:id="_mfacb0569a7cdeba2f520e36732e7c2c3_class_1" name="Task">
+      <ownedAttribute xmi:type="uml:Property" xmi:id="_mfacb0569a7cdeba2f520e36732e7c2c3_class_1_attribute_1" name="name" visibility="public" type="_mfacb0569a7cdeba2f520e36732e7c2c3_type_1" />
+    </packagedElement>
+    <packagedElement xmi:type="uml:Class" xmi:id="_mfacb0569a7cdeba2f520e36732e7c2c3_class_2" name="Periodic Task">
+      <generalization xmi:type="uml:Generalization" xmi:id="_mfacb0569a7cdeba2f520e36732e7c2c3_inheritance_1" general="_mfacb0569a7cdeba2f520e36732e7c2c3_class_1" />
+      <ownedAttribute xmi:type="uml:Property" xmi:id="_mfacb0569a7cdeba2f520e36732e7c2c3_class_2_attribute_1" name="periodicity" visibility="public" type="_mfacb0569a7cdeba2f520e36732e7c2c3_type_1" />
+    </packagedElement>
+    <packagedElement xmi:type="uml:PrimitiveType" xmi:id="_mfacb0569a7cdeba2f520e36732e7c2c3_type_1" name="String" />
+  </uml:Model>
+</xmi:XMI>

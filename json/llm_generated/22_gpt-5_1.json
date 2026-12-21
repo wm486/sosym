@@ -1,0 +1,79 @@
+{
+  "id": "model-001",
+  "name": "",
+  "classes": [
+    {
+      "id": "c1",
+      "name": "SystemUser",
+      "type": "class",
+      "attributes": [
+        {
+          "name": "code",
+          "type": "integer"
+        }
+      ],
+      "methods": []
+    },
+    {
+      "id": "c2",
+      "name": "Customer",
+      "type": "class",
+      "attributes": [
+        {
+          "name": "customerNo",
+          "type": "String"
+        },
+        {
+          "name": "loyaltyCard",
+          "type": "Boolean"
+        }
+      ],
+      "methods": []
+    },
+    {
+      "id": "c3",
+      "name": "Staff",
+      "type": "class",
+      "attributes": [
+        {
+          "name": "staffId",
+          "type": "String"
+        }
+      ],
+      "methods": []
+    },
+    {
+      "id": "c4",
+      "name": "Administrator",
+      "type": "class",
+      "attributes": [],
+      "methods": []
+    }
+  ],
+  "relationships": [
+    {
+      "id": "r1",
+      "name": "none",
+      "type": "inheritance",
+      "direction": "sourceToTarget",
+      "source": "Customer",
+      "target": "SystemUser"
+    },
+    {
+      "id": "r2",
+      "name": "none",
+      "type": "inheritance",
+      "direction": "sourceToTarget",
+      "source": "Staff",
+      "target": "SystemUser"
+    },
+    {
+      "id": "r3",
+      "name": "none",
+      "type": "inheritance",
+      "direction": "sourceToTarget",
+      "source": "Administrator",
+      "target": "SystemUser"
+    }
+  ]
+}

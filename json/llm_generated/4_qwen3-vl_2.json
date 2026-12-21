@@ -1,0 +1,138 @@
+{
+  "id": "sketch-uml-001",
+  "name": "Order Payment Diagram",
+  "classes": [
+    {
+      "id": "class_order",
+      "name": "Order",
+      "type": "class",
+      "stereotype": "none",
+      "attributes": [
+        {
+          "name": "date",
+          "type": "",
+          "visibility": ""
+        },
+        {
+          "name": "status",
+          "type": "",
+          "visibility": ""
+        }
+      ],
+      "methods": []
+    },
+    {
+      "id": "class_payment",
+      "name": "Payment",
+      "type": "class",
+      "stereotype": "none",
+      "attributes": [
+        {
+          "name": "amount",
+          "type": "",
+          "visibility": ""
+        }
+      ],
+      "methods": []
+    },
+    {
+      "id": "class_cash",
+      "name": "Cash",
+      "type": "class",
+      "stereotype": "none",
+      "attributes": [
+        {
+          "name": "cash",
+          "type": "",
+          "visibility": ""
+        }
+      ],
+      "methods": []
+    },
+    {
+      "id": "class_check",
+      "name": "Check",
+      "type": "class",
+      "stereotype": "none",
+      "attributes": [
+        {
+          "name": "name",
+          "type": "",
+          "visibility": ""
+        },
+        {
+          "name": "id",
+          "type": "",
+          "visibility": ""
+        }
+      ],
+      "methods": []
+    },
+    {
+      "id": "class_credit",
+      "name": "Credit",
+      "type": "class",
+      "stereotype": "none",
+      "attributes": [
+        {
+          "name": "number",
+          "type": "",
+          "visibility": ""
+        },
+        {
+          "name": "type",
+          "type": "",
+          "visibility": ""
+        },
+        {
+          "name": "date",
+          "type": "",
+          "visibility": ""
+        }
+      ],
+      "methods": []
+    }
+  ],
+  "relationships": [
+    {
+      "id": "rel_order_payment",
+      "name": "none",
+      "type": "association",
+      "direction": "sourceToTarget",
+      "source": "Order",
+      "target": "Payment",
+      "source_cardinality": "1",
+      "target_cardinality": ""
+    },
+    {
+      "id": "rel_cash_payment",
+      "name": "none",
+      "type": "inheritance",
+      "direction": "sourceToTarget",
+      "source": "Cash",
+      "target": "Payment",
+      "source_cardinality": "none",
+      "target_cardinality": "none"
+    },
+    {
+      "id": "rel_check_payment",
+      "name": "none",
+      "type": "inheritance",
+      "direction": "sourceToTarget",
+      "source": "Check",
+      "target": "Payment",
+      "source_cardinality": "none",
+      "target_cardinality": "none"
+    },
+    {
+      "id": "rel_credit_payment",
+      "name": "none",
+      "type": "inheritance",
+      "direction": "sourceToTarget",
+      "source": "Credit",
+      "target": "Payment",
+      "source_cardinality": "none",
+      "target_cardinality": "none"
+    }
+  ]
+}

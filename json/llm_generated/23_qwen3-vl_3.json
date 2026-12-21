@@ -1,0 +1,37 @@
+{
+  "id": "diagram_001",
+  "name": "Person Class Diagram",
+  "classes": [
+    {
+      "id": "class_1",
+      "name": "Person",
+      "type": "class",
+      "stereotype": "none",
+      "attributes": [
+        {
+          "name": "name",
+          "type": "String",
+          "visibility": "public"
+        },
+        {
+          "name": "age",
+          "type": "double",
+          "visibility": "public"
+        }
+      ],
+      "methods": []
+    }
+  ],
+  "relationships": [
+    {
+      "id": "rel_1",
+      "name": "parents / children",
+      "type": "association",
+      "direction": "none",
+      "source": "Person",
+      "target": "Person",
+      "source_cardinality": "",
+      "target_cardinality": ""
+    }
+  ]
+}

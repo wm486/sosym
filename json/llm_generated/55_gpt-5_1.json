@@ -1,0 +1,172 @@
+{
+  "id": "model-1",
+  "name": "",
+  "classes": [
+    {
+      "id": "cls-Account",
+      "name": "Account",
+      "type": "class",
+      "attributes": [
+        {
+          "name": "creationDate"
+        },
+        {
+          "name": "profilePicture"
+        }
+      ],
+      "methods": []
+    },
+    {
+      "id": "cls-User",
+      "name": "User",
+      "type": "class",
+      "attributes": [
+        {
+          "name": "name",
+          "type": "str"
+        },
+        {
+          "name": "surname",
+          "type": "str"
+        },
+        {
+          "name": "dateOfBirth"
+        },
+        {
+          "name": "sex",
+          "type": "str"
+        },
+        {
+          "name": "email",
+          "type": "str"
+        },
+        {
+          "name": "phone",
+          "type": "str"
+        },
+        {
+          "name": "address",
+          "type": "str"
+        }
+      ],
+      "methods": []
+    },
+    {
+      "id": "cls-Admin",
+      "name": "Admin",
+      "type": "class",
+      "attributes": [],
+      "methods": []
+    },
+    {
+      "id": "cls-Staff",
+      "name": "Staff",
+      "type": "class",
+      "attributes": [],
+      "methods": []
+    },
+    {
+      "id": "cls-Patient",
+      "name": "Patient",
+      "type": "class",
+      "attributes": [],
+      "methods": []
+    },
+    {
+      "id": "cls-Transport",
+      "name": "Transport",
+      "type": "class",
+      "attributes": [],
+      "methods": []
+    },
+    {
+      "id": "cls-Nurse",
+      "name": "Nurse",
+      "type": "class",
+      "attributes": [],
+      "methods": []
+    },
+    {
+      "id": "cls-Assistant",
+      "name": "Assistant",
+      "type": "class",
+      "attributes": [],
+      "methods": []
+    },
+    {
+      "id": "cls-Doctor",
+      "name": "Doctor",
+      "type": "class",
+      "attributes": [],
+      "methods": []
+    }
+  ],
+  "relationships": [
+    {
+      "id": "rel-1",
+      "name": "none",
+      "type": "association",
+      "direction": "none",
+      "source": "Account",
+      "target": "User",
+      "source_cardinality": "none",
+      "target_cardinality": "none"
+    },
+    {
+      "id": "rel-2",
+      "name": "none",
+      "type": "inheritance",
+      "direction": "sourceToTarget",
+      "source": "Admin",
+      "target": "User"
+    },
+    {
+      "id": "rel-3",
+      "name": "none",
+      "type": "inheritance",
+      "direction": "sourceToTarget",
+      "source": "Staff",
+      "target": "User"
+    },
+    {
+      "id": "rel-4",
+      "name": "none",
+      "type": "inheritance",
+      "direction": "sourceToTarget",
+      "source": "Patient",
+      "target": "User"
+    },
+    {
+      "id": "rel-5",
+      "name": "none",
+      "type": "inheritance",
+      "direction": "sourceToTarget",
+      "source": "Transport",
+      "target": "User"
+    },
+    {
+      "id": "rel-6",
+      "name": "none",
+      "type": "inheritance",
+      "direction": "sourceToTarget",
+      "source": "Nurse",
+      "target": "Staff"
+    },
+    {
+      "id": "rel-7",
+      "name": "none",
+      "type": "inheritance",
+      "direction": "sourceToTarget",
+      "source": "Assistant",
+      "target": "Staff"
+    },
+    {
+      "id": "rel-8",
+      "name": "none",
+      "type": "inheritance",
+      "direction": "sourceToTarget",
+      "source": "Doctor",
+      "target": "Staff"
+    }
+  ]
+}

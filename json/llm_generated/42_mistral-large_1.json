@@ -1,0 +1,88 @@
+{
+  "id": "rental_system",
+  "name": "RentalSystem",
+  "classes": [
+    {
+      "id": "tenant",
+      "name": "Tenant",
+      "type": "class",
+      "stereotype": "none",
+      "attributes": [],
+      "methods": []
+    },
+    {
+      "id": "house",
+      "name": "House",
+      "type": "class",
+      "stereotype": "none",
+      "attributes": [],
+      "methods": []
+    },
+    {
+      "id": "landlord",
+      "name": "Landlord",
+      "type": "class",
+      "stereotype": "none",
+      "attributes": [],
+      "methods": []
+    },
+    {
+      "id": "maintenance_agency",
+      "name": "MaintenanceAgency",
+      "type": "class",
+      "stereotype": "none",
+      "attributes": [],
+      "methods": []
+    },
+    {
+      "id": "real_estate_agency",
+      "name": "RealEstateAgency",
+      "type": "class",
+      "stereotype": "none",
+      "attributes": [],
+      "methods": []
+    }
+  ],
+  "relationships": [
+    {
+      "id": "rel1",
+      "name": "lease",
+      "type": "association",
+      "direction": "none",
+      "source": "Tenant",
+      "target": "House",
+      "source_cardinality": "0..1",
+      "target_cardinality": "0..1"
+    },
+    {
+      "id": "rel2",
+      "name": "maintain",
+      "type": "association",
+      "direction": "none",
+      "source": "MaintenanceAgency",
+      "target": "House",
+      "source_cardinality": "0..1",
+      "target_cardinality": ""
+    },
+    {
+      "id": "rel3",
+      "name": "none",
+      "type": "association",
+      "direction": "none",
+      "source": "Landlord",
+      "target": "House",
+      "source_cardinality": "none",
+      "target_cardinality": ""
+    },
+    {
+      "id": "rel4",
+      "name": "none",
+      "type": "association",
+      "direction": "none",
+      "source": "RealEstateAgency",
+      "target": "House",
+      "source_cardinality": "none",
+      "target_cardinality": ""
+    }
+  ]
+}

@@ -1,0 +1,54 @@
+@startuml
+' Diagram ID: uml<U+005F>model<U+005F>001
+title 46<U+005F>gemma<U+002D>4<U+005F>3.json
+skinparam classAttributeIconSize 0
+hide empty members
+
+' Class ID: cls<U+005F>001
+class "LivingBeing" as C1 {
+}
+
+' Class ID: cls<U+005F>002
+class "Mammal" as C2 {
+}
+
+' Class ID: cls<U+005F>003
+class "Plant" as C3 {
+}
+
+' Class ID: cls<U+005F>004
+class "Tiger" as C4 {
+}
+
+' Class ID: cls<U+005F>005
+class "Human" as C5 {
+}
+
+' Class ID: cls<U+005F>006
+class "Dog" as C6 {
+}
+
+' Class ID: cls<U+005F>007
+class "Address" as C7 {
+}
+
+' Class ID: cls<U+005F>008
+class "Car" as C8 {
+}
+
+' Relationship ID: rel<U+005F>001
+C2 --|> C1
+' Relationship ID: rel<U+005F>002
+C3 --|> C1
+' Relationship ID: rel<U+005F>003
+C4 --|> C2
+' Relationship ID: rel<U+005F>004
+C5 --|> C2
+' Relationship ID: rel<U+005F>005
+C5 -- C6
+' Relationship ID: rel<U+005F>006
+C5 -- C7
+' Relationship ID: rel<U+005F>007
+C5 -- C8
+
+@enduml

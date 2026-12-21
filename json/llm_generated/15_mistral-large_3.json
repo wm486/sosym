@@ -1,0 +1,80 @@
+{
+  "id": "decorator_pattern_sketch",
+  "name": "DecoratorPattern",
+  "classes": [
+    {
+      "id": "component",
+      "name": "Component",
+      "type": "interface",
+      "stereotype": "none",
+      "attributes": [
+        {
+          "name": "attrA",
+          "type": "string",
+          "visibility": "private"
+        }
+      ],
+      "methods": []
+    },
+    {
+      "id": "concrete_component",
+      "name": "ConcreteComponent",
+      "type": "class",
+      "stereotype": "none",
+      "attributes": [
+        {
+          "name": "attrB",
+          "type": "string",
+          "visibility": "private"
+        }
+      ],
+      "methods": []
+    },
+    {
+      "id": "decorator",
+      "name": "Decorator",
+      "type": "class",
+      "stereotype": "none",
+      "attributes": [
+        {
+          "name": "component",
+          "type": "Component",
+          "visibility": "private"
+        }
+      ],
+      "methods": []
+    }
+  ],
+  "relationships": [
+    {
+      "id": "inheritance_1",
+      "name": "none",
+      "type": "inheritance",
+      "direction": "sourceToTarget",
+      "source": "ConcreteComponent",
+      "target": "Component",
+      "source_cardinality": "none",
+      "target_cardinality": "none"
+    },
+    {
+      "id": "inheritance_2",
+      "name": "none",
+      "type": "inheritance",
+      "direction": "sourceToTarget",
+      "source": "Decorator",
+      "target": "Component",
+      "source_cardinality": "none",
+      "target_cardinality": "none"
+    },
+    {
+      "id": "association_1",
+      "name": "none",
+      "type": "association",
+      "direction": "none",
+      "source": "Decorator",
+      "target": "Component",
+      "source_cardinality": "none",
+      "target_cardinality": "none"
+    }
+  ]
+}

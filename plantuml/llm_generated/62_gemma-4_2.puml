@@ -1,0 +1,33 @@
+@startuml
+' Diagram ID: uml<U+005F>model<U+005F>001
+title 62<U+005F>gemma<U+002D>4<U+005F>2.json
+skinparam classAttributeIconSize 0
+hide empty members
+
+' Class ID: class<U+005F>game
+class "Game" as C1 {
+}
+
+' Class ID: class<U+005F>board
+class "Board" as C2 {
+}
+
+' Class ID: class<U+005F>square
+class "Square" as C3 {
+  {field} +x : int
+  {field} +y : int
+}
+
+' Class ID: class<U+005F>piece
+class "Piece" as C4 {
+  {field} +label : String
+}
+
+' Relationship ID: rel<U+005F>game<U+005F>board
+C1 "1" -- "1" C2
+' Relationship ID: rel<U+005F>board<U+005F>square
+C2 "1" -- C3 : squares
+' Relationship ID: rel<U+005F>square<U+005F>piece
+C3 "0..1" -- "0..1" C4
+
+@enduml

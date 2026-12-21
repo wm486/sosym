@@ -1,0 +1,25 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<xmi:XMI xmlns:xmi="http://www.omg.org/spec/XMI/20131001" xmlns:uml="http://www.omg.org/spec/UML/20131001" xmlns:StandardProfile="http://www.omg.org/spec/UML/20131001/StandardProfile">
+  <uml:Model xmi:type="uml:Model" xmi:id="_m0e32ad1d642381f96ac667fba482bcb2_model" name="52_qwen3-vl_1.json">
+    <packagedElement xmi:type="uml:Class" xmi:id="_m0e32ad1d642381f96ac667fba482bcb2_class_1" name="Component">
+      <ownedAttribute xmi:type="uml:Property" xmi:id="_m0e32ad1d642381f96ac667fba482bcb2_association_3_target_end" visibility="private" type="_m0e32ad1d642381f96ac667fba482bcb2_class_3" association="_m0e32ad1d642381f96ac667fba482bcb2_association_3" aggregation="none">
+        <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_m0e32ad1d642381f96ac667fba482bcb2_association_3_target_end_lower" value="1" />
+        <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_m0e32ad1d642381f96ac667fba482bcb2_association_3_target_end_upper" value="1" />
+      </ownedAttribute>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Class" xmi:id="_m0e32ad1d642381f96ac667fba482bcb2_class_2" name="Leaf">
+      <generalization xmi:type="uml:Generalization" xmi:id="_m0e32ad1d642381f96ac667fba482bcb2_inheritance_1" general="_m0e32ad1d642381f96ac667fba482bcb2_class_1" />
+    </packagedElement>
+    <packagedElement xmi:type="uml:Class" xmi:id="_m0e32ad1d642381f96ac667fba482bcb2_class_3" name="Composite">
+      <generalization xmi:type="uml:Generalization" xmi:id="_m0e32ad1d642381f96ac667fba482bcb2_inheritance_2" general="_m0e32ad1d642381f96ac667fba482bcb2_class_1" />
+      <ownedAttribute xmi:type="uml:Property" xmi:id="_m0e32ad1d642381f96ac667fba482bcb2_association_3_source_end" visibility="private" type="_m0e32ad1d642381f96ac667fba482bcb2_class_1" association="_m0e32ad1d642381f96ac667fba482bcb2_association_3" aggregation="none">
+        <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_m0e32ad1d642381f96ac667fba482bcb2_association_3_source_end_lower" value="0" />
+        <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_m0e32ad1d642381f96ac667fba482bcb2_association_3_source_end_upper" value="*" />
+      </ownedAttribute>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Association" xmi:id="_m0e32ad1d642381f96ac667fba482bcb2_association_3" name="parent-child">
+      <memberEnd xmi:idref="_m0e32ad1d642381f96ac667fba482bcb2_association_3_target_end" />
+      <memberEnd xmi:idref="_m0e32ad1d642381f96ac667fba482bcb2_association_3_source_end" />
+    </packagedElement>
+  </uml:Model>
+</xmi:XMI>

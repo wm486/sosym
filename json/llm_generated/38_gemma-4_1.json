@@ -1,0 +1,300 @@
+{
+  "id": "uml_model_001",
+  "name": "E-Commerce System",
+  "classes": [
+    {
+      "id": "class_web_user",
+      "name": "Web User",
+      "type": "class",
+      "stereotype": "none",
+      "attributes": [
+        {
+          "name": "id",
+          "type": "string",
+          "visibility": "public"
+        },
+        {
+          "name": "password",
+          "type": "string",
+          "visibility": "public"
+        },
+        {
+          "name": "state",
+          "type": "UserState",
+          "visibility": "public"
+        }
+      ],
+      "methods": []
+    },
+    {
+      "id": "class_customer",
+      "name": "Customer",
+      "type": "class",
+      "stereotype": "none",
+      "attributes": [
+        {
+          "name": "id",
+          "type": "string",
+          "visibility": "public"
+        },
+        {
+          "name": "address",
+          "type": "string",
+          "visibility": "public"
+        },
+        {
+          "name": "phone",
+          "type": "Phone",
+          "visibility": "public"
+        },
+        {
+          "name": "email",
+          "type": "string",
+          "visibility": "public"
+        }
+      ],
+      "methods": []
+    },
+    {
+      "id": "class_account",
+      "name": "Account",
+      "type": "class",
+      "stereotype": "none",
+      "attributes": [
+        {
+          "name": "id",
+          "type": "string",
+          "visibility": "public"
+        },
+        {
+          "name": "address",
+          "type": "string",
+          "visibility": "public"
+        },
+        {
+          "name": "isclosed",
+          "type": "boolean",
+          "visibility": "public"
+        },
+        {
+          "name": "openDate",
+          "type": "string",
+          "visibility": "public"
+        },
+        {
+          "name": "closedDate",
+          "type": "string",
+          "visibility": "public"
+        }
+      ],
+      "methods": []
+    },
+    {
+      "id": "class_payment",
+      "name": "Payment",
+      "type": "class",
+      "stereotype": "none",
+      "attributes": [
+        {
+          "name": "id",
+          "type": "string",
+          "visibility": "public"
+        },
+        {
+          "name": "paidDate",
+          "type": "string",
+          "visibility": "public"
+        },
+        {
+          "name": "total",
+          "type": "string",
+          "visibility": "public"
+        },
+        {
+          "name": "details",
+          "type": "string",
+          "visibility": "public"
+        }
+      ],
+      "methods": []
+    },
+    {
+      "id": "class_shopping_cart",
+      "name": "Shopping Cart",
+      "type": "class",
+      "stereotype": "none",
+      "attributes": [
+        {
+          "name": "date",
+          "type": "string",
+          "visibility": "public"
+        }
+      ],
+      "methods": []
+    },
+    {
+      "id": "class_order",
+      "name": "Order",
+      "type": "class",
+      "stereotype": "none",
+      "attributes": [
+        {
+          "name": "number",
+          "type": "string",
+          "visibility": "public"
+        },
+        {
+          "name": "date",
+          "type": "string",
+          "visibility": "public"
+        },
+        {
+          "name": "shippedDate",
+          "type": "string",
+          "visibility": "public"
+        },
+        {
+          "name": "address",
+          "type": "string",
+          "visibility": "public"
+        },
+        {
+          "name": "status",
+          "type": "string",
+          "visibility": "public"
+        },
+        {
+          "name": "total",
+          "type": "string",
+          "visibility": "public"
+        }
+      ],
+      "methods": []
+    },
+    {
+      "id": "class_line_item",
+      "name": "Line Item",
+      "type": "class",
+      "stereotype": "none",
+      "attributes": [
+        {
+          "name": "quantity",
+          "type": "string",
+          "visibility": "public"
+        },
+        {
+          "name": "price",
+          "type": "string",
+          "visibility": "public"
+        }
+      ],
+      "methods": []
+    },
+    {
+      "id": "class_product",
+      "name": "Product",
+      "type": "class",
+      "stereotype": "none",
+      "attributes": [
+        {
+          "name": "id",
+          "type": "string",
+          "visibility": "public"
+        },
+        {
+          "name": "name",
+          "type": "string",
+          "visibility": "public"
+        },
+        {
+          "name": "Supplier",
+          "type": "string",
+          "visibility": "public"
+        }
+      ],
+      "methods": []
+    }
+  ],
+  "relationships": [
+    {
+      "id": "rel_webuser_customer",
+      "name": "none",
+      "type": "association",
+      "direction": "none",
+      "source": "Web User",
+      "target": "Customer",
+      "source_cardinality": "1",
+      "target_cardinality": "0..1"
+    },
+    {
+      "id": "rel_customer_account",
+      "name": "none",
+      "type": "association",
+      "direction": "none",
+      "source": "Customer",
+      "target": "Account",
+      "source_cardinality": "none",
+      "target_cardinality": "none"
+    },
+    {
+      "id": "rel_account_payment",
+      "name": "none",
+      "type": "association",
+      "direction": "none",
+      "source": "Account",
+      "target": "Payment",
+      "source_cardinality": "none",
+      "target_cardinality": "0.."
+    },
+    {
+      "id": "rel_account_shoppingcart",
+      "name": "none",
+      "type": "association",
+      "direction": "none",
+      "source": "Account",
+      "target": "Shopping Cart",
+      "source_cardinality": "none",
+      "target_cardinality": "none"
+    },
+    {
+      "id": "rel_shoppingcart_lineitem",
+      "name": "none",
+      "type": "association",
+      "direction": "none",
+      "source": "Shopping Cart",
+      "target": "Line Item",
+      "source_cardinality": "none",
+      "target_cardinality": ""
+    },
+    {
+      "id": "rel_order_payment",
+      "name": "none",
+      "type": "association",
+      "direction": "none",
+      "source": "Order",
+      "target": "Payment",
+      "source_cardinality": "none",
+      "target_cardinality": ""
+    },
+    {
+      "id": "rel_order_lineitem",
+      "name": "none",
+      "type": "association",
+      "direction": "none",
+      "source": "Order",
+      "target": "Line Item",
+      "source_cardinality": "none",
+      "target_cardinality": "none"
+    },
+    {
+      "id": "rel_lineitem_product",
+      "name": "none",
+      "type": "association",
+      "direction": "none",
+      "source": "Line Item",
+      "target": "Product",
+      "source_cardinality": "",
+      "target_cardinality": "none"
+    }
+  ]
+}

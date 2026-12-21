@@ -1,0 +1,98 @@
+{
+  "id": "real_estate_system",
+  "name": "RealEstateSystem",
+  "classes": [
+    {
+      "id": "property",
+      "name": "Property",
+      "type": "class",
+      "stereotype": "none",
+      "attributes": [
+        {
+          "name": "price",
+          "type": "double",
+          "visibility": "public"
+        },
+        {
+          "name": "postcode",
+          "type": "String",
+          "visibility": "public"
+        }
+      ],
+      "methods": []
+    },
+    {
+      "id": "vendor",
+      "name": "Vendor",
+      "type": "class",
+      "stereotype": "none",
+      "attributes": [
+        {
+          "name": "name",
+          "type": "String",
+          "visibility": "public"
+        }
+      ],
+      "methods": []
+    },
+    {
+      "id": "estate_agent",
+      "name": "EstateAgent",
+      "type": "class",
+      "stereotype": "none",
+      "attributes": [
+        {
+          "name": "name",
+          "type": "String",
+          "visibility": "public"
+        },
+        {
+          "name": "email",
+          "type": "String",
+          "visibility": "public"
+        }
+      ],
+      "methods": []
+    },
+    {
+      "id": "listings",
+      "name": "Listings",
+      "type": "class",
+      "stereotype": "none",
+      "attributes": [],
+      "methods": []
+    }
+  ],
+  "relationships": [
+    {
+      "id": "rel_1",
+      "name": "sells",
+      "type": "association",
+      "direction": "sourceToTarget",
+      "source": "Vendor",
+      "target": "Property",
+      "source_cardinality": "1",
+      "target_cardinality": ""
+    },
+    {
+      "id": "rel_2",
+      "name": "agent",
+      "type": "association",
+      "direction": "sourceToTarget",
+      "source": "Listings",
+      "target": "EstateAgent",
+      "source_cardinality": "",
+      "target_cardinality": "0..1"
+    },
+    {
+      "id": "rel_3",
+      "name": "none",
+      "type": "association",
+      "direction": "sourceToTarget",
+      "source": "Listings",
+      "target": "Property",
+      "source_cardinality": "",
+      "target_cardinality": ""
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+@startuml
+' Diagram ID: model<U+002D>1
+title 35.json
+skinparam classAttributeIconSize 0
+hide empty members
+
+' Class ID: class<U+002D>1
+class "Investor" as C1 {
+  {field} name : String
+}
+
+' Class ID: class<U+002D>2
+class "Investment" as C2 {
+  {field} price : double
+  {field} term : double
+}
+
+' Class ID: class<U+002D>3
+class "Equity" as C3 {
+  {field} symbol : String
+}
+
+' Class ID: class<U+002D>4
+class "Bond" as C4 {
+  {field} issuer : String
+}
+
+' Relationship ID: rel<U+002D>1
+C1 "<U+002A>" -- "<U+002A>" C2 : investment
+' Relationship ID: rel<U+002D>2
+C3 --|> C2
+' Relationship ID: rel<U+002D>3
+C4 --|> C2
+
+@enduml

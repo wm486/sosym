@@ -1,0 +1,92 @@
+{
+  "id": "model-1",
+  "name": "Unspecified System",
+  "classes": [
+    {
+      "id": "cls-customer",
+      "name": "Customer",
+      "type": "class",
+      "stereotype": "none",
+      "attributes": [
+        {
+          "name": "name"
+        },
+        {
+          "name": "adres"
+        }
+      ],
+      "methods": []
+    },
+    {
+      "id": "cls-order",
+      "name": "Order",
+      "type": "class",
+      "stereotype": "none",
+      "attributes": [
+        {
+          "name": "date"
+        },
+        {
+          "name": "status"
+        }
+      ],
+      "methods": []
+    },
+    {
+      "id": "cls-detail",
+      "name": "Detail",
+      "type": "class",
+      "stereotype": "none",
+      "attributes": [
+        {
+          "name": "quolity"
+        }
+      ],
+      "methods": []
+    },
+    {
+      "id": "cls-item",
+      "name": "Item",
+      "type": "class",
+      "stereotype": "none",
+      "attributes": [
+        {
+          "name": "description"
+        }
+      ],
+      "methods": []
+    }
+  ],
+  "relationships": [
+    {
+      "id": "rel-customer-order",
+      "name": "none",
+      "type": "association",
+      "direction": "none",
+      "source": "Customer",
+      "target": "Order",
+      "source_cardinality": "1",
+      "target_cardinality": "*"
+    },
+    {
+      "id": "rel-order-detail",
+      "name": "none",
+      "type": "association",
+      "direction": "none",
+      "source": "Order",
+      "target": "Detail",
+      "source_cardinality": "1",
+      "target_cardinality": "*"
+    },
+    {
+      "id": "rel-detail-item",
+      "name": "none",
+      "type": "association",
+      "direction": "none",
+      "source": "Detail",
+      "target": "Item",
+      "source_cardinality": "0..1",
+      "target_cardinality": "1"
+    }
+  ]
+}

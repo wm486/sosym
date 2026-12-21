@@ -1,0 +1,32 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<xmi:XMI xmlns:xmi="http://www.omg.org/spec/XMI/20131001" xmlns:uml="http://www.omg.org/spec/UML/20131001" xmlns:StandardProfile="http://www.omg.org/spec/UML/20131001/StandardProfile">
+  <uml:Model xmi:type="uml:Model" xmi:id="_m1d6b1252757aceb1cb89fb6ac7ccdf9d_model" name="68_mistral-large_3.json">
+    <packagedElement xmi:type="uml:Class" xmi:id="_m1d6b1252757aceb1cb89fb6ac7ccdf9d_class_1" name="Program">
+      <ownedAttribute xmi:type="uml:Property" xmi:id="_m1d6b1252757aceb1cb89fb6ac7ccdf9d_class_1_attribute_1" name="language" visibility="public" type="_m1d6b1252757aceb1cb89fb6ac7ccdf9d_type_1" />
+      <ownedAttribute xmi:type="uml:Property" xmi:id="_m1d6b1252757aceb1cb89fb6ac7ccdf9d_aggregation_1_target_end" visibility="private" type="_m1d6b1252757aceb1cb89fb6ac7ccdf9d_class_2" association="_m1d6b1252757aceb1cb89fb6ac7ccdf9d_aggregation_1" aggregation="shared" />
+    </packagedElement>
+    <packagedElement xmi:type="uml:Class" xmi:id="_m1d6b1252757aceb1cb89fb6ac7ccdf9d_class_2" name="Procedure">
+      <ownedAttribute xmi:type="uml:Property" xmi:id="_m1d6b1252757aceb1cb89fb6ac7ccdf9d_class_2_attribute_1" name="sequential" visibility="public" type="_m1d6b1252757aceb1cb89fb6ac7ccdf9d_type_2" />
+      <ownedAttribute xmi:type="uml:Property" xmi:id="_m1d6b1252757aceb1cb89fb6ac7ccdf9d_aggregation_2_target_end" visibility="private" type="_m1d6b1252757aceb1cb89fb6ac7ccdf9d_class_3" association="_m1d6b1252757aceb1cb89fb6ac7ccdf9d_aggregation_2" aggregation="shared" />
+    </packagedElement>
+    <packagedElement xmi:type="uml:Class" xmi:id="_m1d6b1252757aceb1cb89fb6ac7ccdf9d_class_3" name="Statement" />
+    <packagedElement xmi:type="uml:PrimitiveType" xmi:id="_m1d6b1252757aceb1cb89fb6ac7ccdf9d_type_1" name="String" />
+    <packagedElement xmi:type="uml:PrimitiveType" xmi:id="_m1d6b1252757aceb1cb89fb6ac7ccdf9d_type_2" name="Boolean" />
+    <packagedElement xmi:type="uml:Association" xmi:id="_m1d6b1252757aceb1cb89fb6ac7ccdf9d_aggregation_1" name="procedures">
+      <memberEnd xmi:idref="_m1d6b1252757aceb1cb89fb6ac7ccdf9d_aggregation_1_target_end" />
+      <memberEnd xmi:idref="_m1d6b1252757aceb1cb89fb6ac7ccdf9d_aggregation_1_source_end" />
+      <ownedEnd xmi:type="uml:Property" xmi:id="_m1d6b1252757aceb1cb89fb6ac7ccdf9d_aggregation_1_source_end" visibility="private" type="_m1d6b1252757aceb1cb89fb6ac7ccdf9d_class_1" association="_m1d6b1252757aceb1cb89fb6ac7ccdf9d_aggregation_1" aggregation="none">
+        <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_m1d6b1252757aceb1cb89fb6ac7ccdf9d_aggregation_1_source_end_lower" value="1" />
+        <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_m1d6b1252757aceb1cb89fb6ac7ccdf9d_aggregation_1_source_end_upper" value="1" />
+      </ownedEnd>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Association" xmi:id="_m1d6b1252757aceb1cb89fb6ac7ccdf9d_aggregation_2" name="statements">
+      <memberEnd xmi:idref="_m1d6b1252757aceb1cb89fb6ac7ccdf9d_aggregation_2_target_end" />
+      <memberEnd xmi:idref="_m1d6b1252757aceb1cb89fb6ac7ccdf9d_aggregation_2_source_end" />
+      <ownedEnd xmi:type="uml:Property" xmi:id="_m1d6b1252757aceb1cb89fb6ac7ccdf9d_aggregation_2_source_end" visibility="private" type="_m1d6b1252757aceb1cb89fb6ac7ccdf9d_class_2" association="_m1d6b1252757aceb1cb89fb6ac7ccdf9d_aggregation_2" aggregation="none">
+        <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_m1d6b1252757aceb1cb89fb6ac7ccdf9d_aggregation_2_source_end_lower" value="1" />
+        <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_m1d6b1252757aceb1cb89fb6ac7ccdf9d_aggregation_2_source_end_upper" value="1" />
+      </ownedEnd>
+    </packagedElement>
+  </uml:Model>
+</xmi:XMI>

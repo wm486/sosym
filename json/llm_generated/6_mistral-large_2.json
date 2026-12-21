@@ -1,0 +1,100 @@
+{
+  "id": "uml_sketch_001",
+  "name": "PersonStudentAddressModel",
+  "classes": [
+    {
+      "id": "class_1",
+      "name": "Person",
+      "type": "class",
+      "stereotype": "none",
+      "attributes": [
+        {
+          "name": "name",
+          "type": "string",
+          "visibility": "public"
+        },
+        {
+          "name": "number",
+          "type": "string",
+          "visibility": "public"
+        },
+        {
+          "name": "email",
+          "type": "string",
+          "visibility": "public"
+        }
+      ],
+      "methods": []
+    },
+    {
+      "id": "class_2",
+      "name": "Student",
+      "type": "class",
+      "stereotype": "none",
+      "attributes": [
+        {
+          "name": "number",
+          "type": "string",
+          "visibility": "public"
+        },
+        {
+          "name": "mark",
+          "type": "float",
+          "visibility": "public"
+        }
+      ],
+      "methods": []
+    },
+    {
+      "id": "class_3",
+      "name": "Address",
+      "type": "class",
+      "stereotype": "none",
+      "attributes": [
+        {
+          "name": "street",
+          "type": "string",
+          "visibility": "public"
+        },
+        {
+          "name": "city",
+          "type": "string",
+          "visibility": "public"
+        },
+        {
+          "name": "state",
+          "type": "string",
+          "visibility": "public"
+        },
+        {
+          "name": "postcode",
+          "type": "string",
+          "visibility": "public"
+        }
+      ],
+      "methods": []
+    }
+  ],
+  "relationships": [
+    {
+      "id": "rel_1",
+      "name": "none",
+      "type": "inheritance",
+      "direction": "sourceToTarget",
+      "source": "Student",
+      "target": "Person",
+      "source_cardinality": "none",
+      "target_cardinality": "none"
+    },
+    {
+      "id": "rel_2",
+      "name": "none",
+      "type": "association",
+      "direction": "none",
+      "source": "Person",
+      "target": "Address",
+      "source_cardinality": "0..1",
+      "target_cardinality": "1"
+    }
+  ]
+}

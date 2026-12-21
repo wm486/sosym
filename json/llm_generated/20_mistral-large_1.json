@@ -1,0 +1,34 @@
+{
+  "id": "diagram_001",
+  "name": "PatientDoctorSystem",
+  "classes": [
+    {
+      "id": "class_001",
+      "name": "Person",
+      "type": "class",
+      "stereotype": "none",
+      "attributes": [],
+      "methods": []
+    },
+    {
+      "id": "class_002",
+      "name": "Doctor",
+      "type": "class",
+      "stereotype": "none",
+      "attributes": [],
+      "methods": []
+    }
+  ],
+  "relationships": [
+    {
+      "id": "relationship_001",
+      "name": "none",
+      "type": "inheritance",
+      "direction": "sourceToTarget",
+      "source": "Doctor",
+      "target": "Person",
+      "source_cardinality": "none",
+      "target_cardinality": "none"
+    }
+  ]
+}

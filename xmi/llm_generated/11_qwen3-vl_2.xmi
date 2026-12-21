@@ -1,0 +1,12 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<xmi:XMI xmlns:xmi="http://www.omg.org/spec/XMI/20131001" xmlns:uml="http://www.omg.org/spec/UML/20131001" xmlns:StandardProfile="http://www.omg.org/spec/UML/20131001/StandardProfile">
+  <uml:Model xmi:type="uml:Model" xmi:id="_m16d01164374d379c6e9c5ca1c252121b_model" name="11_qwen3-vl_2.json">
+    <packagedElement xmi:type="uml:Class" xmi:id="_m16d01164374d379c6e9c5ca1c252121b_class_1" name="Habitante" />
+    <packagedElement xmi:type="uml:Class" xmi:id="_m16d01164374d379c6e9c5ca1c252121b_class_2" name="Aldeano">
+      <generalization xmi:type="uml:Generalization" xmi:id="_m16d01164374d379c6e9c5ca1c252121b_inheritance_1" general="_m16d01164374d379c6e9c5ca1c252121b_class_1" />
+    </packagedElement>
+    <packagedElement xmi:type="uml:Class" xmi:id="_m16d01164374d379c6e9c5ca1c252121b_class_3" name="Guerrero">
+      <generalization xmi:type="uml:Generalization" xmi:id="_m16d01164374d379c6e9c5ca1c252121b_inheritance_2" general="_m16d01164374d379c6e9c5ca1c252121b_class_1" />
+    </packagedElement>
+  </uml:Model>
+</xmi:XMI>

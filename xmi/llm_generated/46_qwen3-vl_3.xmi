@@ -1,0 +1,58 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<xmi:XMI xmlns:xmi="http://www.omg.org/spec/XMI/20131001" xmlns:uml="http://www.omg.org/spec/UML/20131001" xmlns:StandardProfile="http://www.omg.org/spec/UML/20131001/StandardProfile">
+  <uml:Model xmi:type="uml:Model" xmi:id="_mb2070efa01a7cf31017442383c69380c_model" name="46_qwen3-vl_3.json">
+    <packagedElement xmi:type="uml:Class" xmi:id="_mb2070efa01a7cf31017442383c69380c_class_1" name="LivingBeing" />
+    <packagedElement xmi:type="uml:Class" xmi:id="_mb2070efa01a7cf31017442383c69380c_class_2" name="Mammal">
+      <generalization xmi:type="uml:Generalization" xmi:id="_mb2070efa01a7cf31017442383c69380c_inheritance_1" general="_mb2070efa01a7cf31017442383c69380c_class_1" />
+    </packagedElement>
+    <packagedElement xmi:type="uml:Class" xmi:id="_mb2070efa01a7cf31017442383c69380c_class_3" name="Plant">
+      <generalization xmi:type="uml:Generalization" xmi:id="_mb2070efa01a7cf31017442383c69380c_inheritance_2" general="_mb2070efa01a7cf31017442383c69380c_class_1" />
+    </packagedElement>
+    <packagedElement xmi:type="uml:Class" xmi:id="_mb2070efa01a7cf31017442383c69380c_class_4" name="Tiger">
+      <generalization xmi:type="uml:Generalization" xmi:id="_mb2070efa01a7cf31017442383c69380c_inheritance_3" general="_mb2070efa01a7cf31017442383c69380c_class_2" />
+    </packagedElement>
+    <packagedElement xmi:type="uml:Class" xmi:id="_mb2070efa01a7cf31017442383c69380c_class_5" name="Human">
+      <generalization xmi:type="uml:Generalization" xmi:id="_mb2070efa01a7cf31017442383c69380c_inheritance_4" general="_mb2070efa01a7cf31017442383c69380c_class_2" />
+      <ownedAttribute xmi:type="uml:Property" xmi:id="_mb2070efa01a7cf31017442383c69380c_association_6_target_end" visibility="private" type="_mb2070efa01a7cf31017442383c69380c_class_6" association="_mb2070efa01a7cf31017442383c69380c_association_6" aggregation="none" />
+      <ownedAttribute xmi:type="uml:Property" xmi:id="_mb2070efa01a7cf31017442383c69380c_association_7_target_end" visibility="private" type="_mb2070efa01a7cf31017442383c69380c_class_7" association="_mb2070efa01a7cf31017442383c69380c_association_7" aggregation="none">
+        <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_mb2070efa01a7cf31017442383c69380c_association_7_target_end_lower" value="1" />
+        <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_mb2070efa01a7cf31017442383c69380c_association_7_target_end_upper" value="1" />
+      </ownedAttribute>
+      <ownedAttribute xmi:type="uml:Property" xmi:id="_mb2070efa01a7cf31017442383c69380c_association_8_target_end" visibility="private" type="_mb2070efa01a7cf31017442383c69380c_class_8" association="_mb2070efa01a7cf31017442383c69380c_association_8" aggregation="none">
+        <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_mb2070efa01a7cf31017442383c69380c_association_8_target_end_lower" value="1" />
+        <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_mb2070efa01a7cf31017442383c69380c_association_8_target_end_upper" value="1" />
+      </ownedAttribute>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Class" xmi:id="_mb2070efa01a7cf31017442383c69380c_class_6" name="Dog">
+      <generalization xmi:type="uml:Generalization" xmi:id="_mb2070efa01a7cf31017442383c69380c_inheritance_5" general="_mb2070efa01a7cf31017442383c69380c_class_2" />
+      <ownedAttribute xmi:type="uml:Property" xmi:id="_mb2070efa01a7cf31017442383c69380c_association_6_source_end" visibility="private" type="_mb2070efa01a7cf31017442383c69380c_class_5" association="_mb2070efa01a7cf31017442383c69380c_association_6" aggregation="none">
+        <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_mb2070efa01a7cf31017442383c69380c_association_6_source_end_lower" value="1" />
+        <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_mb2070efa01a7cf31017442383c69380c_association_6_source_end_upper" value="1" />
+      </ownedAttribute>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Class" xmi:id="_mb2070efa01a7cf31017442383c69380c_class_7" name="Address">
+      <ownedAttribute xmi:type="uml:Property" xmi:id="_mb2070efa01a7cf31017442383c69380c_association_7_source_end" visibility="private" type="_mb2070efa01a7cf31017442383c69380c_class_5" association="_mb2070efa01a7cf31017442383c69380c_association_7" aggregation="none">
+        <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_mb2070efa01a7cf31017442383c69380c_association_7_source_end_lower" value="1" />
+        <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_mb2070efa01a7cf31017442383c69380c_association_7_source_end_upper" value="1" />
+      </ownedAttribute>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Class" xmi:id="_mb2070efa01a7cf31017442383c69380c_class_8" name="Car">
+      <ownedAttribute xmi:type="uml:Property" xmi:id="_mb2070efa01a7cf31017442383c69380c_association_8_source_end" visibility="private" type="_mb2070efa01a7cf31017442383c69380c_class_5" association="_mb2070efa01a7cf31017442383c69380c_association_8" aggregation="none">
+        <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_mb2070efa01a7cf31017442383c69380c_association_8_source_end_lower" value="1" />
+        <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_mb2070efa01a7cf31017442383c69380c_association_8_source_end_upper" value="1" />
+      </ownedAttribute>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Association" xmi:id="_mb2070efa01a7cf31017442383c69380c_association_6">
+      <memberEnd xmi:idref="_mb2070efa01a7cf31017442383c69380c_association_6_target_end" />
+      <memberEnd xmi:idref="_mb2070efa01a7cf31017442383c69380c_association_6_source_end" />
+    </packagedElement>
+    <packagedElement xmi:type="uml:Association" xmi:id="_mb2070efa01a7cf31017442383c69380c_association_7">
+      <memberEnd xmi:idref="_mb2070efa01a7cf31017442383c69380c_association_7_target_end" />
+      <memberEnd xmi:idref="_mb2070efa01a7cf31017442383c69380c_association_7_source_end" />
+    </packagedElement>
+    <packagedElement xmi:type="uml:Association" xmi:id="_mb2070efa01a7cf31017442383c69380c_association_8">
+      <memberEnd xmi:idref="_mb2070efa01a7cf31017442383c69380c_association_8_target_end" />
+      <memberEnd xmi:idref="_mb2070efa01a7cf31017442383c69380c_association_8_source_end" />
+    </packagedElement>
+  </uml:Model>
+</xmi:XMI>

@@ -1,0 +1,76 @@
+{
+  "id": "model-1",
+  "name": "Unnamed System",
+  "classes": [
+    {
+      "id": "cls-student",
+      "name": "Student",
+      "type": "class",
+      "stereotype": "none",
+      "attributes": [],
+      "methods": []
+    },
+    {
+      "id": "cls-module",
+      "name": "Module",
+      "type": "class",
+      "stereotype": "none",
+      "attributes": [
+        {
+          "name": "name",
+          "type": "String"
+        },
+        {
+          "name": "weight",
+          "type": "int"
+        }
+      ],
+      "methods": []
+    },
+    {
+      "id": "cls-degree-programme",
+      "name": "Degree Programme",
+      "type": "class",
+      "stereotype": "none",
+      "attributes": [
+        {
+          "name": "title",
+          "type": "String"
+        }
+      ],
+      "methods": []
+    }
+  ],
+  "relationships": [
+    {
+      "id": "rel-student-programme",
+      "name": "none",
+      "type": "association",
+      "direction": "none",
+      "source": "Student",
+      "target": "Degree Programme",
+      "source_cardinality": "*",
+      "target_cardinality": "1"
+    },
+    {
+      "id": "rel-student-module",
+      "name": "attending",
+      "type": "association",
+      "direction": "none",
+      "source": "Student",
+      "target": "Module",
+      "source_cardinality": "*",
+      "target_cardinality": "*"
+    },
+    {
+      "id": "rel-module-programme",
+      "name": "none",
+      "type": "association",
+      "direction": "none",
+      "source": "Module",
+      "target": "Degree Programme",
+      "source_cardinality": "*",
+      "target_cardinality": "*"
+    }
+  ]
+}

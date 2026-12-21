@@ -1,0 +1,38 @@
+@startuml
+' Diagram ID: sketch<U+002D>uml<U+002D>001
+title 29<U+005F>qwen3<U+002D>vl<U+005F>3.json
+skinparam classAttributeIconSize 0
+hide empty members
+
+' Class ID: class<U+005F>1
+class "Interaction" as C1 {
+  {field} ~processId : String
+}
+
+' Class ID: class<U+005F>2
+class "LifeLine" as C2 {
+  {method} ~terminate() : boolean
+}
+
+' Class ID: class<U+005F>3
+class "Object" as C3 {
+  {field} ~name : String
+  {field} ~class : String
+}
+
+' Class ID: class<U+005F>4
+class "Message" as C4 {
+  {field} ~operation : String
+  {field} ~sequenceNumber : String
+}
+
+' Relationship ID: rel<U+005F>1
+C1 "1" --> C2 : instances
+' Relationship ID: rel<U+005F>2
+C2 "0..1" --> "1" C3 : object
+' Relationship ID: rel<U+005F>3
+C2 "1" --> C4 : from
+' Relationship ID: rel<U+005F>4
+C2 "1" --> C4 : to
+
+@enduml

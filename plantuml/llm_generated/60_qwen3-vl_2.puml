@@ -1,0 +1,29 @@
+@startuml
+' Diagram ID: real<U+005F>estate<U+005F>diagram<U+005F>001
+title 60<U+005F>qwen3<U+002D>vl<U+005F>2.json
+skinparam classAttributeIconSize 0
+hide empty members
+
+' Class ID: class<U+005F>property
+class "Property" as C1 {
+  {field} +price : double
+  {field} +postcode : String
+}
+
+' Class ID: class<U+005F>vendor
+class "Vendor" as C2 {
+  {field} +name : String
+}
+
+' Class ID: class<U+005F>estate<U+005F>agent
+class "Estate Agent" as C3 {
+  {field} +name : String
+  {field} +email : String
+}
+
+' Relationship ID: rel<U+005F>property<U+005F>vendor
+C1 -- C2 : sells
+' Relationship ID: rel<U+005F>property<U+005F>estate<U+005F>agent
+C1 -- "0..1" C3
+
+@enduml

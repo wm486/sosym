@@ -1,0 +1,24 @@
+@startuml
+' Diagram ID: model<U+005F>01
+title 7<U+005F>gemma<U+002D>4<U+005F>1.json
+skinparam classAttributeIconSize 0
+hide empty members
+
+' Class ID: class<U+005F>01
+class "Box" as C1 {
+}
+
+' Class ID: class<U+005F>02
+class "BoxMaximumweight" as C2 {
+}
+
+' Class ID: class<U+005F>03
+class "Item" as C3 {
+}
+
+' Relationship ID: rel<U+005F>01
+C2 --|> C1
+' Relationship ID: rel<U+005F>02
+C2 "1" -- C3
+
+@enduml

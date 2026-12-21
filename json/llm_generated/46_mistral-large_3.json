@@ -1,0 +1,152 @@
+{
+  "id": "living_beings_diagram",
+  "name": "LivingBeings",
+  "classes": [
+    {
+      "id": "living_beings",
+      "name": "LivingBeings",
+      "type": "class",
+      "stereotype": "none",
+      "attributes": [],
+      "methods": []
+    },
+    {
+      "id": "mammal",
+      "name": "Mammal",
+      "type": "class",
+      "stereotype": "none",
+      "attributes": [],
+      "methods": []
+    },
+    {
+      "id": "plant",
+      "name": "Plant",
+      "type": "class",
+      "stereotype": "none",
+      "attributes": [],
+      "methods": []
+    },
+    {
+      "id": "tiger",
+      "name": "Tiger",
+      "type": "class",
+      "stereotype": "none",
+      "attributes": [],
+      "methods": []
+    },
+    {
+      "id": "human",
+      "name": "Human",
+      "type": "class",
+      "stereotype": "none",
+      "attributes": [],
+      "methods": []
+    },
+    {
+      "id": "dog",
+      "name": "Dog",
+      "type": "class",
+      "stereotype": "none",
+      "attributes": [],
+      "methods": []
+    },
+    {
+      "id": "address",
+      "name": "Address",
+      "type": "class",
+      "stereotype": "none",
+      "attributes": [],
+      "methods": []
+    },
+    {
+      "id": "car",
+      "name": "Car",
+      "type": "class",
+      "stereotype": "none",
+      "attributes": [],
+      "methods": []
+    }
+  ],
+  "relationships": [
+    {
+      "id": "rel1",
+      "name": "none",
+      "type": "inheritance",
+      "direction": "sourceToTarget",
+      "source": "Mammal",
+      "target": "LivingBeings",
+      "source_cardinality": "none",
+      "target_cardinality": "none"
+    },
+    {
+      "id": "rel2",
+      "name": "none",
+      "type": "inheritance",
+      "direction": "sourceToTarget",
+      "source": "Plant",
+      "target": "LivingBeings",
+      "source_cardinality": "none",
+      "target_cardinality": "none"
+    },
+    {
+      "id": "rel3",
+      "name": "none",
+      "type": "inheritance",
+      "direction": "sourceToTarget",
+      "source": "Tiger",
+      "target": "Mammal",
+      "source_cardinality": "none",
+      "target_cardinality": "none"
+    },
+    {
+      "id": "rel4",
+      "name": "none",
+      "type": "inheritance",
+      "direction": "sourceToTarget",
+      "source": "Human",
+      "target": "Mammal",
+      "source_cardinality": "none",
+      "target_cardinality": "none"
+    },
+    {
+      "id": "rel5",
+      "name": "none",
+      "type": "inheritance",
+      "direction": "sourceToTarget",
+      "source": "Dog",
+      "target": "Mammal",
+      "source_cardinality": "none",
+      "target_cardinality": "none"
+    },
+    {
+      "id": "rel6",
+      "name": "none",
+      "type": "association",
+      "direction": "none",
+      "source": "Human",
+      "target": "Address",
+      "source_cardinality": "none",
+      "target_cardinality": "none"
+    },
+    {
+      "id": "rel7",
+      "name": "none",
+      "type": "association",
+      "direction": "none",
+      "source": "Human",
+      "target": "Car",
+      "source_cardinality": "none",
+      "target_cardinality": "none"
+    },
+    {
+      "id": "rel8",
+      "name": "owns",
+      "type": "association",
+      "direction": "sourceToTarget",
+      "source": "Human",
+      "target": "Dog",
+      "source_cardinality": "none",
+      "target_cardinality": "none"
+    }
+  ]
+}

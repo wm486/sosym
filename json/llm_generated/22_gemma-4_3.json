@@ -1,0 +1,93 @@
+{
+  "id": "system_user_model_001",
+  "name": "System User Hierarchy",
+  "classes": [
+    {
+      "id": "cls_001",
+      "name": "SystemUser",
+      "type": "class",
+      "stereotype": "none",
+      "attributes": [
+        {
+          "name": "code",
+          "type": "integer",
+          "visibility": "public"
+        }
+      ],
+      "methods": []
+    },
+    {
+      "id": "cls_002",
+      "name": "Customer",
+      "type": "class",
+      "stereotype": "none",
+      "attributes": [
+        {
+          "name": "customerNo",
+          "type": "String",
+          "visibility": "public"
+        },
+        {
+          "name": "loyaltyCard",
+          "type": "Boolean",
+          "visibility": "public"
+        }
+      ],
+      "methods": []
+    },
+    {
+      "id": "cls_003",
+      "name": "Staff",
+      "type": "class",
+      "stereotype": "none",
+      "attributes": [
+        {
+          "name": "staffId",
+          "type": "String",
+          "visibility": "public"
+        }
+      ],
+      "methods": []
+    },
+    {
+      "id": "cls_004",
+      "name": "Administrator",
+      "type": "class",
+      "stereotype": "none",
+      "attributes": [],
+      "methods": []
+    }
+  ],
+  "relationships": [
+    {
+      "id": "rel_001",
+      "name": "none",
+      "type": "inheritance",
+      "direction": "sourceToTarget",
+      "source": "Customer",
+      "target": "SystemUser",
+      "source_cardinality": "none",
+      "target_cardinality": "none"
+    },
+    {
+      "id": "rel_002",
+      "name": "none",
+      "type": "inheritance",
+      "direction": "sourceToTarget",
+      "source": "Staff",
+      "target": "SystemUser",
+      "source_cardinality": "none",
+      "target_cardinality": "none"
+    },
+    {
+      "id": "rel_003",
+      "name": "none",
+      "type": "inheritance",
+      "direction": "sourceToTarget",
+      "source": "Administrator",
+      "target": "SystemUser",
+      "source_cardinality": "none",
+      "target_cardinality": "none"
+    }
+  ]
+}

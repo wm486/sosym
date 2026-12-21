@@ -1,0 +1,116 @@
+{
+  "id": "model-1",
+  "name": "Unnamed",
+  "classes": [
+    {
+      "id": "cls-bank",
+      "name": "Bank",
+      "type": "class",
+      "stereotype": "none",
+      "attributes": [
+        {
+          "name": "name",
+          "type": "String"
+        }
+      ],
+      "methods": []
+    },
+    {
+      "id": "cls-branch",
+      "name": "BankBranch",
+      "type": "class",
+      "stereotype": "none",
+      "attributes": [
+        {
+          "name": "sortcode",
+          "type": "int"
+        },
+        {
+          "name": "address",
+          "type": "String"
+        }
+      ],
+      "methods": []
+    },
+    {
+      "id": "cls-customer",
+      "name": "Customer",
+      "type": "class",
+      "stereotype": "none",
+      "attributes": [
+        {
+          "name": "name",
+          "type": "String"
+        },
+        {
+          "name": "cId",
+          "type": "int"
+        }
+      ],
+      "methods": []
+    },
+    {
+      "id": "cls-account",
+      "name": "Account",
+      "type": "class",
+      "stereotype": "none",
+      "attributes": [
+        {
+          "name": "number",
+          "type": "int"
+        },
+        {
+          "name": "balance",
+          "type": "double"
+        },
+        {
+          "name": "overdrawn",
+          "type": "boolean"
+        }
+      ],
+      "methods": []
+    }
+  ],
+  "relationships": [
+    {
+      "id": "rel-bank-branches",
+      "name": "branches",
+      "type": "association",
+      "direction": "none",
+      "source": "Bank",
+      "target": "BankBranch",
+      "source_cardinality": "1",
+      "target_cardinality": "*"
+    },
+    {
+      "id": "rel-bank-customers",
+      "name": "customers",
+      "type": "association",
+      "direction": "none",
+      "source": "Bank",
+      "target": "Customer",
+      "source_cardinality": "1",
+      "target_cardinality": "*"
+    },
+    {
+      "id": "rel-branch-accounts",
+      "name": "hosted",
+      "type": "association",
+      "direction": "none",
+      "source": "BankBranch",
+      "target": "Account",
+      "source_cardinality": "1",
+      "target_cardinality": "*"
+    },
+    {
+      "id": "rel-customer-account",
+      "name": "owners",
+      "type": "association",
+      "direction": "none",
+      "source": "Customer",
+      "target": "Account",
+      "source_cardinality": "1..*",
+      "target_cardinality": "*"
+    }
+  ]
+}

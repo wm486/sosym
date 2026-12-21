@@ -1,0 +1,23 @@
+@startuml
+' Diagram ID: model<U+005F>01
+title 30<U+005F>gemma<U+002D>4<U+005F>2.json
+skinparam classAttributeIconSize 0
+hide empty members
+
+' Class ID: class<U+005F>01
+class "Order" as C1 {
+  {field} +orderNumber : String
+  {field} +total : double
+}
+
+' Class ID: class<U+005F>02
+class "OrderItem" as C2 {
+  {field} +item : String
+  {field} +quantity : int
+  {field} +price : double
+}
+
+' Relationship ID: rel<U+005F>01
+C1 "1" -- C2 : items
+
+@enduml

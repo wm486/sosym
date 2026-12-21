@@ -1,0 +1,76 @@
+{
+  "id": "model-1",
+  "name": "LibMaterial UML Model",
+  "classes": [
+    {
+      "id": "class-LibMaterial",
+      "name": "LibMaterial",
+      "type": "class",
+      "attributes": [
+        {
+          "name": "id",
+          "type": "string",
+          "visibility": "private"
+        },
+        {
+          "name": "available",
+          "type": "boolean",
+          "visibility": "private"
+        },
+        {
+          "name": "author",
+          "type": "string",
+          "visibility": "private"
+        }
+      ],
+      "methods": []
+    },
+    {
+      "id": "class-Text",
+      "name": "Text",
+      "type": "class",
+      "attributes": [],
+      "methods": []
+    },
+    {
+      "id": "class-Audio",
+      "name": "Audio",
+      "type": "class",
+      "attributes": [],
+      "methods": []
+    },
+    {
+      "id": "class-Video",
+      "name": "Video",
+      "type": "class",
+      "attributes": [],
+      "methods": []
+    }
+  ],
+  "relationships": [
+    {
+      "id": "rel-Text-LibMaterial",
+      "name": "none",
+      "type": "inheritance",
+      "direction": "sourceToTarget",
+      "source": "Text",
+      "target": "LibMaterial"
+    },
+    {
+      "id": "rel-Audio-LibMaterial",
+      "name": "none",
+      "type": "inheritance",
+      "direction": "sourceToTarget",
+      "source": "Audio",
+      "target": "LibMaterial"
+    },
+    {
+      "id": "rel-Video-LibMaterial",
+      "name": "none",
+      "type": "inheritance",
+      "direction": "sourceToTarget",
+      "source": "Video",
+      "target": "LibMaterial"
+    }
+  ]
+}

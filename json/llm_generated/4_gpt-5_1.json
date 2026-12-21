@@ -1,0 +1,114 @@
+{
+  "id": "model-1",
+  "name": "",
+  "classes": [
+    {
+      "id": "class-1",
+      "name": "Order",
+      "type": "class",
+      "stereotype": "none",
+      "attributes": [
+        {
+          "name": "date"
+        },
+        {
+          "name": "status"
+        }
+      ],
+      "methods": []
+    },
+    {
+      "id": "class-2",
+      "name": "Payment",
+      "type": "class",
+      "stereotype": "none",
+      "attributes": [
+        {
+          "name": "amount"
+        }
+      ],
+      "methods": []
+    },
+    {
+      "id": "class-3",
+      "name": "Cash",
+      "type": "class",
+      "stereotype": "none",
+      "attributes": [
+        {
+          "name": "cash"
+        }
+      ],
+      "methods": []
+    },
+    {
+      "id": "class-4",
+      "name": "Check",
+      "type": "class",
+      "stereotype": "none",
+      "attributes": [
+        {
+          "name": "name"
+        },
+        {
+          "name": "id"
+        }
+      ],
+      "methods": []
+    },
+    {
+      "id": "class-5",
+      "name": "Credit",
+      "type": "class",
+      "stereotype": "none",
+      "attributes": [
+        {
+          "name": "number"
+        },
+        {
+          "name": "type"
+        },
+        {
+          "name": "date"
+        }
+      ],
+      "methods": []
+    }
+  ],
+  "relationships": [
+    {
+      "id": "rel-1",
+      "name": "none",
+      "type": "association",
+      "direction": "none",
+      "source": "Order",
+      "target": "Payment",
+      "source_cardinality": "1",
+      "target_cardinality": "*"
+    },
+    {
+      "id": "rel-2",
+      "name": "none",
+      "type": "inheritance",
+      "direction": "sourceToTarget",
+      "source": "Cash",
+      "target": "Payment"
+    },
+    {
+      "id": "rel-3",
+      "name": "none",
+      "type": "inheritance",
+      "direction": "sourceToTarget",
+      "source": "Check",
+      "target": "Payment"
+    },
+    {
+      "id": "rel-4",
+      "name": "none",
+      "type": "inheritance",
+      "direction": "sourceToTarget",
+      "source": "Credit",
+      "target": "Payment"
+    }
+  ]
+}

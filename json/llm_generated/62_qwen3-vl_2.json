@@ -1,0 +1,87 @@
+{
+  "id": "diagram_sketch_001",
+  "name": "Game Board System",
+  "classes": [
+    {
+      "id": "class_game",
+      "name": "Game",
+      "type": "class",
+      "stereotype": "none",
+      "attributes": [],
+      "methods": []
+    },
+    {
+      "id": "class_board",
+      "name": "Board",
+      "type": "class",
+      "stereotype": "none",
+      "attributes": [],
+      "methods": []
+    },
+    {
+      "id": "class_square",
+      "name": "Square",
+      "type": "class",
+      "stereotype": "none",
+      "attributes": [
+        {
+          "name": "x",
+          "type": "int",
+          "visibility": "package"
+        },
+        {
+          "name": "y",
+          "type": "int",
+          "visibility": "package"
+        }
+      ],
+      "methods": []
+    },
+    {
+      "id": "class_piece",
+      "name": "Piece",
+      "type": "class",
+      "stereotype": "none",
+      "attributes": [
+        {
+          "name": "label",
+          "type": "String",
+          "visibility": "package"
+        }
+      ],
+      "methods": []
+    }
+  ],
+  "relationships": [
+    {
+      "id": "rel_game_board",
+      "name": "none",
+      "type": "association",
+      "direction": "none",
+      "source": "Game",
+      "target": "Board",
+      "source_cardinality": "1",
+      "target_cardinality": "1"
+    },
+    {
+      "id": "rel_board_square",
+      "name": "squares",
+      "type": "association",
+      "direction": "none",
+      "source": "Board",
+      "target": "Square",
+      "source_cardinality": "1",
+      "target_cardinality": ""
+    },
+    {
+      "id": "rel_piece_square",
+      "name": "none",
+      "type": "association",
+      "direction": "none",
+      "source": "Piece",
+      "target": "Square",
+      "source_cardinality": "0..1",
+      "target_cardinality": "0..1"
+    }
+  ]
+}

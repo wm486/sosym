@@ -1,0 +1,50 @@
+{
+  "id": "system_01",
+  "name": "Unknown System",
+  "classes": [
+    {
+      "id": "class_location",
+      "name": "Location",
+      "type": "class",
+      "stereotype": "none",
+      "attributes": [
+        {
+          "name": "x",
+          "type": "double",
+          "visibility": "public"
+        },
+        {
+          "name": "y",
+          "type": "double",
+          "visibility": "public"
+        },
+        {
+          "name": "label",
+          "type": "String",
+          "visibility": "public"
+        }
+      ],
+      "methods": []
+    },
+    {
+      "id": "class_unknown",
+      "name": "UnknownClass",
+      "type": "class",
+      "stereotype": "none",
+      "attributes": [],
+      "methods": []
+    }
+  ],
+  "relationships": [
+    {
+      "id": "rel_01",
+      "name": "neighbor",
+      "type": "association",
+      "direction": "none",
+      "source": "Location",
+      "target": "UnknownClass",
+      "source_cardinality": "",
+      "target_cardinality": ""
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+@startuml
+' Diagram ID: uml<U+005F>model<U+005F>01
+title 27<U+005F>gemma<U+002D>4<U+005F>1.json
+skinparam classAttributeIconSize 0
+hide empty members
+
+' Class ID: class<U+005F>student
+class "Student" as C1 {
+}
+
+' Class ID: class<U+005F>degree<U+005F>programme
+class "Degree Programme" as C2 {
+  {field} +title : String
+}
+
+' Class ID: class<U+005F>module
+class "Module" as C3 {
+  {field} +name : String
+  {field} +weight : int
+}
+
+' Relationship ID: rel<U+005F>student<U+005F>programme
+C1 --> "1" C2 : programme
+' Relationship ID: rel<U+005F>student<U+005F>module
+C1 -- C3 : attending
+' Relationship ID: rel<U+005F>programme<U+005F>module
+C2 -- C3 : inProgramme
+
+@enduml

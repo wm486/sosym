@@ -1,0 +1,31 @@
+@startuml
+' Diagram ID: urn:uuid:church<U+002D>diagram<U+002D>001
+title 66<U+005F>qwen3<U+002D>vl<U+005F>2.json
+skinparam classAttributeIconSize 0
+hide empty members
+
+' Class ID: class<U+005F>church
+class "Church" as C1 {
+  {field} +denomination : String
+}
+
+' Class ID: class<U+005F>nave
+class "Nave" as C2 {
+}
+
+' Class ID: class<U+005F>aisle
+class "Aisle" as C3 {
+}
+
+' Class ID: class<U+005F>chair
+class "Chair" as C4 {
+}
+
+' Relationship ID: rel<U+005F>church<U+005F>nave
+C1 "1" -- "1" C2
+' Relationship ID: rel<U+005F>church<U+005F>aisle
+C1 "1" -- C3 : aisles
+' Relationship ID: rel<U+005F>church<U+005F>chair
+C1 "1" -- "1" C4
+
+@enduml

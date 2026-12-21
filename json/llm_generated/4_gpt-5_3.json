@@ -1,0 +1,109 @@
+{
+  "id": "model-1",
+  "name": "unspecified",
+  "classes": [
+    {
+      "id": "class-Order",
+      "name": "Order",
+      "type": "class",
+      "attributes": [
+        {
+          "name": "date"
+        },
+        {
+          "name": "status"
+        }
+      ],
+      "methods": []
+    },
+    {
+      "id": "class-Payment",
+      "name": "Payment",
+      "type": "class",
+      "attributes": [
+        {
+          "name": "amount"
+        }
+      ],
+      "methods": []
+    },
+    {
+      "id": "class-Cash",
+      "name": "Cash",
+      "type": "class",
+      "attributes": [
+        {
+          "name": "cash"
+        }
+      ],
+      "methods": []
+    },
+    {
+      "id": "class-Check",
+      "name": "Check",
+      "type": "class",
+      "attributes": [
+        {
+          "name": "name"
+        },
+        {
+          "name": "id"
+        }
+      ],
+      "methods": []
+    },
+    {
+      "id": "class-Credit",
+      "name": "Credit",
+      "type": "class",
+      "attributes": [
+        {
+          "name": "number"
+        },
+        {
+          "name": "type"
+        },
+        {
+          "name": "date"
+        }
+      ],
+      "methods": []
+    }
+  ],
+  "relationships": [
+    {
+      "id": "rel-Order-Payment",
+      "name": "none",
+      "type": "association",
+      "direction": "none",
+      "source": "Order",
+      "target": "Payment",
+      "source_cardinality": "1",
+      "target_cardinality": "*"
+    },
+    {
+      "id": "rel-Cash-Payment",
+      "name": "none",
+      "type": "inheritance",
+      "direction": "sourceToTarget",
+      "source": "Cash",
+      "target": "Payment"
+    },
+    {
+      "id": "rel-Check-Payment",
+      "name": "none",
+      "type": "inheritance",
+      "direction": "sourceToTarget",
+      "source": "Check",
+      "target": "Payment"
+    },
+    {
+      "id": "rel-Credit-Payment",
+      "name": "none",
+      "type": "inheritance",
+      "direction": "sourceToTarget",
+      "source": "Credit",
+      "target": "Payment"
+    }
+  ]
+}

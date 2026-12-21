@@ -1,0 +1,36 @@
+@startuml
+' Diagram ID: model<U+002D>uml<U+002D>001
+title 8.json
+skinparam classAttributeIconSize 0
+hide empty members
+
+' Class ID: cls<U+002D>customer
+class "Customer" as C1 {
+  {field} name
+  {field} adres
+}
+
+' Class ID: cls<U+002D>order
+class "Order" as C2 {
+  {field} date
+  {field} status
+}
+
+' Class ID: cls<U+002D>detail
+class "Detail" as C3 {
+  {field} quolity
+}
+
+' Class ID: cls<U+002D>item
+class "Item" as C4 {
+  {field} description
+}
+
+' Relationship ID: rel<U+002D>customer<U+002D>order
+C1 "1" -- "<U+002A>" C2
+' Relationship ID: rel<U+002D>order<U+002D>detail
+C2 "1" -- "<U+002A>" C3
+' Relationship ID: rel<U+002D>detail<U+002D>item
+C3 "0..1" -- "1" C4
+
+@enduml

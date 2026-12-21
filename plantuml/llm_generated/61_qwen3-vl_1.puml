@@ -1,0 +1,32 @@
+@startuml
+' Diagram ID: uml<U+005F>sketch<U+005F>001
+title 61<U+005F>qwen3<U+002D>vl<U+005F>1.json
+skinparam classAttributeIconSize 0
+hide empty members
+
+' Class ID: class<U+005F>cattery
+class "Cattery" as C1 {
+  {field} +name : String
+  {field} +address : String
+}
+
+' Class ID: class<U+005F>cat
+class "Cat" as C2 {
+  {field} +breed : String
+  {field} +age : double
+  {field} +id : String
+}
+
+' Class ID: class<U+005F>person
+class "Person" as C3 {
+  {field} +name : String
+}
+
+' Relationship ID: rel<U+005F>cattery<U+005F>cat
+C1 "0..1" -- C2 : residents
+' Relationship ID: rel<U+005F>cattery<U+005F>person
+C1 -- "1" C3 : manages
+' Relationship ID: rel<U+005F>cat<U+005F>person
+C2 -- "1" C3 : owner
+
+@enduml

@@ -1,0 +1,126 @@
+{
+  "id": "model-001",
+  "name": "Unknown System",
+  "classes": [
+    {
+      "id": "c1",
+      "name": "Student",
+      "type": "class",
+      "stereotype": "none",
+      "attributes": [
+        {
+          "name": "name"
+        },
+        {
+          "name": "address"
+        },
+        {
+          "name": "phone"
+        },
+        {
+          "name": "id"
+        },
+        {
+          "name": "mark"
+        }
+      ],
+      "methods": []
+    },
+    {
+      "id": "c2",
+      "name": "Enrollment",
+      "type": "class",
+      "stereotype": "none",
+      "attributes": [
+        {
+          "name": "marks"
+        }
+      ],
+      "methods": []
+    },
+    {
+      "id": "c3",
+      "name": "Seminar",
+      "type": "class",
+      "stereotype": "none",
+      "attributes": [
+        {
+          "name": "name"
+        },
+        {
+          "name": "id"
+        },
+        {
+          "name": "fees"
+        }
+      ],
+      "methods": []
+    },
+    {
+      "id": "c4",
+      "name": "Professor",
+      "type": "class",
+      "stereotype": "none",
+      "attributes": [
+        {
+          "name": "name"
+        },
+        {
+          "name": "address"
+        },
+        {
+          "name": "phone"
+        },
+        {
+          "name": "email"
+        },
+        {
+          "name": "salary"
+        }
+      ],
+      "methods": []
+    }
+  ],
+  "relationships": [
+    {
+      "id": "r1",
+      "name": "enrolled",
+      "type": "association",
+      "direction": "none",
+      "source": "Student",
+      "target": "Enrollment",
+      "source_cardinality": "1",
+      "target_cardinality": "1..*"
+    },
+    {
+      "id": "r2",
+      "name": "in",
+      "type": "association",
+      "direction": "none",
+      "source": "Enrollment",
+      "target": "Seminar",
+      "source_cardinality": "1..*",
+      "target_cardinality": "1"
+    },
+    {
+      "id": "r3",
+      "name": "on waiting list",
+      "type": "association",
+      "direction": "none",
+      "source": "Student",
+      "target": "Seminar",
+      "source_cardinality": "0..*",
+      "target_cardinality": "0..*"
+    },
+    {
+      "id": "r4",
+      "name": "instructs",
+      "type": "association",
+      "direction": "none",
+      "source": "Professor",
+      "target": "Seminar",
+      "source_cardinality": "1",
+      "target_cardinality": "0..*"
+    }
+  ]
+}

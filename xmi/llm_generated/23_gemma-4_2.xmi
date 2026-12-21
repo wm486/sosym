@@ -1,0 +1,17 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<xmi:XMI xmlns:xmi="http://www.omg.org/spec/XMI/20131001" xmlns:uml="http://www.omg.org/spec/UML/20131001" xmlns:StandardProfile="http://www.omg.org/spec/UML/20131001/StandardProfile">
+  <uml:Model xmi:type="uml:Model" xmi:id="_m028db12ac32f6fe7ec48fa00a5313f2f_model" name="23_gemma-4_2.json">
+    <packagedElement xmi:type="uml:Class" xmi:id="_m028db12ac32f6fe7ec48fa00a5313f2f_class_1" name="Person">
+      <ownedAttribute xmi:type="uml:Property" xmi:id="_m028db12ac32f6fe7ec48fa00a5313f2f_class_1_attribute_1" name="name" visibility="public" type="_m028db12ac32f6fe7ec48fa00a5313f2f_type_1" />
+      <ownedAttribute xmi:type="uml:Property" xmi:id="_m028db12ac32f6fe7ec48fa00a5313f2f_class_1_attribute_2" name="age" visibility="public" type="_m028db12ac32f6fe7ec48fa00a5313f2f_type_2" />
+      <ownedAttribute xmi:type="uml:Property" xmi:id="_m028db12ac32f6fe7ec48fa00a5313f2f_association_1_source_end" visibility="private" type="_m028db12ac32f6fe7ec48fa00a5313f2f_class_1" association="_m028db12ac32f6fe7ec48fa00a5313f2f_association_1" aggregation="none" />
+      <ownedAttribute xmi:type="uml:Property" xmi:id="_m028db12ac32f6fe7ec48fa00a5313f2f_association_1_target_end" visibility="private" type="_m028db12ac32f6fe7ec48fa00a5313f2f_class_1" association="_m028db12ac32f6fe7ec48fa00a5313f2f_association_1" aggregation="none" />
+    </packagedElement>
+    <packagedElement xmi:type="uml:PrimitiveType" xmi:id="_m028db12ac32f6fe7ec48fa00a5313f2f_type_1" name="String" />
+    <packagedElement xmi:type="uml:PrimitiveType" xmi:id="_m028db12ac32f6fe7ec48fa00a5313f2f_type_2" name="Real" />
+    <packagedElement xmi:type="uml:Association" xmi:id="_m028db12ac32f6fe7ec48fa00a5313f2f_association_1" name="parents/children">
+      <memberEnd xmi:idref="_m028db12ac32f6fe7ec48fa00a5313f2f_association_1_target_end" />
+      <memberEnd xmi:idref="_m028db12ac32f6fe7ec48fa00a5313f2f_association_1_source_end" />
+    </packagedElement>
+  </uml:Model>
+</xmi:XMI>

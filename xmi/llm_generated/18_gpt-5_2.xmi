@@ -1,0 +1,16 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<xmi:XMI xmlns:xmi="http://www.omg.org/spec/XMI/20131001" xmlns:uml="http://www.omg.org/spec/UML/20131001" xmlns:StandardProfile="http://www.omg.org/spec/UML/20131001/StandardProfile">
+  <uml:Model xmi:type="uml:Model" xmi:id="_m44d46ec089b310b48a984eba1f4d8dad_model" name="18_gpt-5_2.json">
+    <packagedElement xmi:type="uml:Class" xmi:id="_m44d46ec089b310b48a984eba1f4d8dad_class_1" name="GUILayout">
+      <ownedAttribute xmi:type="uml:Property" xmi:id="_m44d46ec089b310b48a984eba1f4d8dad_class_1_attribute_1" name="width" visibility="package" type="_m44d46ec089b310b48a984eba1f4d8dad_type_1" />
+      <ownedAttribute xmi:type="uml:Property" xmi:id="_m44d46ec089b310b48a984eba1f4d8dad_class_1_attribute_2" name="height" visibility="package" type="_m44d46ec089b310b48a984eba1f4d8dad_type_1" />
+    </packagedElement>
+    <packagedElement xmi:type="uml:Class" xmi:id="_m44d46ec089b310b48a984eba1f4d8dad_class_2" name="Portrait Layout">
+      <generalization xmi:type="uml:Generalization" xmi:id="_m44d46ec089b310b48a984eba1f4d8dad_inheritance_1" general="_m44d46ec089b310b48a984eba1f4d8dad_class_1" />
+    </packagedElement>
+    <packagedElement xmi:type="uml:Class" xmi:id="_m44d46ec089b310b48a984eba1f4d8dad_class_3" name="Landscape Layout">
+      <generalization xmi:type="uml:Generalization" xmi:id="_m44d46ec089b310b48a984eba1f4d8dad_inheritance_2" general="_m44d46ec089b310b48a984eba1f4d8dad_class_1" />
+    </packagedElement>
+    <packagedElement xmi:type="uml:PrimitiveType" xmi:id="_m44d46ec089b310b48a984eba1f4d8dad_type_1" name="Real" />
+  </uml:Model>
+</xmi:XMI>

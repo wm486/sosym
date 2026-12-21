@@ -1,0 +1,50 @@
+{
+  "id": "diagram_001",
+  "name": "LocationModel",
+  "classes": [
+    {
+      "id": "class_001",
+      "name": "Location",
+      "type": "class",
+      "stereotype": "none",
+      "attributes": [
+        {
+          "name": "x",
+          "type": "double",
+          "visibility": "package"
+        },
+        {
+          "name": "y",
+          "type": "double",
+          "visibility": "package"
+        },
+        {
+          "name": "label",
+          "type": "String",
+          "visibility": "package"
+        }
+      ],
+      "methods": []
+    },
+    {
+      "id": "class_002",
+      "name": "neighbour",
+      "type": "class",
+      "stereotype": "none",
+      "attributes": [],
+      "methods": []
+    }
+  ],
+  "relationships": [
+    {
+      "id": "rel_001",
+      "name": "neighbour",
+      "type": "association",
+      "direction": "none",
+      "source": "Location",
+      "target": "neighbour",
+      "source_cardinality": "none",
+      "target_cardinality": "none"
+    }
+  ]
+}

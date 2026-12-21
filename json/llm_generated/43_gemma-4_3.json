@@ -1,0 +1,80 @@
+{
+  "id": "stock-management-system",
+  "name": "Stock Manager",
+  "classes": [
+    {
+      "id": "class_part",
+      "name": "Part",
+      "type": "class",
+      "stereotype": "none",
+      "attributes": [
+        {
+          "name": "name",
+          "type": "string",
+          "visibility": "public"
+        }
+      ],
+      "methods": []
+    },
+    {
+      "id": "class_basic_part",
+      "name": "BasicPart",
+      "type": "class",
+      "stereotype": "none",
+      "attributes": [
+        {
+          "name": "unitPrice",
+          "type": "float",
+          "visibility": "public"
+        }
+      ],
+      "methods": []
+    },
+    {
+      "id": "class_compound_part",
+      "name": "CompoundPart",
+      "type": "class",
+      "stereotype": "none",
+      "attributes": [
+        {
+          "name": "cost",
+          "type": "float",
+          "visibility": "public"
+        }
+      ],
+      "methods": []
+    }
+  ],
+  "relationships": [
+    {
+      "id": "rel_1",
+      "name": "none",
+      "type": "association",
+      "direction": "none",
+      "source": "Stock Manager",
+      "target": "Part",
+      "source_cardinality": "0..1",
+      "target_cardinality": ""
+    },
+    {
+      "id": "rel_2",
+      "name": "none",
+      "type": "inheritance",
+      "direction": "sourceToTarget",
+      "source": "BasicPart",
+      "target": "Part",
+      "source_cardinality": "none",
+      "target_cardinality": "none"
+    },
+    {
+      "id": "rel_3",
+      "name": "none",
+      "type": "inheritance",
+      "direction": "sourceToTarget",
+      "source": "CompoundPart",
+      "target": "Part",
+      "source_cardinality": "none",
+      "target_cardinality": "none"
+    }
+  ]
+}

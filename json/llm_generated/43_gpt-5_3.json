@@ -1,0 +1,71 @@
+{
+  "id": "model-1",
+  "name": "",
+  "classes": [
+    {
+      "id": "class-1",
+      "name": "Part",
+      "type": "class",
+      "attributes": [
+        {
+          "name": "name"
+        }
+      ],
+      "methods": []
+    },
+    {
+      "id": "class-2",
+      "name": "BasicPart",
+      "type": "class",
+      "attributes": [
+        {
+          "name": "unitprice"
+        }
+      ],
+      "methods": []
+    },
+    {
+      "id": "class-3",
+      "name": "CompoundPart",
+      "type": "class",
+      "attributes": [
+        {
+          "name": "cost"
+        }
+      ],
+      "methods": []
+    },
+    {
+      "id": "class-4",
+      "name": "StockManager",
+      "type": "class",
+      "attributes": [],
+      "methods": []
+    }
+  ],
+  "relationships": [
+    {
+      "id": "rel-1",
+      "type": "inheritance",
+      "direction": "sourceToTarget",
+      "source": "BasicPart",
+      "target": "Part"
+    },
+    {
+      "id": "rel-2",
+      "type": "inheritance",
+      "direction": "sourceToTarget",
+      "source": "CompoundPart",
+      "target": "Part"
+    },
+    {
+      "id": "rel-3",
+      "type": "association",
+      "direction": "none",
+      "source": "StockManager",
+      "target": "Part",
+      "source_cardinality": "0..1",
+      "target_cardinality": "*"
+    }
+  ]
+}

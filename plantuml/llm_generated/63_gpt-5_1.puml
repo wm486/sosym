@@ -1,0 +1,26 @@
+@startuml
+' Diagram ID: M1
+title 63<U+005F>gpt<U+002D>5<U+005F>1.json
+skinparam classAttributeIconSize 0
+hide empty members
+
+' Class ID: C1
+class "Family" as C1 {
+  {field} familyName : String
+}
+
+' Class ID: C2
+class "FamilyMember" as C2 {
+  {field} memberName : String
+}
+
+' Relationship ID: R1
+C1 "<U+002A>" -- "1" C2 : father
+' Relationship ID: R2
+C1 "<U+002A>" -- "1" C2 : mother
+' Relationship ID: R3
+C1 "0..1" -- "<U+002A>" C2 : sons
+' Relationship ID: R4
+C1 "0..1" -- "<U+002A>" C2 : daughters
+
+@enduml

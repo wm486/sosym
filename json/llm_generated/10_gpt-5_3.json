@@ -1,0 +1,47 @@
+{
+  "id": "model_1",
+  "name": "Unnamed System",
+  "classes": [
+    {
+      "id": "cls_member",
+      "name": "Member",
+      "type": "class",
+      "attributes": [],
+      "methods": []
+    },
+    {
+      "id": "cls_lecturer",
+      "name": "Lecturer",
+      "type": "class",
+      "attributes": [],
+      "methods": []
+    },
+    {
+      "id": "cls_student",
+      "name": "Student",
+      "type": "class",
+      "attributes": [],
+      "methods": []
+    }
+  ],
+  "relationships": [
+    {
+      "id": "rel_1",
+      "name": "none",
+      "type": "inheritance",
+      "direction": "sourceToTarget",
+      "source": "Lecturer",
+      "target": "Member",
+      "source_cardinality": "none",
+      "target_cardinality": "none"
+    },
+    {
+      "id": "rel_2",
+      "name": "none",
+      "type": "inheritance",
+      "direction": "sourceToTarget",
+      "source": "Student",
+      "target": "Member"
+    }
+  ]
+}

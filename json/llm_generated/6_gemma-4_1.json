@@ -1,0 +1,100 @@
+{
+  "id": "uml_model_001",
+  "name": "Person Address Model",
+  "classes": [
+    {
+      "id": "class_person",
+      "name": "Person",
+      "type": "class",
+      "stereotype": "none",
+      "attributes": [
+        {
+          "name": "name",
+          "type": "",
+          "visibility": "public"
+        },
+        {
+          "name": "number",
+          "type": "",
+          "visibility": "public"
+        },
+        {
+          "name": "email",
+          "type": "",
+          "visibility": "public"
+        }
+      ],
+      "methods": []
+    },
+    {
+      "id": "class_address",
+      "name": "Address",
+      "type": "class",
+      "stereotype": "none",
+      "attributes": [
+        {
+          "name": "street",
+          "type": "",
+          "visibility": "public"
+        },
+        {
+          "name": "city",
+          "type": "",
+          "visibility": "public"
+        },
+        {
+          "name": "state",
+          "type": "",
+          "visibility": "public"
+        },
+        {
+          "name": "postcode",
+          "type": "",
+          "visibility": "public"
+        }
+      ],
+      "methods": []
+    },
+    {
+      "id": "class_student",
+      "name": "Student",
+      "type": "class",
+      "stereotype": "none",
+      "attributes": [
+        {
+          "name": "number",
+          "type": "",
+          "visibility": "public"
+        },
+        {
+          "name": "mark",
+          "type": "",
+          "visibility": "public"
+        }
+      ],
+      "methods": []
+    }
+  ],
+  "relationships": [
+    {
+      "id": "rel_person_address",
+      "name": "none",
+      "type": "association",
+      "direction": "none",
+      "source": "Person",
+      "target": "Address",
+      "source_cardinality": "0..1",
+      "target_cardinality": "1"
+    },
+    {
+      "id": "rel_student_person",
+      "name": "none",
+      "type": "inheritance",
+      "direction": "sourceToTarget",
+      "source": "Student",
+      "target": "Person",
+      "source_cardinality": "none",
+      "target_cardinality": "none"
+    }
+  ]
+}

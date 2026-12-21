@@ -1,0 +1,36 @@
+@startuml
+' Diagram ID: uml<U+005F>diagram<U+005F>001
+title 42<U+005F>qwen3<U+002D>vl<U+005F>1.json
+skinparam classAttributeIconSize 0
+hide empty members
+
+' Class ID: class<U+005F>1
+class "Maintenance Agency" as C1 {
+}
+
+' Class ID: class<U+005F>2
+class "House" as C2 {
+}
+
+' Class ID: class<U+005F>3
+class "Tenant" as C3 {
+}
+
+' Class ID: class<U+005F>4
+class "Real Estate Agency" as C4 {
+}
+
+' Class ID: class<U+005F>5
+class "Landlord" as C5 {
+}
+
+' Relationship ID: rel<U+005F>1
+C1 "0..1" -- C2 : maintain
+' Relationship ID: rel<U+005F>2
+C3 "0..1" -- C2 : lease
+' Relationship ID: rel<U+005F>3
+C2 -- C4
+' Relationship ID: rel<U+005F>4
+C2 -- C5
+
+@enduml

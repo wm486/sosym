@@ -1,0 +1,18 @@
+@startuml
+' Diagram ID: diagram<U+005F>001
+title 20<U+005F>qwen3<U+002D>vl<U+005F>1.json
+skinparam classAttributeIconSize 0
+hide empty members
+
+' Class ID: class<U+005F>1
+class "GP" as C1 {
+}
+
+' Class ID: class<U+005F>2
+class "Doctor" as C2 {
+}
+
+' Relationship ID: rel<U+005F>1
+C2 --|> C1
+
+@enduml

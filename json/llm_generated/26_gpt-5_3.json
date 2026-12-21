@@ -1,0 +1,54 @@
+{
+  "id": "model-1",
+  "name": "Sketch Model",
+  "classes": [
+    {
+      "id": "c1",
+      "name": "State",
+      "type": "class",
+      "stereotype": "none",
+      "attributes": [
+        {
+          "name": "name",
+          "type": "String"
+        }
+      ],
+      "methods": []
+    },
+    {
+      "id": "c2",
+      "name": "Transition",
+      "type": "class",
+      "stereotype": "none",
+      "attributes": [
+        {
+          "name": "trigger",
+          "type": "String"
+        }
+      ],
+      "methods": []
+    }
+  ],
+  "relationships": [
+    {
+      "id": "r1",
+      "name": "source/outgoing",
+      "type": "association",
+      "direction": "none",
+      "source": "Transition",
+      "target": "State",
+      "source_cardinality": "*",
+      "target_cardinality": "1"
+    },
+    {
+      "id": "r2",
+      "name": "target",
+      "type": "association",
+      "direction": "none",
+      "source": "Transition",
+      "target": "State",
+      "source_cardinality": "*",
+      "target_cardinality": "1"
+    }
+  ]
+}

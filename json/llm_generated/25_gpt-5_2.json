@@ -1,0 +1,34 @@
+{
+  "id": "model-1",
+  "name": "",
+  "classes": [
+    {
+      "id": "class-Company",
+      "name": "Company",
+      "type": "class",
+      "stereotype": "none",
+      "attributes": [],
+      "methods": []
+    },
+    {
+      "id": "class-Division",
+      "name": "Division",
+      "type": "class",
+      "stereotype": "none",
+      "attributes": [],
+      "methods": []
+    }
+  ],
+  "relationships": [
+    {
+      "id": "rel-1",
+      "name": "divisions",
+      "type": "association",
+      "direction": "none",
+      "source": "Company",
+      "target": "Division",
+      "source_cardinality": "none",
+      "target_cardinality": "*"
+    }
+  ]
+}

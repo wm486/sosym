@@ -1,0 +1,17 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<xmi:XMI xmlns:xmi="http://www.omg.org/spec/XMI/20131001" xmlns:uml="http://www.omg.org/spec/UML/20131001" xmlns:StandardProfile="http://www.omg.org/spec/UML/20131001/StandardProfile">
+  <uml:Model xmi:type="uml:Model" xmi:id="_m077d8a8e49ad28fc03a84f6c12fd94ba_model" name="15_gemma-4_1.json">
+    <packagedElement xmi:type="uml:Class" xmi:id="_m077d8a8e49ad28fc03a84f6c12fd94ba_class_1" name="Component">
+      <ownedAttribute xmi:type="uml:Property" xmi:id="_m077d8a8e49ad28fc03a84f6c12fd94ba_class_1_attribute_1" name="attriA" visibility="private" type="_m077d8a8e49ad28fc03a84f6c12fd94ba_type_1" />
+    </packagedElement>
+    <packagedElement xmi:type="uml:Class" xmi:id="_m077d8a8e49ad28fc03a84f6c12fd94ba_class_2" name="ConcreteComponent">
+      <generalization xmi:type="uml:Generalization" xmi:id="_m077d8a8e49ad28fc03a84f6c12fd94ba_inheritance_1" general="_m077d8a8e49ad28fc03a84f6c12fd94ba_class_1" />
+      <ownedAttribute xmi:type="uml:Property" xmi:id="_m077d8a8e49ad28fc03a84f6c12fd94ba_class_2_attribute_1" name="attB" visibility="private" type="_m077d8a8e49ad28fc03a84f6c12fd94ba_type_1" />
+    </packagedElement>
+    <packagedElement xmi:type="uml:Class" xmi:id="_m077d8a8e49ad28fc03a84f6c12fd94ba_class_3" name="Decorator">
+      <generalization xmi:type="uml:Generalization" xmi:id="_m077d8a8e49ad28fc03a84f6c12fd94ba_inheritance_2" general="_m077d8a8e49ad28fc03a84f6c12fd94ba_class_1" />
+      <ownedAttribute xmi:type="uml:Property" xmi:id="_m077d8a8e49ad28fc03a84f6c12fd94ba_class_3_attribute_1" name="component" visibility="private" type="_m077d8a8e49ad28fc03a84f6c12fd94ba_type_1" />
+    </packagedElement>
+    <packagedElement xmi:type="uml:PrimitiveType" xmi:id="_m077d8a8e49ad28fc03a84f6c12fd94ba_type_1" name="String" />
+  </uml:Model>
+</xmi:XMI>

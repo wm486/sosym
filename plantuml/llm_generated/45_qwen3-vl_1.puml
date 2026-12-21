@@ -1,0 +1,89 @@
+@startuml
+' Diagram ID: urn:uuid:8f3e2a1b<U+002D>9c4d<U+002D>4e5f<U+002D>a6b7<U+002D>c8d9e0f1a2b3
+title 45<U+005F>qwen3<U+002D>vl<U+005F>1.json
+skinparam classAttributeIconSize 0
+hide empty members
+
+' Class ID: class<U+005F>person
+class "Person" as C1 {
+  {field} +name : string
+  {field} +address : string
+  {field} +phone : string
+}
+
+' Class ID: class<U+005F>restaurant
+class "Restaurant" as C2 {
+  {field} +name : string
+  {field} +address : string
+  {field} +phone : string
+  {field} +website : string
+}
+
+' Class ID: class<U+005F>customer
+class "Customer" as C3 {
+  {field} +name : string
+  {field} +reservation : string
+  {field} +allergies : string
+}
+
+' Class ID: class<U+005F>staff
+class "Staff" as C4 {
+  {field} +name : string
+  {field} +address : string
+  {field} +phone : string
+}
+
+' Class ID: class<U+005F>waiting<U+005F>staff
+class "Waiting Staff" as C5 {
+}
+
+' Class ID: class<U+005F>cleaning<U+005F>staff
+class "Cleaning Staff" as C6 {
+}
+
+' Class ID: class<U+005F>cooking<U+005F>staff
+class "Cooking Staff" as C7 {
+}
+
+' Class ID: class<U+005F>waiter
+class "Waiter" as C8 {
+}
+
+' Class ID: class<U+005F>sommelier
+class "Sommelier" as C9 {
+}
+
+' Class ID: class<U+005F>cleaner
+class "Cleaner" as C10 {
+}
+
+' Class ID: class<U+005F>sous<U+005F>chef
+class "Sous<U+002D>chef" as C11 {
+}
+
+' Relationship ID: rel<U+005F>inh<U+005F>person<U+005F>customer
+C3 <|-- C1
+' Relationship ID: rel<U+005F>inh<U+005F>person<U+005F>staff
+C4 <|-- C1
+' Relationship ID: rel<U+005F>assoc<U+005F>person<U+005F>restaurant
+C1 -- C2
+' Relationship ID: rel<U+005F>assoc<U+005F>restaurant<U+005F>staff
+C2 "1" -- C4
+' Relationship ID: rel<U+005F>inh<U+005F>staff<U+005F>waiting
+C5 <|-- C4
+' Relationship ID: rel<U+005F>inh<U+005F>staff<U+005F>cleaning
+C6 <|-- C4
+' Relationship ID: rel<U+005F>inh<U+005F>staff<U+005F>cooking
+C7 <|-- C4
+' Relationship ID: rel<U+005F>assoc<U+005F>customer<U+005F>waiting
+C3 -- C5
+' Relationship ID: rel<U+005F>inh<U+005F>waiting<U+005F>waiter
+C8 <|-- C5
+' Relationship ID: rel<U+005F>inh<U+005F>waiting<U+005F>sommelier
+C9 <|-- C5
+' Relationship ID: rel<U+005F>inh<U+005F>cleaning<U+005F>cleaner
+C10 <|-- C6
+' Relationship ID: rel<U+005F>inh<U+005F>cooking<U+005F>sous
+C11 <|-- C7
+
+@enduml

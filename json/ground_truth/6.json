@@ -1,0 +1,80 @@
+{
+  "id": "model-001",
+  "name": "Unnamed System",
+  "classes": [
+    {
+      "id": "class-001",
+      "name": "Person",
+      "type": "class",
+      "stereotype": "none",
+      "attributes": [
+        {
+          "name": "name"
+        },
+        {
+          "name": "number"
+        },
+        {
+          "name": "email"
+        }
+      ],
+      "methods": []
+    },
+    {
+      "id": "class-002",
+      "name": "Student",
+      "type": "class",
+      "stereotype": "none",
+      "attributes": [
+        {
+          "name": "number"
+        },
+        {
+          "name": "mark"
+        }
+      ],
+      "methods": []
+    },
+    {
+      "id": "class-003",
+      "name": "Address",
+      "type": "class",
+      "stereotype": "none",
+      "attributes": [
+        {
+          "name": "street"
+        },
+        {
+          "name": "city"
+        },
+        {
+          "name": "state"
+        },
+        {
+          "name": "postcode"
+        }
+      ],
+      "methods": []
+    }
+  ],
+  "relationships": [
+    {
+      "id": "rel-001",
+      "name": "none",
+      "type": "inheritance",
+      "direction": "none",
+      "source": "Student",
+      "target": "Person"
+    },
+    {
+      "id": "rel-002",
+      "name": "none",
+      "type": "association",
+      "direction": "none",
+      "source": "Person",
+      "target": "Address",
+      "source_cardinality": "0..1",
+      "target_cardinality": "1"
+    }
+  ]
+}

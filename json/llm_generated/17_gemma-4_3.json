@@ -1,0 +1,87 @@
+{
+  "id": "lang_model_001",
+  "name": "Language System",
+  "classes": [
+    {
+      "id": "class_language",
+      "name": "Language",
+      "type": "class",
+      "stereotype": "none",
+      "attributes": [
+        {
+          "name": "name",
+          "type": "String",
+          "visibility": "public"
+        },
+        {
+          "name": "numberofspeakers",
+          "type": "int",
+          "visibility": "public"
+        }
+      ],
+      "methods": []
+    },
+    {
+      "id": "class_ukenglish",
+      "name": "UKEnglish",
+      "type": "class",
+      "stereotype": "none",
+      "attributes": [],
+      "methods": []
+    },
+    {
+      "id": "class_usenglish",
+      "name": "USEnglish",
+      "type": "class",
+      "stereotype": "none",
+      "attributes": [],
+      "methods": []
+    },
+    {
+      "id": "class_french",
+      "name": "French",
+      "type": "class",
+      "stereotype": "none",
+      "attributes": [
+        {
+          "name": "dialect",
+          "type": "string",
+          "visibility": "public"
+        }
+      ],
+      "methods": []
+    }
+  ],
+  "relationships": [
+    {
+      "id": "rel_uk_lang",
+      "name": "none",
+      "type": "inheritance",
+      "direction": "sourceToTarget",
+      "source": "UKEnglish",
+      "target": "Language",
+      "source_cardinality": "none",
+      "target_cardinality": "none"
+    },
+    {
+      "id": "rel_us_lang",
+      "name": "none",
+      "type": "inheritance",
+      "direction": "sourceToTarget",
+      "source": "USEnglish",
+      "target": "Language",
+      "source_cardinality": "none",
+      "target_cardinality": "none"
+    },
+    {
+      "id": "rel_fr_lang",
+      "name": "none",
+      "type": "inheritance",
+      "direction": "sourceToTarget",
+      "source": "French",
+      "target": "Language",
+      "source_cardinality": "none",
+      "target_cardinality": "none"
+    }
+  ]
+}

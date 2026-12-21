@@ -1,0 +1,27 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<xmi:XMI xmlns:xmi="http://www.omg.org/spec/XMI/20131001" xmlns:uml="http://www.omg.org/spec/UML/20131001" xmlns:StandardProfile="http://www.omg.org/spec/UML/20131001/StandardProfile">
+  <uml:Model xmi:type="uml:Model" xmi:id="_m4c89cae8e4e17eee06ef51b3f9fb0141_model" name="43_qwen3-vl_2.json">
+    <packagedElement xmi:type="uml:Class" xmi:id="_m4c89cae8e4e17eee06ef51b3f9fb0141_class_1" name="StockManager">
+      <ownedAttribute xmi:type="uml:Property" xmi:id="_m4c89cae8e4e17eee06ef51b3f9fb0141_association_1_target_end" visibility="private" type="_m4c89cae8e4e17eee06ef51b3f9fb0141_class_2" association="_m4c89cae8e4e17eee06ef51b3f9fb0141_association_1" aggregation="none" />
+    </packagedElement>
+    <packagedElement xmi:type="uml:Class" xmi:id="_m4c89cae8e4e17eee06ef51b3f9fb0141_class_2" name="Part">
+      <ownedAttribute xmi:type="uml:Property" xmi:id="_m4c89cae8e4e17eee06ef51b3f9fb0141_class_2_attribute_1" name="name" visibility="package" />
+      <ownedAttribute xmi:type="uml:Property" xmi:id="_m4c89cae8e4e17eee06ef51b3f9fb0141_association_1_source_end" visibility="private" type="_m4c89cae8e4e17eee06ef51b3f9fb0141_class_1" association="_m4c89cae8e4e17eee06ef51b3f9fb0141_association_1" aggregation="none">
+        <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_m4c89cae8e4e17eee06ef51b3f9fb0141_association_1_source_end_lower" value="0" />
+        <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_m4c89cae8e4e17eee06ef51b3f9fb0141_association_1_source_end_upper" value="1" />
+      </ownedAttribute>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Class" xmi:id="_m4c89cae8e4e17eee06ef51b3f9fb0141_class_3" name="BasicPart">
+      <generalization xmi:type="uml:Generalization" xmi:id="_m4c89cae8e4e17eee06ef51b3f9fb0141_inheritance_2" general="_m4c89cae8e4e17eee06ef51b3f9fb0141_class_2" />
+      <ownedAttribute xmi:type="uml:Property" xmi:id="_m4c89cae8e4e17eee06ef51b3f9fb0141_class_3_attribute_1" name="unitPrice" visibility="package" />
+    </packagedElement>
+    <packagedElement xmi:type="uml:Class" xmi:id="_m4c89cae8e4e17eee06ef51b3f9fb0141_class_4" name="CompoundPart">
+      <generalization xmi:type="uml:Generalization" xmi:id="_m4c89cae8e4e17eee06ef51b3f9fb0141_inheritance_3" general="_m4c89cae8e4e17eee06ef51b3f9fb0141_class_2" />
+      <ownedAttribute xmi:type="uml:Property" xmi:id="_m4c89cae8e4e17eee06ef51b3f9fb0141_class_4_attribute_1" name="cost" visibility="package" />
+    </packagedElement>
+    <packagedElement xmi:type="uml:Association" xmi:id="_m4c89cae8e4e17eee06ef51b3f9fb0141_association_1">
+      <memberEnd xmi:idref="_m4c89cae8e4e17eee06ef51b3f9fb0141_association_1_target_end" />
+      <memberEnd xmi:idref="_m4c89cae8e4e17eee06ef51b3f9fb0141_association_1_source_end" />
+    </packagedElement>
+  </uml:Model>
+</xmi:XMI>

@@ -1,0 +1,68 @@
+{
+  "id": "model-uml-1",
+  "name": "Untitled System",
+  "classes": [
+    {
+      "id": "class-document",
+      "name": "Document",
+      "type": "class",
+      "attributes": [
+        {
+          "name": "authors",
+          "type": "string"
+        },
+        {
+          "name": "date",
+          "type": "string"
+        }
+      ],
+      "methods": []
+    },
+    {
+      "id": "class-book",
+      "name": "Book",
+      "type": "class",
+      "attributes": [
+        {
+          "name": "title",
+          "type": "string"
+        }
+      ],
+      "methods": []
+    },
+    {
+      "id": "class-email",
+      "name": "Email",
+      "type": "class",
+      "attributes": [
+        {
+          "name": "subject",
+          "type": "string"
+        },
+        {
+          "name": "to",
+          "type": "string"
+        }
+      ],
+      "methods": []
+    }
+  ],
+  "relationships": [
+    {
+      "id": "rel-book-document-inheritance",
+      "name": "none",
+      "type": "inheritance",
+      "direction": "sourceToTarget",
+      "source": "Book",
+      "target": "Document"
+    },
+    {
+      "id": "rel-email-document-inheritance",
+      "name": "none",
+      "type": "inheritance",
+      "direction": "sourceToTarget",
+      "source": "Email",
+      "target": "Document"
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+@startuml
+' Diagram ID: model<U+002D>1
+title 22<U+005F>gpt<U+002D>5<U+005F>2.json
+skinparam classAttributeIconSize 0
+hide empty members
+
+' Class ID: class<U+002D>SystemUser
+class "SystemUser" as C1 {
+  {field} code : integer
+}
+
+' Class ID: class<U+002D>Customer
+class "Customer" as C2 {
+  {field} customerNo : String
+  {field} loyaltyCard : Boolean
+}
+
+' Class ID: class<U+002D>Staff
+class "Staff" as C3 {
+  {field} staffId : String
+}
+
+' Class ID: class<U+002D>Administrator
+class "Administrator" as C4 {
+}
+
+' Relationship ID: rel<U+002D>Customer<U+002D>SystemUser
+C2 --|> C1
+' Relationship ID: rel<U+002D>Staff<U+002D>SystemUser
+C3 --|> C1
+' Relationship ID: rel<U+002D>Administrator<U+002D>SystemUser
+C4 --|> C1
+
+@enduml

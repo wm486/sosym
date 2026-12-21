@@ -1,0 +1,36 @@
+@startuml
+' Diagram ID: model<U+002D>1
+title 42<U+005F>gpt<U+002D>5<U+005F>1.json
+skinparam classAttributeIconSize 0
+hide empty members
+
+' Class ID: cls<U+002D>tenant
+class "Tenant" as C1 {
+}
+
+' Class ID: cls<U+002D>house
+class "House" as C2 {
+}
+
+' Class ID: cls<U+002D>realestateagency
+class "RealEstateAgency" as C3 {
+}
+
+' Class ID: cls<U+002D>maintenanceagency
+class "MaintenanceAgency" as C4 {
+}
+
+' Class ID: cls<U+002D>landlord
+class "Landlord" as C5 {
+}
+
+' Relationship ID: rel<U+002D>1
+C1 "0..1" -- "<U+002A>" C2 : Lease
+' Relationship ID: rel<U+002D>2
+C4 "0..1" -- "<U+002A>" C2 : maintain
+' Relationship ID: rel<U+002D>3
+C3 "<U+002A>" -- "<U+002A>" C2
+' Relationship ID: rel<U+002D>4
+C5 "<U+002A>" -- "<U+002A>" C2
+
+@enduml

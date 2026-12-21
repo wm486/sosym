@@ -1,0 +1,76 @@
+{
+  "id": "model-1",
+  "name": "SystemUser Model",
+  "classes": [
+    {
+      "id": "class-SystemUser",
+      "name": "SystemUser",
+      "type": "class",
+      "attributes": [
+        {
+          "name": "code",
+          "type": "integer"
+        }
+      ],
+      "methods": []
+    },
+    {
+      "id": "class-Customer",
+      "name": "Customer",
+      "type": "class",
+      "attributes": [
+        {
+          "name": "customerNo",
+          "type": "String"
+        },
+        {
+          "name": "loyaltyCard",
+          "type": "Boolean"
+        }
+      ],
+      "methods": []
+    },
+    {
+      "id": "class-Staff",
+      "name": "Staff",
+      "type": "class",
+      "attributes": [
+        {
+          "name": "staffId",
+          "type": "String"
+        }
+      ],
+      "methods": []
+    },
+    {
+      "id": "class-Administrator",
+      "name": "Administrator",
+      "type": "class",
+      "attributes": [],
+      "methods": []
+    }
+  ],
+  "relationships": [
+    {
+      "id": "rel-Customer-SystemUser",
+      "type": "inheritance",
+      "direction": "sourceToTarget",
+      "source": "Customer",
+      "target": "SystemUser"
+    },
+    {
+      "id": "rel-Staff-SystemUser",
+      "type": "inheritance",
+      "direction": "sourceToTarget",
+      "source": "Staff",
+      "target": "SystemUser"
+    },
+    {
+      "id": "rel-Administrator-SystemUser",
+      "type": "inheritance",
+      "direction": "sourceToTarget",
+      "source": "Administrator",
+      "target": "SystemUser"
+    }
+  ]
+}

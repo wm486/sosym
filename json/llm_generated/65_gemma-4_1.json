@@ -1,0 +1,79 @@
+{
+  "id": "model_001",
+  "name": "OCR System",
+  "classes": [
+    {
+      "id": "class_ocr",
+      "name": "OCR",
+      "type": "class",
+      "stereotype": "none",
+      "attributes": [],
+      "methods": []
+    },
+    {
+      "id": "class_region",
+      "name": "Region",
+      "type": "class",
+      "stereotype": "none",
+      "attributes": [
+        {
+          "name": "x1",
+          "type": "int",
+          "visibility": "public"
+        },
+        {
+          "name": "y1",
+          "type": "int",
+          "visibility": "public"
+        },
+        {
+          "name": "x2",
+          "type": "int",
+          "visibility": "public"
+        },
+        {
+          "name": "y2",
+          "type": "int",
+          "visibility": "public"
+        }
+      ],
+      "methods": []
+    },
+    {
+      "id": "class_content",
+      "name": "Content",
+      "type": "class",
+      "stereotype": "none",
+      "attributes": [
+        {
+          "name": "text",
+          "type": "String",
+          "visibility": "public"
+        }
+      ],
+      "methods": []
+    }
+  ],
+  "relationships": [
+    {
+      "id": "rel_ocr_region",
+      "name": "recognised regions",
+      "type": "association",
+      "direction": "sourceToTarget",
+      "source": "OCR",
+      "target": "Region",
+      "source_cardinality": "1",
+      "target_cardinality": ""
+    },
+    {
+      "id": "rel_region_content",
+      "name": "content",
+      "type": "association",
+      "direction": "targetToSource",
+      "source": "Content",
+      "target": "Region",
+      "source_cardinality": "",
+      "target_cardinality": "1"
+    }
+  ]
+}

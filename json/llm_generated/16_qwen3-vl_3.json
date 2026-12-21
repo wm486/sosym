@@ -1,0 +1,75 @@
+{
+  "id": "bank-account-diagram-001",
+  "name": "Bank Account System",
+  "classes": [
+    {
+      "id": "class-1",
+      "name": "BankAccount",
+      "type": "class",
+      "stereotype": "none",
+      "attributes": [
+        {
+          "name": "owner",
+          "type": "string",
+          "visibility": "public"
+        },
+        {
+          "name": "balance",
+          "type": "float",
+          "visibility": "public"
+        }
+      ],
+      "methods": []
+    },
+    {
+      "id": "class-2",
+      "name": "CheckingAccount",
+      "type": "class",
+      "stereotype": "none",
+      "attributes": [
+        {
+          "name": "fee",
+          "type": "double",
+          "visibility": "public"
+        }
+      ],
+      "methods": []
+    },
+    {
+      "id": "class-3",
+      "name": "SavingsAccount",
+      "type": "class",
+      "stereotype": "none",
+      "attributes": [
+        {
+          "name": "rate",
+          "type": "float",
+          "visibility": "public"
+        }
+      ],
+      "methods": []
+    }
+  ],
+  "relationships": [
+    {
+      "id": "rel-1",
+      "name": "none",
+      "type": "inheritance",
+      "direction": "sourceToTarget",
+      "source": "CheckingAccount",
+      "target": "BankAccount",
+      "source_cardinality": "none",
+      "target_cardinality": "none"
+    },
+    {
+      "id": "rel-2",
+      "name": "none",
+      "type": "inheritance",
+      "direction": "sourceToTarget",
+      "source": "SavingsAccount",
+      "target": "BankAccount",
+      "source_cardinality": "none",
+      "target_cardinality": "none"
+    }
+  ]
+}

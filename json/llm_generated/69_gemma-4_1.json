@@ -1,0 +1,99 @@
+{
+  "id": "sec_sys_001",
+  "name": "Security System",
+  "classes": [
+    {
+      "id": "cls_security_system",
+      "name": "SecuritySystem",
+      "type": "class",
+      "stereotype": "none",
+      "attributes": [
+        {
+          "name": "location",
+          "type": "String",
+          "visibility": "public"
+        }
+      ],
+      "methods": []
+    },
+    {
+      "id": "cls_monitor",
+      "name": "Monitor",
+      "type": "class",
+      "stereotype": "none",
+      "attributes": [
+        {
+          "name": "location",
+          "type": "int",
+          "visibility": "public"
+        },
+        {
+          "name": "mode",
+          "type": "int",
+          "visibility": "public"
+        }
+      ],
+      "methods": []
+    },
+    {
+      "id": "cls_alarm",
+      "name": "Alarm",
+      "type": "class",
+      "stereotype": "none",
+      "attributes": [
+        {
+          "name": "on",
+          "type": "Boolean",
+          "visibility": "public"
+        }
+      ],
+      "methods": []
+    },
+    {
+      "id": "cls_controller",
+      "name": "Controller",
+      "type": "class",
+      "stereotype": "none",
+      "attributes": [
+        {
+          "name": "active",
+          "type": "Boolean",
+          "visibility": "public"
+        }
+      ],
+      "methods": []
+    }
+  ],
+  "relationships": [
+    {
+      "id": "rel_sys_monitor",
+      "name": "monitors",
+      "type": "association",
+      "direction": "sourceToTarget",
+      "source": "SecuritySystem",
+      "target": "Monitor",
+      "source_cardinality": "1",
+      "target_cardinality": ""
+    },
+    {
+      "id": "rel_sys_alarm",
+      "name": "alarms",
+      "type": "association",
+      "direction": "sourceToTarget",
+      "source": "SecuritySystem",
+      "target": "Alarm",
+      "source_cardinality": "1",
+      "target_cardinality": ""
+    },
+    {
+      "id": "rel_sys_controller",
+      "name": "none",
+      "type": "association",
+      "direction": "none",
+      "source": "SecuritySystem",
+      "target": "Controller",
+      "source_cardinality": "1",
+      "target_cardinality": "1"
+    }
+  ]
+}

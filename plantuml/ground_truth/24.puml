@@ -1,0 +1,38 @@
+@startuml
+' Diagram ID: uml<U+002D>001
+title 24.json
+skinparam classAttributeIconSize 0
+hide empty members
+
+' Class ID: cls<U+002D>Conference
+class "Conference" as C1 {
+  {field} location : String
+  {field} name : String
+  {field} date : Date
+}
+
+' Class ID: cls<U+002D>Session
+class "Session" as C2 {
+  {field} time : int
+  {field} title : String
+}
+
+' Class ID: cls<U+002D>Talk
+class "Talk" as C3 {
+  {field} title : String
+  {field} length : int
+}
+
+' Class ID: cls<U+002D>Speaker
+class "Speaker" as C4 {
+  {field} name : String
+}
+
+' Relationship ID: rel<U+002D>Conference<U+002D>Session
+C1 "1" -- "<U+002A>" C2 : sessions
+' Relationship ID: rel<U+002D>Session<U+002D>Talk
+C2 "1" -- "<U+002A>" C3 : talks
+' Relationship ID: rel<U+002D>Speaker<U+002D>Talk
+C4 "1" -- "<U+002A>" C3 : presenter
+
+@enduml

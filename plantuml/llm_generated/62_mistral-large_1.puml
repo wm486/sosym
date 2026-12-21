@@ -1,0 +1,33 @@
+@startuml
+' Diagram ID: board<U+005F>game<U+005F>model
+title 62<U+005F>mistral<U+002D>large<U+005F>1.json
+skinparam classAttributeIconSize 0
+hide empty members
+
+' Class ID: game
+class "Game" as C1 {
+}
+
+' Class ID: board
+class "Board" as C2 {
+}
+
+' Class ID: square
+class "Square" as C3 {
+  {field} ~x : int
+  {field} ~y : int
+}
+
+' Class ID: piece
+class "Piece" as C4 {
+  {field} ~label : String
+}
+
+' Relationship ID: game<U+005F>to<U+005F>board
+C1 "1" --> "1" C2
+' Relationship ID: board<U+005F>to<U+005F>squares
+C2 "1" o--> C3 : squares
+' Relationship ID: piece<U+005F>to<U+005F>square
+C4 "0..1" --> "0..1" C3
+
+@enduml

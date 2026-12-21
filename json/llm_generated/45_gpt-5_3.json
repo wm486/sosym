@@ -1,0 +1,251 @@
+{
+  "id": "model-1",
+  "name": "Unnamed System",
+  "classes": [
+    {
+      "id": "c1",
+      "name": "Person",
+      "type": "class",
+      "attributes": [
+        {
+          "name": "name",
+          "type": "string"
+        },
+        {
+          "name": "address",
+          "type": "string"
+        },
+        {
+          "name": "phone",
+          "type": "string"
+        }
+      ],
+      "methods": []
+    },
+    {
+      "id": "c2",
+      "name": "Restaurant",
+      "type": "class",
+      "attributes": [
+        {
+          "name": "name",
+          "type": "string"
+        },
+        {
+          "name": "address",
+          "type": "string"
+        },
+        {
+          "name": "phone",
+          "type": "string"
+        },
+        {
+          "name": "website",
+          "type": "string"
+        }
+      ],
+      "methods": []
+    },
+    {
+      "id": "c3",
+      "name": "Customer",
+      "type": "class",
+      "attributes": [
+        {
+          "name": "name",
+          "type": "string"
+        },
+        {
+          "name": "reservation",
+          "type": "string"
+        },
+        {
+          "name": "allergies",
+          "type": "string"
+        }
+      ],
+      "methods": []
+    },
+    {
+      "id": "c4",
+      "name": "Staff",
+      "type": "class",
+      "attributes": [
+        {
+          "name": "name",
+          "type": "str"
+        },
+        {
+          "name": "address",
+          "type": "str"
+        },
+        {
+          "name": "phone",
+          "type": "str"
+        }
+      ],
+      "methods": []
+    },
+    {
+      "id": "c5",
+      "name": "Waiting Staff",
+      "type": "class",
+      "attributes": [],
+      "methods": []
+    },
+    {
+      "id": "c6",
+      "name": "Cleaning Staff",
+      "type": "class",
+      "attributes": [],
+      "methods": []
+    },
+    {
+      "id": "c7",
+      "name": "Cooking Staff",
+      "type": "class",
+      "attributes": [],
+      "methods": []
+    },
+    {
+      "id": "c8",
+      "name": "Waiter",
+      "type": "class",
+      "attributes": [],
+      "methods": []
+    },
+    {
+      "id": "c9",
+      "name": "Sommelier",
+      "type": "class",
+      "attributes": [],
+      "methods": []
+    },
+    {
+      "id": "c10",
+      "name": "Cleaner",
+      "type": "class",
+      "attributes": [],
+      "methods": []
+    },
+    {
+      "id": "c11",
+      "name": "Sous-chef",
+      "type": "class",
+      "attributes": [],
+      "methods": []
+    }
+  ],
+  "relationships": [
+    {
+      "id": "r1",
+      "name": "none",
+      "type": "association",
+      "direction": "none",
+      "source": "Person",
+      "target": "Restaurant",
+      "source_cardinality": "*",
+      "target_cardinality": "*"
+    },
+    {
+      "id": "r2",
+      "name": "none",
+      "type": "inheritance",
+      "direction": "sourceToTarget",
+      "source": "Customer",
+      "target": "Person",
+      "source_cardinality": "none",
+      "target_cardinality": "none"
+    },
+    {
+      "id": "r3",
+      "name": "none",
+      "type": "association",
+      "direction": "none",
+      "source": "Restaurant",
+      "target": "Staff",
+      "source_cardinality": "none",
+      "target_cardinality": "*"
+    },
+    {
+      "id": "r4",
+      "name": "none",
+      "type": "inheritance",
+      "direction": "sourceToTarget",
+      "source": "Waiting Staff",
+      "target": "Staff",
+      "source_cardinality": "none",
+      "target_cardinality": "none"
+    },
+    {
+      "id": "r5",
+      "name": "none",
+      "type": "inheritance",
+      "direction": "sourceToTarget",
+      "source": "Cleaning Staff",
+      "target": "Staff",
+      "source_cardinality": "none",
+      "target_cardinality": "none"
+    },
+    {
+      "id": "r6",
+      "name": "none",
+      "type": "inheritance",
+      "direction": "sourceToTarget",
+      "source": "Cooking Staff",
+      "target": "Staff",
+      "source_cardinality": "none",
+      "target_cardinality": "none"
+    },
+    {
+      "id": "r7",
+      "name": "none",
+      "type": "inheritance",
+      "direction": "sourceToTarget",
+      "source": "Waiter",
+      "target": "Waiting Staff",
+      "source_cardinality": "none",
+      "target_cardinality": "none"
+    },
+    {
+      "id": "r8",
+      "name": "none",
+      "type": "inheritance",
+      "direction": "sourceToTarget",
+      "source": "Sommelier",
+      "target": "Waiting Staff",
+      "source_cardinality": "none",
+      "target_cardinality": "none"
+    },
+    {
+      "id": "r9",
+      "name": "none",
+      "type": "inheritance",
+      "direction": "sourceToTarget",
+      "source": "Cleaner",
+      "target": "Cleaning Staff",
+      "source_cardinality": "none",
+      "target_cardinality": "none"
+    },
+    {
+      "id": "r10",
+      "name": "none",
+      "type": "inheritance",
+      "direction": "sourceToTarget",
+      "source": "Sous-chef",
+      "target": "Cooking Staff",
+      "source_cardinality": "none",
+      "target_cardinality": "none"
+    },
+    {
+      "id": "r11",
+      "name": "none",
+      "type": "association",
+      "direction": "none",
+      "source": "Customer",
+      "target": "Waiting Staff",
+      "source_cardinality": "*",
+      "target_cardinality": "none"
+    }
+  ]
+}

@@ -1,0 +1,102 @@
+{
+  "id": "model_1",
+  "name": "Conference UML Model",
+  "classes": [
+    {
+      "id": "cls_Conference",
+      "name": "Conference",
+      "type": "class",
+      "attributes": [
+        {
+          "name": "location",
+          "type": "String"
+        },
+        {
+          "name": "name",
+          "type": "String"
+        },
+        {
+          "name": "date",
+          "type": "Date"
+        }
+      ],
+      "methods": []
+    },
+    {
+      "id": "cls_Session",
+      "name": "Session",
+      "type": "class",
+      "attributes": [
+        {
+          "name": "time",
+          "type": "int"
+        },
+        {
+          "name": "title",
+          "type": "String"
+        }
+      ],
+      "methods": []
+    },
+    {
+      "id": "cls_Talk",
+      "name": "Talk",
+      "type": "class",
+      "attributes": [
+        {
+          "name": "title",
+          "type": "String"
+        },
+        {
+          "name": "length",
+          "type": "int"
+        }
+      ],
+      "methods": []
+    },
+    {
+      "id": "cls_Speaker",
+      "name": "Speaker",
+      "type": "class",
+      "attributes": [
+        {
+          "name": "name",
+          "type": "String"
+        }
+      ],
+      "methods": []
+    }
+  ],
+  "relationships": [
+    {
+      "id": "rel_Conference_Session",
+      "name": "sessions",
+      "type": "association",
+      "direction": "none",
+      "source": "Conference",
+      "target": "Session",
+      "source_cardinality": "1",
+      "target_cardinality": "*"
+    },
+    {
+      "id": "rel_Session_Talk",
+      "name": "talks",
+      "type": "association",
+      "direction": "none",
+      "source": "Session",
+      "target": "Talk",
+      "source_cardinality": "1",
+      "target_cardinality": "*"
+    },
+    {
+      "id": "rel_Talk_Speaker",
+      "name": "presenter",
+      "type": "association",
+      "direction": "none",
+      "source": "Talk",
+      "target": "Speaker",
+      "source_cardinality": "*",
+      "target_cardinality": "1"
+    }
+  ]
+}

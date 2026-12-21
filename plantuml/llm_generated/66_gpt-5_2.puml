@@ -1,0 +1,31 @@
+@startuml
+' Diagram ID: model<U+002D>1
+title 66<U+005F>gpt<U+002D>5<U+005F>2.json
+skinparam classAttributeIconSize 0
+hide empty members
+
+' Class ID: c1
+class "Church" as C1 {
+  {field} denomination : String
+}
+
+' Class ID: c2
+class "Nave" as C2 {
+}
+
+' Class ID: c3
+class "Aisle" as C3 {
+}
+
+' Class ID: c4
+class "Chair" as C4 {
+}
+
+' Relationship ID: r1
+C1 "1" -- C2
+' Relationship ID: r2
+C1 "1" -- "<U+002A>" C3 : aisles
+' Relationship ID: r3
+C1 "1" -- C4
+
+@enduml

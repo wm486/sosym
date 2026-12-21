@@ -1,0 +1,85 @@
+@startuml
+' Diagram ID: restaurant<U+005F>management<U+005F>system
+title 45<U+005F>mistral<U+002D>large<U+005F>3.json
+skinparam classAttributeIconSize 0
+hide empty members
+
+' Class ID: person
+class "Person" as C1 {
+  {field} +name : string
+  {field} +address : string
+  {field} +phone : string
+}
+
+' Class ID: customer
+class "Customer" as C2 {
+  {field} +name : string
+  {field} +reservation : string
+  {field} +allergies : string
+}
+
+' Class ID: restaurant
+class "Restaurant" as C3 {
+  {field} +name : string
+  {field} +address : string
+  {field} +phone : string
+  {field} +website : string
+}
+
+' Class ID: staff
+class "Staff" as C4 {
+  {field} +name : string
+  {field} +address : string
+  {field} +phone : string
+}
+
+' Class ID: waiting<U+005F>staff
+class "Waiting Staff" as C5 {
+}
+
+' Class ID: waiter
+class "Waiter" as C6 {
+}
+
+' Class ID: sommelier
+class "Sommelier" as C7 {
+}
+
+' Class ID: cleaning<U+005F>staff
+class "Cleaning Staff" as C8 {
+}
+
+' Class ID: cleaner
+class "Cleaner" as C9 {
+}
+
+' Class ID: cooking<U+005F>staff
+class "Cooking Staff" as C10 {
+}
+
+' Class ID: sous<U+005F>chef
+class "Sous<U+002D>chef" as C11 {
+}
+
+' Relationship ID: rel1
+C2 --|> C1
+' Relationship ID: rel2
+C3 -- C2
+' Relationship ID: rel3
+C3 "1" -- C4
+' Relationship ID: rel4
+C5 --|> C4
+' Relationship ID: rel5
+C8 --|> C4
+' Relationship ID: rel6
+C10 --|> C4
+' Relationship ID: rel7
+C6 --|> C5
+' Relationship ID: rel8
+C7 --|> C5
+' Relationship ID: rel9
+C9 --|> C8
+' Relationship ID: rel10
+C11 --|> C10
+
+@enduml

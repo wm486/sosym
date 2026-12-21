@@ -1,0 +1,24 @@
+@startuml
+' Diagram ID: state<U+005F>transition<U+005F>model
+title 26<U+005F>mistral<U+002D>large<U+005F>3.json
+skinparam classAttributeIconSize 0
+hide empty members
+
+' Class ID: state
+class "State" as C1 {
+  {field} ~name : String
+}
+
+' Class ID: transition
+class "Transition" as C2 {
+  {field} ~trigger : String
+}
+
+' Relationship ID: source<U+005F>state<U+005F>transition
+C1 "1" --> C2 : source
+' Relationship ID: target<U+005F>state<U+005F>transition
+C1 "1" --> C2 : target
+' Relationship ID: ongoing<U+005F>transitions
+C1 "1" --> C2 : ongoing
+
+@enduml

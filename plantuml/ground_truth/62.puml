@@ -1,0 +1,33 @@
+@startuml
+' Diagram ID: model<U+002D>001
+title 62.json
+skinparam classAttributeIconSize 0
+hide empty members
+
+' Class ID: cls<U+002D>Game
+class "Game" as C1 {
+}
+
+' Class ID: cls<U+002D>Board
+class "Board" as C2 {
+}
+
+' Class ID: cls<U+002D>Square
+class "Square" as C3 {
+  {field} x : int
+  {field} y : int
+}
+
+' Class ID: cls<U+002D>Piece
+class "Piece" as C4 {
+  {field} label : String
+}
+
+' Relationship ID: rel<U+002D>Game<U+002D>Board
+C1 "1" -- "1" C2
+' Relationship ID: rel<U+002D>Board<U+002D>Square
+C2 "1" -- "<U+002A>" C3 : squares
+' Relationship ID: rel<U+002D>Square<U+002D>Piece
+C3 "0..11" -- "0..1" C4
+
+@enduml

@@ -1,0 +1,79 @@
+{
+  "id": "student_program_model",
+  "name": "Student Programme Model",
+  "classes": [
+    {
+      "id": "student",
+      "name": "Student",
+      "type": "class",
+      "stereotype": "none",
+      "attributes": [],
+      "methods": []
+    },
+    {
+      "id": "programme",
+      "name": "Degree Programme",
+      "type": "class",
+      "stereotype": "none",
+      "attributes": [
+        {
+          "name": "title",
+          "type": "String",
+          "visibility": "public"
+        }
+      ],
+      "methods": []
+    },
+    {
+      "id": "module",
+      "name": "Module",
+      "type": "class",
+      "stereotype": "none",
+      "attributes": [
+        {
+          "name": "name",
+          "type": "String",
+          "visibility": "public"
+        },
+        {
+          "name": "weight",
+          "type": "int",
+          "visibility": "public"
+        }
+      ],
+      "methods": []
+    }
+  ],
+  "relationships": [
+    {
+      "id": "students_programme",
+      "name": "enrolled in",
+      "type": "association",
+      "direction": "sourceToTarget",
+      "source": "Student",
+      "target": "Degree Programme",
+      "source_cardinality": "",
+      "target_cardinality": "1"
+    },
+    {
+      "id": "programme_modules",
+      "name": "modules",
+      "type": "aggregation",
+      "direction": "sourceToTarget",
+      "source": "Degree Programme",
+      "target": "Module",
+      "source_cardinality": "1",
+      "target_cardinality": ""
+    },
+    {
+      "id": "student_attending_module",
+      "name": "attending",
+      "type": "association",
+      "direction": "sourceToTarget",
+      "source": "Student",
+      "target": "Module",
+      "source_cardinality": "",
+      "target_cardinality": ""
+    }
+  ]
+}

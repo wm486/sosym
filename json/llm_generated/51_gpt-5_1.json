@@ -1,0 +1,133 @@
+{
+  "id": "model-001",
+  "name": "Unnamed System",
+  "classes": [
+    {
+      "id": "c1",
+      "name": "Customer",
+      "type": "class",
+      "attributes": [
+        {
+          "name": "name"
+        },
+        {
+          "name": "address"
+        }
+      ],
+      "methods": []
+    },
+    {
+      "id": "c2",
+      "name": "Order",
+      "type": "class",
+      "attributes": [
+        {
+          "name": "date"
+        },
+        {
+          "name": "status"
+        }
+      ],
+      "methods": []
+    },
+    {
+      "id": "c3",
+      "name": "Payment",
+      "type": "class",
+      "attributes": [
+        {
+          "name": "amount"
+        }
+      ],
+      "methods": []
+    },
+    {
+      "id": "c4",
+      "name": "Credit",
+      "type": "class",
+      "attributes": [
+        {
+          "name": "number"
+        },
+        {
+          "name": "type"
+        },
+        {
+          "name": "expDate"
+        }
+      ],
+      "methods": []
+    },
+    {
+      "id": "c5",
+      "name": "Cash",
+      "type": "class",
+      "attributes": [
+        {
+          "name": "cashTender"
+        }
+      ],
+      "methods": []
+    },
+    {
+      "id": "c6",
+      "name": "Check",
+      "type": "class",
+      "attributes": [
+        {
+          "name": "name"
+        },
+        {
+          "name": "bank"
+        }
+      ],
+      "methods": []
+    }
+  ],
+  "relationships": [
+    {
+      "id": "r1",
+      "name": "none",
+      "type": "association",
+      "direction": "none",
+      "source": "Customer",
+      "target": "Order",
+      "source_cardinality": "1",
+      "target_cardinality": "0..*"
+    },
+    {
+      "id": "r2",
+      "name": "none",
+      "type": "association",
+      "direction": "none",
+      "source": "Order",
+      "target": "Payment",
+      "source_cardinality": "1",
+      "target_cardinality": "1..*"
+    },
+    {
+      "id": "r3",
+      "name": "none",
+      "type": "inheritance",
+      "direction": "none",
+      "source": "Credit",
+      "target": "Payment"
+    },
+    {
+      "id": "r4",
+      "name": "none",
+      "type": "inheritance",
+      "direction": "none",
+      "source": "Cash",
+      "target": "Payment"
+    },
+    {
+      "id": "r5",
+      "name": "none",
+      "type": "inheritance",
+      "direction": "none",
+      "source": "Check",
+      "target": "Payment"
+    }
+  ]
+}

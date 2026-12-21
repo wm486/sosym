@@ -1,0 +1,76 @@
+{
+  "id": "family_system_001",
+  "name": "Family System",
+  "classes": [
+    {
+      "id": "class_family",
+      "name": "Family",
+      "type": "class",
+      "stereotype": "none",
+      "attributes": [
+        {
+          "name": "familyName",
+          "type": "String",
+          "visibility": "public"
+        }
+      ],
+      "methods": []
+    },
+    {
+      "id": "class_family_member",
+      "name": "Family Member",
+      "type": "class",
+      "stereotype": "none",
+      "attributes": [
+        {
+          "name": "memberName",
+          "type": "String",
+          "visibility": "public"
+        }
+      ],
+      "methods": []
+    }
+  ],
+  "relationships": [
+    {
+      "id": "rel_father",
+      "name": "father",
+      "type": "association",
+      "direction": "sourceToTarget",
+      "source": "Family",
+      "target": "Family Member",
+      "source_cardinality": "1",
+      "target_cardinality": "1"
+    },
+    {
+      "id": "rel_mother",
+      "name": "mother",
+      "type": "association",
+      "direction": "sourceToTarget",
+      "source": "Family",
+      "target": "Family Member",
+      "source_cardinality": "1",
+      "target_cardinality": "1"
+    },
+    {
+      "id": "rel_sons",
+      "name": "sons",
+      "type": "association",
+      "direction": "sourceToTarget",
+      "source": "Family",
+      "target": "Family Member",
+      "source_cardinality": "0..1",
+      "target_cardinality": ""
+    },
+    {
+      "id": "rel_daughters",
+      "name": "daughters",
+      "type": "association",
+      "direction": "sourceToTarget",
+      "source": "Family",
+      "target": "Family Member",
+      "source_cardinality": "0..1",
+      "target_cardinality": ""
+    }
+  ]
+}

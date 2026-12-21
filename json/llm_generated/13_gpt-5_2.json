@@ -1,0 +1,32 @@
+{
+  "id": "model-001",
+  "name": "Reverse-Engineered Model",
+  "classes": [
+    {
+      "id": "class-1",
+      "name": "Product",
+      "type": "class",
+      "stereotype": "none",
+      "attributes": [],
+      "methods": []
+    },
+    {
+      "id": "class-2",
+      "name": "Concrete Product",
+      "type": "class",
+      "stereotype": "none",
+      "attributes": [],
+      "methods": []
+    }
+  ],
+  "relationships": [
+    {
+      "id": "rel-1",
+      "name": "none",
+      "type": "inheritance",
+      "direction": "sourceToTarget",
+      "source": "Concrete Product",
+      "target": "Product"
+    }
+  ]
+}

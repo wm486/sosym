@@ -1,0 +1,27 @@
+@startuml
+' Diagram ID: uml<U+005F>diagram<U+005F>001
+title 50<U+005F>mistral<U+002D>large<U+005F>3.json
+skinparam classAttributeIconSize 0
+hide empty members
+
+' Class ID: class<U+005F>1
+class "Task" as C1 {
+  {field} +name : String
+}
+
+' Class ID: class<U+005F>2
+class "Worker" as C2 {
+  {field} +name : String
+}
+
+' Class ID: class<U+005F>3
+class "PeriodicTask" as C3 {
+  {field} +periodicity : String
+}
+
+' Relationship ID: rel<U+005F>1
+C3 --|> C1
+' Relationship ID: rel<U+005F>2
+C2 "0..1" -- C3
+
+@enduml

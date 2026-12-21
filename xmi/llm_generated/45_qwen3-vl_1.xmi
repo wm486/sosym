@@ -1,0 +1,67 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<xmi:XMI xmlns:xmi="http://www.omg.org/spec/XMI/20131001" xmlns:uml="http://www.omg.org/spec/UML/20131001" xmlns:StandardProfile="http://www.omg.org/spec/UML/20131001/StandardProfile">
+  <uml:Model xmi:type="uml:Model" xmi:id="_m3c0cf0a3092df3e5577aa7724b4ea2d7_model" name="45_qwen3-vl_1.json">
+    <packagedElement xmi:type="uml:Class" xmi:id="_m3c0cf0a3092df3e5577aa7724b4ea2d7_class_1" name="Person">
+      <generalization xmi:type="uml:Generalization" xmi:id="_m3c0cf0a3092df3e5577aa7724b4ea2d7_inheritance_1" general="_m3c0cf0a3092df3e5577aa7724b4ea2d7_class_3" />
+      <generalization xmi:type="uml:Generalization" xmi:id="_m3c0cf0a3092df3e5577aa7724b4ea2d7_inheritance_2" general="_m3c0cf0a3092df3e5577aa7724b4ea2d7_class_4" />
+      <ownedAttribute xmi:type="uml:Property" xmi:id="_m3c0cf0a3092df3e5577aa7724b4ea2d7_class_1_attribute_1" name="name" visibility="public" type="_m3c0cf0a3092df3e5577aa7724b4ea2d7_type_1" />
+      <ownedAttribute xmi:type="uml:Property" xmi:id="_m3c0cf0a3092df3e5577aa7724b4ea2d7_class_1_attribute_2" name="address" visibility="public" type="_m3c0cf0a3092df3e5577aa7724b4ea2d7_type_1" />
+      <ownedAttribute xmi:type="uml:Property" xmi:id="_m3c0cf0a3092df3e5577aa7724b4ea2d7_class_1_attribute_3" name="phone" visibility="public" type="_m3c0cf0a3092df3e5577aa7724b4ea2d7_type_1" />
+      <ownedAttribute xmi:type="uml:Property" xmi:id="_m3c0cf0a3092df3e5577aa7724b4ea2d7_association_3_target_end" visibility="private" type="_m3c0cf0a3092df3e5577aa7724b4ea2d7_class_2" association="_m3c0cf0a3092df3e5577aa7724b4ea2d7_association_3" aggregation="none" />
+    </packagedElement>
+    <packagedElement xmi:type="uml:Class" xmi:id="_m3c0cf0a3092df3e5577aa7724b4ea2d7_class_2" name="Restaurant">
+      <ownedAttribute xmi:type="uml:Property" xmi:id="_m3c0cf0a3092df3e5577aa7724b4ea2d7_class_2_attribute_1" name="name" visibility="public" type="_m3c0cf0a3092df3e5577aa7724b4ea2d7_type_1" />
+      <ownedAttribute xmi:type="uml:Property" xmi:id="_m3c0cf0a3092df3e5577aa7724b4ea2d7_class_2_attribute_2" name="address" visibility="public" type="_m3c0cf0a3092df3e5577aa7724b4ea2d7_type_1" />
+      <ownedAttribute xmi:type="uml:Property" xmi:id="_m3c0cf0a3092df3e5577aa7724b4ea2d7_class_2_attribute_3" name="phone" visibility="public" type="_m3c0cf0a3092df3e5577aa7724b4ea2d7_type_1" />
+      <ownedAttribute xmi:type="uml:Property" xmi:id="_m3c0cf0a3092df3e5577aa7724b4ea2d7_class_2_attribute_4" name="website" visibility="public" type="_m3c0cf0a3092df3e5577aa7724b4ea2d7_type_1" />
+      <ownedAttribute xmi:type="uml:Property" xmi:id="_m3c0cf0a3092df3e5577aa7724b4ea2d7_association_3_source_end" visibility="private" type="_m3c0cf0a3092df3e5577aa7724b4ea2d7_class_1" association="_m3c0cf0a3092df3e5577aa7724b4ea2d7_association_3" aggregation="none" />
+      <ownedAttribute xmi:type="uml:Property" xmi:id="_m3c0cf0a3092df3e5577aa7724b4ea2d7_association_4_target_end" visibility="private" type="_m3c0cf0a3092df3e5577aa7724b4ea2d7_class_4" association="_m3c0cf0a3092df3e5577aa7724b4ea2d7_association_4" aggregation="none" />
+    </packagedElement>
+    <packagedElement xmi:type="uml:Class" xmi:id="_m3c0cf0a3092df3e5577aa7724b4ea2d7_class_3" name="Customer">
+      <ownedAttribute xmi:type="uml:Property" xmi:id="_m3c0cf0a3092df3e5577aa7724b4ea2d7_class_3_attribute_1" name="name" visibility="public" type="_m3c0cf0a3092df3e5577aa7724b4ea2d7_type_1" />
+      <ownedAttribute xmi:type="uml:Property" xmi:id="_m3c0cf0a3092df3e5577aa7724b4ea2d7_class_3_attribute_2" name="reservation" visibility="public" type="_m3c0cf0a3092df3e5577aa7724b4ea2d7_type_1" />
+      <ownedAttribute xmi:type="uml:Property" xmi:id="_m3c0cf0a3092df3e5577aa7724b4ea2d7_class_3_attribute_3" name="allergies" visibility="public" type="_m3c0cf0a3092df3e5577aa7724b4ea2d7_type_1" />
+      <ownedAttribute xmi:type="uml:Property" xmi:id="_m3c0cf0a3092df3e5577aa7724b4ea2d7_association_8_target_end" visibility="private" type="_m3c0cf0a3092df3e5577aa7724b4ea2d7_class_5" association="_m3c0cf0a3092df3e5577aa7724b4ea2d7_association_8" aggregation="none" />
+    </packagedElement>
+    <packagedElement xmi:type="uml:Class" xmi:id="_m3c0cf0a3092df3e5577aa7724b4ea2d7_class_4" name="Staff">
+      <generalization xmi:type="uml:Generalization" xmi:id="_m3c0cf0a3092df3e5577aa7724b4ea2d7_inheritance_5" general="_m3c0cf0a3092df3e5577aa7724b4ea2d7_class_5" />
+      <generalization xmi:type="uml:Generalization" xmi:id="_m3c0cf0a3092df3e5577aa7724b4ea2d7_inheritance_6" general="_m3c0cf0a3092df3e5577aa7724b4ea2d7_class_6" />
+      <generalization xmi:type="uml:Generalization" xmi:id="_m3c0cf0a3092df3e5577aa7724b4ea2d7_inheritance_7" general="_m3c0cf0a3092df3e5577aa7724b4ea2d7_class_7" />
+      <ownedAttribute xmi:type="uml:Property" xmi:id="_m3c0cf0a3092df3e5577aa7724b4ea2d7_class_4_attribute_1" name="name" visibility="public" type="_m3c0cf0a3092df3e5577aa7724b4ea2d7_type_1" />
+      <ownedAttribute xmi:type="uml:Property" xmi:id="_m3c0cf0a3092df3e5577aa7724b4ea2d7_class_4_attribute_2" name="address" visibility="public" type="_m3c0cf0a3092df3e5577aa7724b4ea2d7_type_1" />
+      <ownedAttribute xmi:type="uml:Property" xmi:id="_m3c0cf0a3092df3e5577aa7724b4ea2d7_class_4_attribute_3" name="phone" visibility="public" type="_m3c0cf0a3092df3e5577aa7724b4ea2d7_type_1" />
+      <ownedAttribute xmi:type="uml:Property" xmi:id="_m3c0cf0a3092df3e5577aa7724b4ea2d7_association_4_source_end" visibility="private" type="_m3c0cf0a3092df3e5577aa7724b4ea2d7_class_2" association="_m3c0cf0a3092df3e5577aa7724b4ea2d7_association_4" aggregation="none">
+        <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_m3c0cf0a3092df3e5577aa7724b4ea2d7_association_4_source_end_lower" value="1" />
+        <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_m3c0cf0a3092df3e5577aa7724b4ea2d7_association_4_source_end_upper" value="1" />
+      </ownedAttribute>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Class" xmi:id="_m3c0cf0a3092df3e5577aa7724b4ea2d7_class_5" name="Waiting Staff">
+      <generalization xmi:type="uml:Generalization" xmi:id="_m3c0cf0a3092df3e5577aa7724b4ea2d7_inheritance_9" general="_m3c0cf0a3092df3e5577aa7724b4ea2d7_class_8" />
+      <generalization xmi:type="uml:Generalization" xmi:id="_m3c0cf0a3092df3e5577aa7724b4ea2d7_inheritance_10" general="_m3c0cf0a3092df3e5577aa7724b4ea2d7_class_9" />
+      <ownedAttribute xmi:type="uml:Property" xmi:id="_m3c0cf0a3092df3e5577aa7724b4ea2d7_association_8_source_end" visibility="private" type="_m3c0cf0a3092df3e5577aa7724b4ea2d7_class_3" association="_m3c0cf0a3092df3e5577aa7724b4ea2d7_association_8" aggregation="none" />
+    </packagedElement>
+    <packagedElement xmi:type="uml:Class" xmi:id="_m3c0cf0a3092df3e5577aa7724b4ea2d7_class_6" name="Cleaning Staff">
+      <generalization xmi:type="uml:Generalization" xmi:id="_m3c0cf0a3092df3e5577aa7724b4ea2d7_inheritance_11" general="_m3c0cf0a3092df3e5577aa7724b4ea2d7_class_10" />
+    </packagedElement>
+    <packagedElement xmi:type="uml:Class" xmi:id="_m3c0cf0a3092df3e5577aa7724b4ea2d7_class_7" name="Cooking Staff">
+      <generalization xmi:type="uml:Generalization" xmi:id="_m3c0cf0a3092df3e5577aa7724b4ea2d7_inheritance_12" general="_m3c0cf0a3092df3e5577aa7724b4ea2d7_class_11" />
+    </packagedElement>
+    <packagedElement xmi:type="uml:Class" xmi:id="_m3c0cf0a3092df3e5577aa7724b4ea2d7_class_8" name="Waiter" />
+    <packagedElement xmi:type="uml:Class" xmi:id="_m3c0cf0a3092df3e5577aa7724b4ea2d7_class_9" name="Sommelier" />
+    <packagedElement xmi:type="uml:Class" xmi:id="_m3c0cf0a3092df3e5577aa7724b4ea2d7_class_10" name="Cleaner" />
+    <packagedElement xmi:type="uml:Class" xmi:id="_m3c0cf0a3092df3e5577aa7724b4ea2d7_class_11" name="Sous-chef" />
+    <packagedElement xmi:type="uml:PrimitiveType" xmi:id="_m3c0cf0a3092df3e5577aa7724b4ea2d7_type_1" name="String" />
+    <packagedElement xmi:type="uml:Association" xmi:id="_m3c0cf0a3092df3e5577aa7724b4ea2d7_association_3">
+      <memberEnd xmi:idref="_m3c0cf0a3092df3e5577aa7724b4ea2d7_association_3_target_end" />
+      <memberEnd xmi:idref="_m3c0cf0a3092df3e5577aa7724b4ea2d7_association_3_source_end" />
+    </packagedElement>
+    <packagedElement xmi:type="uml:Association" xmi:id="_m3c0cf0a3092df3e5577aa7724b4ea2d7_association_4">
+      <memberEnd xmi:idref="_m3c0cf0a3092df3e5577aa7724b4ea2d7_association_4_target_end" />
+      <memberEnd xmi:idref="_m3c0cf0a3092df3e5577aa7724b4ea2d7_association_4_source_end" />
+    </packagedElement>
+    <packagedElement xmi:type="uml:Association" xmi:id="_m3c0cf0a3092df3e5577aa7724b4ea2d7_association_8">
+      <memberEnd xmi:idref="_m3c0cf0a3092df3e5577aa7724b4ea2d7_association_8_target_end" />
+      <memberEnd xmi:idref="_m3c0cf0a3092df3e5577aa7724b4ea2d7_association_8_source_end" />
+    </packagedElement>
+  </uml:Model>
+</xmi:XMI>

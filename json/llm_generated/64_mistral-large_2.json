@@ -1,0 +1,124 @@
+{
+  "id": "journey_management",
+  "name": "Journey Management System",
+  "classes": [
+    {
+      "id": "Journey",
+      "name": "Journey",
+      "type": "class",
+      "stereotype": "none",
+      "attributes": [
+        {
+          "name": "jId",
+          "type": "String",
+          "visibility": "private"
+        }
+      ],
+      "methods": []
+    },
+    {
+      "id": "Route",
+      "name": "Route",
+      "type": "class",
+      "stereotype": "none",
+      "attributes": [
+        {
+          "name": "rId",
+          "type": "String",
+          "visibility": "private"
+        }
+      ],
+      "methods": []
+    },
+    {
+      "id": "Place",
+      "name": "Place",
+      "type": "class",
+      "stereotype": "none",
+      "attributes": [
+        {
+          "name": "pId",
+          "type": "String",
+          "visibility": "private"
+        },
+        {
+          "name": "name",
+          "type": "String",
+          "visibility": "private"
+        },
+        {
+          "name": "x",
+          "type": "double",
+          "visibility": "private"
+        },
+        {
+          "name": "y",
+          "type": "double",
+          "visibility": "private"
+        }
+      ],
+      "methods": []
+    },
+    {
+      "id": "TransportMode",
+      "name": "TransportMode",
+      "type": "class",
+      "stereotype": "none",
+      "attributes": [
+        {
+          "name": "name",
+          "type": "String",
+          "visibility": "private"
+        },
+        {
+          "name": "emissions",
+          "type": "double",
+          "visibility": "private"
+        }
+      ],
+      "methods": []
+    }
+  ],
+  "relationships": [
+    {
+      "id": "journey_route_association",
+      "name": "possibleRoutes",
+      "type": "aggregation",
+      "direction": "sourceToTarget",
+      "source": "Journey",
+      "target": "Route",
+      "source_cardinality": "1",
+      "target_cardinality": ""
+    },
+    {
+      "id": "route_place_from_association",
+      "name": "from",
+      "type": "association",
+      "direction": "sourceToTarget",
+      "source": "Route",
+      "target": "Place",
+      "source_cardinality": "",
+      "target_cardinality": "1"
+    },
+    {
+      "id": "route_place_to_association",
+      "name": "to",
+      "type": "association",
+      "direction": "sourceToTarget",
+      "source": "Route",
+      "target": "Place",
+      "source_cardinality": "",
+      "target_cardinality": "1"
+    },
+    {
+      "id": "route_transportmode_association",
+      "name": "none",
+      "type": "association",
+      "direction": "sourceToTarget",
+      "source": "Route",
+      "target": "TransportMode",
+      "source_cardinality": "",
+      "target_cardinality": ""
+    }
+  ]
+}

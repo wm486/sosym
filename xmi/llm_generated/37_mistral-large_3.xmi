@@ -1,0 +1,34 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<xmi:XMI xmlns:xmi="http://www.omg.org/spec/XMI/20131001" xmlns:uml="http://www.omg.org/spec/UML/20131001" xmlns:StandardProfile="http://www.omg.org/spec/UML/20131001/StandardProfile">
+  <uml:Model xmi:type="uml:Model" xmi:id="_m2004f21856fcdd193224eab347ed4f4c_model" name="37_mistral-large_3.json">
+    <packagedElement xmi:type="uml:Class" xmi:id="_m2004f21856fcdd193224eab347ed4f4c_class_1" name="Sensor">
+      <interfaceRealization xmi:type="uml:InterfaceRealization" xmi:id="_m2004f21856fcdd193224eab347ed4f4c_realization_1" contract="_m2004f21856fcdd193224eab347ed4f4c_class_2" client="_m2004f21856fcdd193224eab347ed4f4c_class_1" supplier="_m2004f21856fcdd193224eab347ed4f4c_class_2" />
+      <ownedAttribute xmi:type="uml:Property" xmi:id="_m2004f21856fcdd193224eab347ed4f4c_class_1_attribute_1" name="sensow" visibility="private" type="_m2004f21856fcdd193224eab347ed4f4c_type_1" />
+      <ownedOperation xmi:type="uml:Operation" xmi:id="_m2004f21856fcdd193224eab347ed4f4c_class_1_operation_1" name="getValue" visibility="public">
+        <ownedParameter xmi:type="uml:Parameter" xmi:id="_m2004f21856fcdd193224eab347ed4f4c_class_1_operation_1_return" direction="return" type="_m2004f21856fcdd193224eab347ed4f4c_type_1" />
+      </ownedOperation>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Interface" xmi:id="_m2004f21856fcdd193224eab347ed4f4c_class_2" name="Owned">
+      <ownedAttribute xmi:type="uml:Property" xmi:id="_m2004f21856fcdd193224eab347ed4f4c_association_2_target_end" visibility="public" type="_m2004f21856fcdd193224eab347ed4f4c_class_3" association="_m2004f21856fcdd193224eab347ed4f4c_association_2" aggregation="none">
+        <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_m2004f21856fcdd193224eab347ed4f4c_association_2_target_end_lower" value="1" />
+        <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_m2004f21856fcdd193224eab347ed4f4c_association_2_target_end_upper" value="*" />
+      </ownedAttribute>
+      <ownedOperation xmi:type="uml:Operation" xmi:id="_m2004f21856fcdd193224eab347ed4f4c_class_2_operation_1" name="getOwner" visibility="public">
+        <ownedParameter xmi:type="uml:Parameter" xmi:id="_m2004f21856fcdd193224eab347ed4f4c_class_2_operation_1_return" direction="return" type="_m2004f21856fcdd193224eab347ed4f4c_type_1" />
+      </ownedOperation>
+      <ownedOperation xmi:type="uml:Operation" xmi:id="_m2004f21856fcdd193224eab347ed4f4c_class_2_operation_2" name="setOwner" visibility="public">
+        <ownedParameter xmi:type="uml:Parameter" xmi:id="_m2004f21856fcdd193224eab347ed4f4c_class_2_operation_2_parameter_1" name="o" direction="in" type="_m2004f21856fcdd193224eab347ed4f4c_type_1" />
+      </ownedOperation>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Class" xmi:id="_m2004f21856fcdd193224eab347ed4f4c_class_3" name="Display" />
+    <packagedElement xmi:type="uml:DataType" xmi:id="_m2004f21856fcdd193224eab347ed4f4c_type_1" name="unknown" />
+    <packagedElement xmi:type="uml:Association" xmi:id="_m2004f21856fcdd193224eab347ed4f4c_association_2">
+      <memberEnd xmi:idref="_m2004f21856fcdd193224eab347ed4f4c_association_2_target_end" />
+      <memberEnd xmi:idref="_m2004f21856fcdd193224eab347ed4f4c_association_2_source_end" />
+      <ownedEnd xmi:type="uml:Property" xmi:id="_m2004f21856fcdd193224eab347ed4f4c_association_2_source_end" visibility="private" type="_m2004f21856fcdd193224eab347ed4f4c_class_2" association="_m2004f21856fcdd193224eab347ed4f4c_association_2" aggregation="none">
+        <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_m2004f21856fcdd193224eab347ed4f4c_association_2_source_end_lower" value="1" />
+        <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_m2004f21856fcdd193224eab347ed4f4c_association_2_source_end_upper" value="1" />
+      </ownedEnd>
+    </packagedElement>
+  </uml:Model>
+</xmi:XMI>

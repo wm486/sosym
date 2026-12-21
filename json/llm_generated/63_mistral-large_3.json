@@ -1,0 +1,86 @@
+{
+  "id": "family_uml_model",
+  "name": "Family",
+  "classes": [
+    {
+      "id": "family",
+      "name": "Family",
+      "type": "class",
+      "stereotype": "none",
+      "attributes": [
+        {
+          "name": "familyName",
+          "type": "String",
+          "visibility": "public"
+        }
+      ],
+      "methods": []
+    },
+    {
+      "id": "family_member",
+      "name": "FamilyMember",
+      "type": "class",
+      "stereotype": "none",
+      "attributes": [
+        {
+          "name": "memberName",
+          "type": "String",
+          "visibility": "public"
+        }
+      ],
+      "methods": []
+    }
+  ],
+  "relationships": [
+    {
+      "id": "family_to_father",
+      "name": "father",
+      "type": "association",
+      "direction": "sourceToTarget",
+      "source": "Family",
+      "target": "FamilyMember",
+      "source_cardinality": "1",
+      "target_cardinality": "1"
+    },
+    {
+      "id": "family_to_mother",
+      "name": "mother",
+      "type": "association",
+      "direction": "sourceToTarget",
+      "source": "Family",
+      "target": "FamilyMember",
+      "source_cardinality": "1",
+      "target_cardinality": "1"
+    },
+    {
+      "id": "family_to_sons",
+      "name": "sons",
+      "type": "association",
+      "direction": "sourceToTarget",
+      "source": "Family",
+      "target": "FamilyMember",
+      "source_cardinality": "1",
+      "target_cardinality": ""
+    },
+    {
+      "id": "family_to_daughters",
+      "name": "daughters",
+      "type": "association",
+      "direction": "sourceToTarget",
+      "source": "Family",
+      "target": "FamilyMember",
+      "source_cardinality": "1",
+      "target_cardinality": ""
+    },
+    {
+      "id": "family_family_name",
+      "name": "none",
+      "type": "association",
+      "direction": "sourceToTarget",
+      "source": "Family",
+      "target": "Family",
+      "source_cardinality": "0..1",
+      "target_cardinality": "1"
+    }
+  ]
+}

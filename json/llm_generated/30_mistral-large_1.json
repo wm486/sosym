@@ -1,0 +1,61 @@
+{
+  "id": "order_management",
+  "name": "OrderManagement",
+  "classes": [
+    {
+      "id": "order",
+      "name": "Order",
+      "type": "class",
+      "stereotype": "none",
+      "attributes": [
+        {
+          "name": "orderNumber",
+          "type": "String",
+          "visibility": "private"
+        },
+        {
+          "name": "total",
+          "type": "double",
+          "visibility": "private"
+        }
+      ],
+      "methods": []
+    },
+    {
+      "id": "item",
+      "name": "Item",
+      "type": "class",
+      "stereotype": "none",
+      "attributes": [
+        {
+          "name": "item",
+          "type": "String",
+          "visibility": "private"
+        },
+        {
+          "name": "quantity",
+          "type": "int",
+          "visibility": "private"
+        },
+        {
+          "name": "price",
+          "type": "double",
+          "visibility": "private"
+        }
+      ],
+      "methods": []
+    }
+  ],
+  "relationships": [
+    {
+      "id": "order_item_association",
+      "name": "items",
+      "type": "aggregation",
+      "direction": "sourceToTarget",
+      "source": "Order",
+      "target": "Item",
+      "source_cardinality": "1",
+      "target_cardinality": ""
+    }
+  ]
+}

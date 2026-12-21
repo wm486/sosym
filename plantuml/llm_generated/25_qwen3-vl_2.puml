@@ -1,0 +1,18 @@
+@startuml
+' Diagram ID: uml<U+005F>sketch<U+005F>001
+title 25<U+005F>qwen3<U+002D>vl<U+005F>2.json
+skinparam classAttributeIconSize 0
+hide empty members
+
+' Class ID: class<U+005F>company
+class "Company" as C1 {
+}
+
+' Class ID: class<U+005F>division
+class "Division" as C2 {
+}
+
+' Relationship ID: rel<U+005F>company<U+005F>division
+C1 -- C2 : divisions
+
+@enduml

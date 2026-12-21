@@ -1,0 +1,193 @@
+{
+  "id": "uml_model_001",
+  "name": "User Management System",
+  "classes": [
+    {
+      "id": "class_account",
+      "name": "Account",
+      "type": "class",
+      "stereotype": "none",
+      "attributes": [
+        {
+          "name": "creationDate",
+          "type": "string",
+          "visibility": "public"
+        },
+        {
+          "name": "profilePicture",
+          "type": "string",
+          "visibility": "public"
+        }
+      ],
+      "methods": []
+    },
+    {
+      "id": "class_user",
+      "name": "User",
+      "type": "class",
+      "stereotype": "none",
+      "attributes": [
+        {
+          "name": "name",
+          "type": "str",
+          "visibility": "public"
+        },
+        {
+          "name": "surname",
+          "type": "str",
+          "visibility": "public"
+        },
+        {
+          "name": "dateOfBirth",
+          "type": "str",
+          "visibility": "public"
+        },
+        {
+          "name": "sex",
+          "type": "str",
+          "visibility": "public"
+        },
+        {
+          "name": "email",
+          "type": "str",
+          "visibility": "public"
+        },
+        {
+          "name": "phone",
+          "type": "str",
+          "visibility": "public"
+        },
+        {
+          "name": "address",
+          "type": "str",
+          "visibility": "public"
+        }
+      ],
+      "methods": []
+    },
+    {
+      "id": "class_admin",
+      "name": "Admin",
+      "type": "class",
+      "stereotype": "none",
+      "attributes": [],
+      "methods": []
+    },
+    {
+      "id": "class_staff",
+      "name": "Staff",
+      "type": "class",
+      "stereotype": "none",
+      "attributes": [],
+      "methods": []
+    },
+    {
+      "id": "class_patient",
+      "name": "Patient",
+      "type": "class",
+      "stereotype": "none",
+      "attributes": [],
+      "methods": []
+    },
+    {
+      "id": "class_transport",
+      "name": "Transport",
+      "type": "class",
+      "stereotype": "none",
+      "attributes": [],
+      "methods": []
+    },
+    {
+      "id": "class_nurse",
+      "name": "Nurse",
+      "type": "class",
+      "stereotype": "none",
+      "attributes": [],
+      "methods": []
+    },
+    {
+      "id": "class_assistant",
+      "name": "Assistant",
+      "type": "class",
+      "stereotype": "none",
+      "attributes": [],
+      "methods": []
+    },
+    {
+      "id": "class_doctor",
+      "name": "Doctor",
+      "type": "class",
+      "stereotype": "none",
+      "attributes": [],
+      "methods": []
+    }
+  ],
+  "relationships": [
+    {
+      "id": "rel_account_user",
+      "name": "none",
+      "type": "association",
+      "direction": "none",
+      "source": "Account",
+      "target": "User",
+      "source_cardinality": "1",
+      "target_cardinality": "1"
+    },
+    {
+      "id": "rel_admin_user",
+      "name": "none",
+      "type": "inheritance",
+      "direction": "sourceToTarget",
+      "source": "Admin",
+      "target": "User"
+    },
+    {
+      "id": "rel_staff_user",
+      "name": "none",
+      "type": "inheritance",
+      "direction": "sourceToTarget",
+      "source": "Staff",
+      "target": "User"
+    },
+    {
+      "id": "rel_patient_user",
+      "name": "none",
+      "type": "inheritance",
+      "direction": "sourceToTarget",
+      "source": "Patient",
+      "target": "User"
+    },
+    {
+      "id": "rel_transport_user",
+      "name": "none",
+      "type": "inheritance",
+      "direction": "sourceToTarget",
+      "source": "Transport",
+      "target": "User"
+    },
+    {
+      "id": "rel_nurse_staff",
+      "name": "none",
+      "type": "inheritance",
+      "direction": "sourceToTarget",
+      "source": "Nurse",
+      "target": "Staff"
+    },
+    {
+      "id": "rel_assistant_staff",
+      "name": "none",
+      "type": "inheritance",
+      "direction": "sourceToTarget",
+      "source": "Assistant",
+      "target": "Staff"
+    },
+    {
+      "id": "rel_doctor_staff",
+      "name": "none",
+      "type": "inheritance",
+      "direction": "sourceToTarget",
+      "source": "Doctor",
+      "target": "Staff"
+    }
+  ]
+}

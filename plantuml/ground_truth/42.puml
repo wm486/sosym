@@ -1,0 +1,36 @@
+@startuml
+' Diagram ID: model<U+002D>1
+title 42.json
+skinparam classAttributeIconSize 0
+hide empty members
+
+' Class ID: c1
+class "Tenant" as C1 {
+}
+
+' Class ID: c2
+class "House" as C2 {
+}
+
+' Class ID: c3
+class "RealEstateAgency" as C3 {
+}
+
+' Class ID: c4
+class "Landlord" as C4 {
+}
+
+' Class ID: c5
+class "MaintenanceAgency" as C5 {
+}
+
+' Relationship ID: r1
+C1 "0..1" -- "<U+002A>" C2 : Lease
+' Relationship ID: r2
+C2 "<U+002A>" -- "<U+002A>" C3
+' Relationship ID: r3
+C2 "<U+002A>" -- "0..1" C5 : maintan
+' Relationship ID: r4
+C2 "<U+002A>" -- "<U+002A>" C4
+
+@enduml

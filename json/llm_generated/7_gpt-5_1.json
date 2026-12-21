@@ -1,0 +1,49 @@
+{
+  "id": "model-001",
+  "name": "",
+  "classes": [
+    {
+      "id": "cls-001",
+      "name": "Box",
+      "type": "class",
+      "attributes": [],
+      "methods": []
+    },
+    {
+      "id": "cls-002",
+      "name": "Box Maximum weight",
+      "type": "class",
+      "attributes": [],
+      "methods": []
+    },
+    {
+      "id": "cls-003",
+      "name": "Item",
+      "type": "class",
+      "attributes": [],
+      "methods": []
+    }
+  ],
+  "relationships": [
+    {
+      "id": "rel-001",
+      "name": "none",
+      "type": "inheritance",
+      "direction": "sourceToTarget",
+      "source": "Box Maximum weight",
+      "target": "Box",
+      "source_cardinality": "none",
+      "target_cardinality": "none"
+    },
+    {
+      "id": "rel-002",
+      "name": "none",
+      "type": "association",
+      "direction": "none",
+      "source": "Box Maximum weight",
+      "target": "Item",
+      "source_cardinality": "1",
+      "target_cardinality": "*"
+    }
+  ]
+}

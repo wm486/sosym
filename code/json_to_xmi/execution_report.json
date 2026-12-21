@@ -1,0 +1,108 @@
+{
+  "execution_date": "2026-12-07",
+  "environment": {
+    "python": "3.13.5",
+    "implementation": "CPython",
+    "system": "Linux",
+    "architecture": "x86_64"
+  },
+  "automated_tests": {
+    "command": "python3 -m unittest -v",
+    "tests_run": 121,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0,
+    "elapsed_seconds": 4.955,
+    "result": "OK",
+    "log": "test_results.txt"
+  },
+  "additional_checks": {
+    "python_3_11_grammar": "passed; runtime not tested under 3.11",
+    "original_fixtures": "byte-identical to uploaded originals",
+    "generated_outputs": "match repeated in-memory conversions byte-for-byte",
+    "py_compile": "passed"
+  },
+  "examples": {
+    "fixtures/1.json": {
+      "output": "1.generated.xmi.xml",
+      "counts": {
+        "classes": 5,
+        "interfaces": 0,
+        "declared_attributes": 15,
+        "association_end_properties": 4,
+        "owned_attributes": 19,
+        "associations": 2,
+        "generalizations": 2,
+        "interface_realizations": 0,
+        "realizations": 0,
+        "dependencies": 0,
+        "operations": 0,
+        "input_parameters": 0,
+        "return_parameters": 0,
+        "types": 0,
+        "comments": 0
+      },
+      "warnings": [],
+      "sha256": "fec74d2fba0f6d227d855db424da3007f99959f6b0c4fb7ae8e94d68b248e327",
+      "independent_xml_checks": "passed"
+    },
+    "fixtures/expanded.json": {
+      "output": "expanded.generated.xmi.xml",
+      "counts": {
+        "classes": 5,
+        "interfaces": 2,
+        "declared_attributes": 7,
+        "association_end_properties": 6,
+        "owned_attributes": 11,
+        "associations": 3,
+        "generalizations": 2,
+        "interface_realizations": 1,
+        "realizations": 1,
+        "dependencies": 1,
+        "operations": 6,
+        "input_parameters": 3,
+        "return_parameters": 3,
+        "types": 6,
+        "comments": 1
+      },
+      "warnings": [
+        {
+          "path": "$.classes[1].attributes[2].type",
+          "message": "unknown type 'Money' preserved as a local opaque DataType"
+        },
+        {
+          "path": "$.classes[5].stereotype",
+          "message": "stereotype 'repository' preserved as an annotation; not applied as a UML stereotype"
+        },
+        {
+          "path": "$.classes[5].attributes[0].type",
+          "message": "unknown type 'Map<String, Order>' preserved as a local opaque DataType"
+        }
+      ],
+      "sha256": "ed99ce7476b792a3a3d8db262a4d1bef914274b2e16962ed9755d5eae0863206",
+      "independent_xml_checks": "passed"
+    }
+  },
+  "fixture_integrity": [
+    {
+      "original_name": "1.json",
+      "packaged_copy": "fixtures/1.json",
+      "sha256": "822ba2558483ebebd43cbf06762da0e1ea4caa59f2e07017e27c6419c8c23cad",
+      "byte_identical": true
+    },
+    {
+      "original_name": "1.xmi.xml",
+      "packaged_copy": "fixtures/1.reference.xmi.xml",
+      "sha256": "9d9660bf2b0df561d72bcce657e52da8a546c97c5d7d2bea26e876dc8305f18d",
+      "byte_identical": true
+    }
+  ],
+  "limitations": {
+    "cameo_import_tested": false,
+    "full_uml_metamodel_validation": false,
+    "saved_diagram_layout_generated": false,
+    "actual_stereotype_applications": false,
+    "macos_runtime_tested": false,
+    "windows_runtime_tested": false
+  }
+}

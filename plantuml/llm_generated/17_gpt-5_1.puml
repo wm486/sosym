@@ -1,0 +1,33 @@
+@startuml
+' Diagram ID: model<U+002D>1
+title 17<U+005F>gpt<U+002D>5<U+005F>1.json
+skinparam classAttributeIconSize 0
+hide empty members
+
+' Class ID: c1
+class "Language" as C1 {
+  {field} name : String
+  {field} numberOfSpeakers : int
+}
+
+' Class ID: c2
+class "UKEnglish" as C2 {
+}
+
+' Class ID: c3
+class "USEnglish" as C3 {
+}
+
+' Class ID: c4
+class "French" as C4 {
+  {field} dialect : String
+}
+
+' Relationship ID: r1
+C2 --|> C1
+' Relationship ID: r2
+C3 --|> C1
+' Relationship ID: r3
+C4 --|> C1
+
+@enduml

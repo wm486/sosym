@@ -1,0 +1,128 @@
+{
+  "id": "access_control_model",
+  "name": "AccessControlModel",
+  "classes": [
+    {
+      "id": "user",
+      "name": "User",
+      "type": "class",
+      "stereotype": "none",
+      "attributes": [
+        {
+          "name": "id",
+          "type": "str",
+          "visibility": "public"
+        }
+      ],
+      "methods": []
+    },
+    {
+      "id": "session",
+      "name": "Session",
+      "type": "class",
+      "stereotype": "none",
+      "attributes": [],
+      "methods": []
+    },
+    {
+      "id": "role",
+      "name": "Role",
+      "type": "class",
+      "stereotype": "none",
+      "attributes": [
+        {
+          "name": "name",
+          "type": "string",
+          "visibility": "public"
+        }
+      ],
+      "methods": []
+    },
+    {
+      "id": "permission",
+      "name": "Permission",
+      "type": "class",
+      "stereotype": "none",
+      "attributes": [],
+      "methods": []
+    },
+    {
+      "id": "object",
+      "name": "Object",
+      "type": "class",
+      "stereotype": "none",
+      "attributes": [],
+      "methods": []
+    },
+    {
+      "id": "operation",
+      "name": "Operation",
+      "type": "class",
+      "stereotype": "none",
+      "attributes": [],
+      "methods": []
+    }
+  ],
+  "relationships": [
+    {
+      "id": "user_session",
+      "name": "none",
+      "type": "association",
+      "direction": "none",
+      "source": "User",
+      "target": "Session",
+      "source_cardinality": "none",
+      "target_cardinality": "none"
+    },
+    {
+      "id": "user_role",
+      "name": "none",
+      "type": "association",
+      "direction": "none",
+      "source": "User",
+      "target": "Role",
+      "source_cardinality": "none",
+      "target_cardinality": "none"
+    },
+    {
+      "id": "role_permission",
+      "name": "none",
+      "type": "association",
+      "direction": "none",
+      "source": "Role",
+      "target": "Permission",
+      "source_cardinality": "none",
+      "target_cardinality": "none"
+    },
+    {
+      "id": "permission_object",
+      "name": "none",
+      "type": "association",
+      "direction": "none",
+      "source": "Permission",
+      "target": "Object",
+      "source_cardinality": "none",
+      "target_cardinality": "none"
+    },
+    {
+      "id": "permission_operation",
+      "name": "none",
+      "type": "association",
+      "direction": "none",
+      "source": "Permission",
+      "target": "Operation",
+      "source_cardinality": "none",
+      "target_cardinality": "none"
+    },
+    {
+      "id": "role_session",
+      "name": "none",
+      "type": "association",
+      "direction": "none",
+      "source": "Role",
+      "target": "Session",
+      "source_cardinality": "none",
+      "target_cardinality": "none"
+    }
+  ]
+}

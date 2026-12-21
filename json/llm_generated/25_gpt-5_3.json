@@ -1,0 +1,32 @@
+{
+  "id": "model-001",
+  "name": "Unnamed System",
+  "classes": [
+    {
+      "id": "class-1",
+      "name": "Company",
+      "type": "class",
+      "attributes": [],
+      "methods": []
+    },
+    {
+      "id": "class-2",
+      "name": "Division",
+      "type": "class",
+      "attributes": [],
+      "methods": []
+    }
+  ],
+  "relationships": [
+    {
+      "id": "rel-1",
+      "name": "divisions",
+      "type": "association",
+      "direction": "none",
+      "source": "Company",
+      "target": "Division",
+      "source_cardinality": "none",
+      "target_cardinality": "*"
+    }
+  ]
+}

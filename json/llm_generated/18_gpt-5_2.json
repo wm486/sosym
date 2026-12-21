@@ -1,0 +1,59 @@
+{
+  "id": "model-1",
+  "name": "",
+  "classes": [
+    {
+      "id": "c1",
+      "name": "GUILayout",
+      "type": "class",
+      "stereotype": "none",
+      "attributes": [
+        {
+          "name": "width",
+          "type": "double"
+        },
+        {
+          "name": "height",
+          "type": "double"
+        }
+      ],
+      "methods": []
+    },
+    {
+      "id": "c2",
+      "name": "Portrait Layout",
+      "type": "class",
+      "stereotype": "none",
+      "attributes": [],
+      "methods": []
+    },
+    {
+      "id": "c3",
+      "name": "Landscape Layout",
+      "type": "class",
+      "stereotype": "none",
+      "attributes": [],
+      "methods": []
+    }
+  ],
+  "relationships": [
+    {
+      "id": "r1",
+      "name": "none",
+      "type": "inheritance",
+      "direction": "none",
+      "source": "Portrait Layout",
+      "target": "GUILayout",
+      "source_cardinality": "none",
+      "target_cardinality": "none"
+    },
+    {
+      "id": "r2",
+      "name": "none",
+      "type": "inheritance",
+      "direction": "none",
+      "source": "Landscape Layout",
+      "target": "GUILayout"
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "id": "model-1",
+  "name": "Unnamed System",
+  "classes": [
+    {
+      "id": "class-1",
+      "name": "Location",
+      "type": "class",
+      "attributes": [
+        {
+          "name": "x",
+          "type": "double"
+        },
+        {
+          "name": "y",
+          "type": "double"
+        },
+        {
+          "name": "label",
+          "type": "String"
+        }
+      ],
+      "methods": []
+    }
+  ],
+  "relationships": [
+    {
+      "id": "rel-1",
+      "name": "neighbour",
+      "type": "association",
+      "direction": "none",
+      "source": "Location",
+      "target": "Location",
+      "source_cardinality": "*",
+      "target_cardinality": "*"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+@startuml
+' Diagram ID: church<U+005F>layout
+title 66<U+005F>mistral<U+002D>large<U+005F>1.json
+skinparam classAttributeIconSize 0
+hide empty members
+
+' Class ID: church
+class "Church" as C1 {
+  {field} +denomination : String
+}
+
+' Class ID: nave
+class "Nave" as C2 {
+}
+
+' Class ID: aisle
+class "Aisle" as C3 {
+}
+
+' Class ID: chair
+class "Chair" as C4 {
+}
+
+' Relationship ID: church<U+005F>nave
+C1 "1" o--> "1" C2
+' Relationship ID: church<U+005F>aisles
+C1 "1" o--> C3 : aisles
+' Relationship ID: nave<U+005F>chairs
+C2 --> C4
+' Relationship ID: aisle<U+005F>chairs
+C3 --> C4
+
+@enduml

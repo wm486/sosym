@@ -1,0 +1,25 @@
+@startuml
+' Diagram ID: model<U+002D>1
+title 7.json
+skinparam classAttributeIconSize 0
+hide empty members
+
+' Class ID: class<U+002D>Box
+class "Box" as C1 {
+  {field} box maximum weight
+}
+
+' Class ID: bmw
+class "Box Maximum Weight" as C2 {
+}
+
+' Class ID: class<U+002D>Item
+class "Item" as C3 {
+}
+
+' Relationship ID: rel<U+002D>Box<U+002D>Item
+C2 "1" -- "<U+002A>" C3
+' Relationship ID: mgw<U+002D>b
+C2 --|> C1
+
+@enduml

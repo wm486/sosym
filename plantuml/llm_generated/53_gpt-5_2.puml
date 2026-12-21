@@ -1,0 +1,46 @@
+@startuml
+' Diagram ID: model<U+002D>001
+title 53<U+005F>gpt<U+002D>5<U+005F>2.json
+skinparam classAttributeIconSize 0
+hide empty members
+
+' Class ID: class<U+002D>Student
+class "Student" as C1 {
+  {field} name
+  {field} address
+  {field} phone
+  {field} id
+  {field} mark
+}
+
+' Class ID: class<U+002D>Enrollment
+class "Enrollment" as C2 {
+  {field} marks
+}
+
+' Class ID: class<U+002D>Seminar
+class "Seminar" as C3 {
+  {field} name
+  {field} id
+  {field} fees
+}
+
+' Class ID: class<U+002D>Professor
+class "Professor" as C4 {
+  {field} name
+  {field} address
+  {field} phone
+  {field} email
+  {field} salary
+}
+
+' Relationship ID: rel<U+002D>001
+C1 "1..<U+002A>" -- "1" C2 : enrolled
+' Relationship ID: rel<U+002D>002
+C2 "1" -- "1..<U+002A>" C3 : in
+' Relationship ID: rel<U+002D>003
+C1 "0..<U+002A>" -- "0..<U+002A>" C3 : on waiting list
+' Relationship ID: rel<U+002D>004
+C4 "0..<U+002A>" -- "0..1" C3 : instructs
+
+@enduml

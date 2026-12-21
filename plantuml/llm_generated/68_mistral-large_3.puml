@@ -1,0 +1,26 @@
+@startuml
+' Diagram ID: sketch<U+005F>uml<U+005F>001
+title 68<U+005F>mistral<U+002D>large<U+005F>3.json
+skinparam classAttributeIconSize 0
+hide empty members
+
+' Class ID: class<U+005F>1
+class "Program" as C1 {
+  {field} +language : String
+}
+
+' Class ID: class<U+005F>2
+class "Procedure" as C2 {
+  {field} +sequential : boolean
+}
+
+' Class ID: class<U+005F>3
+class "Statement" as C3 {
+}
+
+' Relationship ID: rel<U+005F>1
+C1 "1" o--> C2 : procedures
+' Relationship ID: rel<U+005F>2
+C2 "1" o--> C3 : statements
+
+@enduml

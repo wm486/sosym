@@ -1,0 +1,46 @@
+{
+  "id": "uml_diagram_001",
+  "name": "",
+  "classes": [
+    {
+      "id": "class_task",
+      "name": "Task",
+      "type": "class",
+      "stereotype": "none",
+      "attributes": [
+        {
+          "name": "name",
+          "type": "string",
+          "visibility": "package"
+        }
+      ],
+      "methods": []
+    },
+    {
+      "id": "class_periodic_task",
+      "name": "Periodic Task",
+      "type": "class",
+      "stereotype": "none",
+      "attributes": [
+        {
+          "name": "periodicity",
+          "type": "string",
+          "visibility": "package"
+        }
+      ],
+      "methods": []
+    }
+  ],
+  "relationships": [
+    {
+      "id": "rel_inheritance_01",
+      "name": "none",
+      "type": "inheritance",
+      "direction": "sourceToTarget",
+      "source": "Periodic Task",
+      "target": "Task",
+      "source_cardinality": "none",
+      "target_cardinality": "none"
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+@startuml
+' Diagram ID: model<U+002D>1
+title 33<U+005F>gpt<U+002D>5<U+005F>3.json
+skinparam classAttributeIconSize 0
+hide empty members
+
+' Class ID: cls<U+002D>Student
+class "Student" as C1 {
+  {field} id : String
+  {field} name : String
+  {field} year : int
+}
+
+' Class ID: cls<U+002D>Course
+class "Course" as C2 {
+  {field} code : String
+  {field} credits : int
+}
+
+' Class ID: cls<U+002D>BScStudent
+class "BSc Student" as C3 {
+}
+
+' Class ID: cls<U+002D>MScStudent
+class "MSc Student" as C4 {
+}
+
+' Relationship ID: rel<U+002D>student<U+002D>course
+C1 "<U+002A>" -- "<U+002A>" C2 : attends
+' Relationship ID: rel<U+002D>bsc<U+002D>inherits<U+002D>student
+C3 --|> C1
+' Relationship ID: rel<U+002D>msc<U+002D>inherits<U+002D>student
+C4 --|> C1
+
+@enduml

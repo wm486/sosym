@@ -1,0 +1,52 @@
+{
+  "id": "state-transition-diagram-001",
+  "name": "State Transition Model",
+  "classes": [
+    {
+      "id": "class-state",
+      "name": "State",
+      "type": "class",
+      "attributes": [
+        {
+          "name": "name",
+          "type": "String"
+        }
+      ],
+      "methods": []
+    },
+    {
+      "id": "class-transition",
+      "name": "Transition",
+      "type": "class",
+      "attributes": [
+        {
+          "name": "trigger",
+          "type": "String"
+        }
+      ],
+      "methods": []
+    }
+  ],
+  "relationships": [
+    {
+      "id": "rel-source",
+      "name": "source",
+      "type": "association",
+      "direction": "sourceToTarget",
+      "source": "Transition",
+      "target": "State",
+      "source_cardinality": "",
+      "target_cardinality": "1"
+    },
+    {
+      "id": "rel-target",
+      "name": "target",
+      "type": "association",
+      "direction": "sourceToTarget",
+      "source": "Transition",
+      "target": "State",
+      "source_cardinality": "",
+      "target_cardinality": "1"
+    }
+  ]
+}

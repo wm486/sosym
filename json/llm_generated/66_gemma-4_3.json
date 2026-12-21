@@ -1,0 +1,76 @@
+{
+  "id": "church_model_001",
+  "name": "Church System",
+  "classes": [
+    {
+      "id": "cls_church",
+      "name": "Church",
+      "type": "class",
+      "stereotype": "none",
+      "attributes": [
+        {
+          "name": "denomination",
+          "type": "String",
+          "visibility": "public"
+        }
+      ],
+      "methods": []
+    },
+    {
+      "id": "cls_nave",
+      "name": "Nave",
+      "type": "class",
+      "stereotype": "none",
+      "attributes": [],
+      "methods": []
+    },
+    {
+      "id": "cls_aisle",
+      "name": "Aisle",
+      "type": "class",
+      "stereotype": "none",
+      "attributes": [],
+      "methods": []
+    },
+    {
+      "id": "cls_chair",
+      "name": "Chair",
+      "type": "class",
+      "stereotype": "none",
+      "attributes": [],
+      "methods": []
+    }
+  ],
+  "relationships": [
+    {
+      "id": "rel_church_nave",
+      "name": "none",
+      "type": "association",
+      "direction": "sourceToTarget",
+      "source": "Church",
+      "target": "Nave",
+      "source_cardinality": "1",
+      "target_cardinality": "1"
+    },
+    {
+      "id": "rel_church_aisle",
+      "name": "aisles",
+      "type": "association",
+      "direction": "sourceToTarget",
+      "source": "Church",
+      "target": "Aisle",
+      "source_cardinality": "1",
+      "target_cardinality": ""
+    },
+    {
+      "id": "rel_church_chair",
+      "name": "none",
+      "type": "association",
+      "direction": "sourceToTarget",
+      "source": "Church",
+      "target": "Chair",
+      "source_cardinality": "1",
+      "target_cardinality": "1"
+    }
+  ]
+}

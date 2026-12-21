@@ -1,0 +1,52 @@
+{
+  "id": "sketch_uml_001",
+  "name": "Box Item Diagram",
+  "classes": [
+    {
+      "id": "class_1",
+      "name": "Box",
+      "type": "class",
+      "stereotype": "none",
+      "attributes": [],
+      "methods": []
+    },
+    {
+      "id": "class_2",
+      "name": "BoxMaximumWeight",
+      "type": "class",
+      "stereotype": "none",
+      "attributes": [],
+      "methods": []
+    },
+    {
+      "id": "class_3",
+      "name": "Item",
+      "type": "class",
+      "stereotype": "none",
+      "attributes": [],
+      "methods": []
+    }
+  ],
+  "relationships": [
+    {
+      "id": "rel_1",
+      "name": "none",
+      "type": "inheritance",
+      "direction": "sourceToTarget",
+      "source": "BoxMaximumWeight",
+      "target": "Box",
+      "source_cardinality": "none",
+      "target_cardinality": "none"
+    },
+    {
+      "id": "rel_2",
+      "name": "none",
+      "type": "association",
+      "direction": "none",
+      "source": "BoxMaximumWeight",
+      "target": "Item",
+      "source_cardinality": "1",
+      "target_cardinality": ""
+    }
+  ]
+}

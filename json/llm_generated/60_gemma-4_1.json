@@ -1,0 +1,80 @@
+{
+  "id": "system_001",
+  "name": "Real Estate System",
+  "classes": [
+    {
+      "id": "class_property",
+      "name": "Property",
+      "type": "class",
+      "stereotype": "none",
+      "attributes": [
+        {
+          "name": "price",
+          "type": "double",
+          "visibility": "public"
+        },
+        {
+          "name": "postcode",
+          "type": "String",
+          "visibility": "public"
+        }
+      ],
+      "methods": []
+    },
+    {
+      "id": "class_vendor",
+      "name": "Vendor",
+      "type": "class",
+      "stereotype": "none",
+      "attributes": [
+        {
+          "name": "name",
+          "type": "String",
+          "visibility": "public"
+        }
+      ],
+      "methods": []
+    },
+    {
+      "id": "class_estate_agent",
+      "name": "Estate Agent",
+      "type": "class",
+      "stereotype": "none",
+      "attributes": [
+        {
+          "name": "name",
+          "type": "String",
+          "visibility": "public"
+        },
+        {
+          "name": "email",
+          "type": "String",
+          "visibility": "public"
+        }
+      ],
+      "methods": []
+    }
+  ],
+  "relationships": [
+    {
+      "id": "rel_property_vendor",
+      "name": "sells",
+      "type": "association",
+      "direction": "none",
+      "source": "Property",
+      "target": "Vendor",
+      "source_cardinality": "",
+      "target_cardinality": ""
+    },
+    {
+      "id": "rel_property_agent",
+      "name": "listings",
+      "type": "association",
+      "direction": "none",
+      "source": "Property",
+      "target": "Estate Agent",
+      "source_cardinality": "",
+      "target_cardinality": "0..1"
+    }
+  ]
+}

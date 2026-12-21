@@ -1,0 +1,122 @@
+{
+  "id": "model-001",
+  "name": "",
+  "classes": [
+    {
+      "id": "cls-publication",
+      "name": "Publication",
+      "type": "class",
+      "attributes": [
+        {
+          "name": "title",
+          "type": "string"
+        }
+      ],
+      "methods": []
+    },
+    {
+      "id": "cls-paperback",
+      "name": "Paperback",
+      "type": "class",
+      "attributes": [
+        {
+          "name": "id",
+          "type": "int"
+        }
+      ],
+      "methods": []
+    },
+    {
+      "id": "cls-hardcover",
+      "name": "Hardcover",
+      "type": "class",
+      "attributes": [
+        {
+          "name": "id",
+          "type": "int"
+        }
+      ],
+      "methods": []
+    },
+    {
+      "id": "cls-compilation",
+      "name": "Compilation",
+      "type": "class",
+      "attributes": [
+        {
+          "name": "id",
+          "type": "int"
+        },
+        {
+          "name": "pages",
+          "type": "int"
+        }
+      ],
+      "methods": []
+    },
+    {
+      "id": "cls-sweeping",
+      "name": "Sweeping",
+      "type": "class",
+      "attributes": [
+        {
+          "name": "id",
+          "type": "int"
+        },
+        {
+          "name": "pages",
+          "type": "int"
+        }
+      ],
+      "methods": []
+    }
+  ],
+  "relationships": [
+    {
+      "id": "rel-pub-paperback",
+      "type": "association",
+      "direction": "none",
+      "source": "Publication",
+      "target": "Paperback",
+      "source_cardinality": "1",
+      "target_cardinality": "n"
+    },
+    {
+      "id": "rel-pub-hardcover",
+      "type": "association",
+      "direction": "none",
+      "source": "Publication",
+      "target": "Hardcover",
+      "source_cardinality": "1",
+      "target_cardinality": "n"
+    },
+    {
+      "id": "rel-compilation-paperback",
+      "type": "inheritance",
+      "direction": "sourceToTarget",
+      "source": "Compilation",
+      "target": "Paperback"
+    },
+    {
+      "id": "rel-compilation-hardcover",
+      "type": "inheritance",
+      "direction": "sourceToTarget",
+      "source": "Compilation",
+      "target": "Hardcover"
+    },
+    {
+      "id": "rel-sweeping-paperback",
+      "type": "inheritance",
+      "direction": "sourceToTarget",
+      "source": "Sweeping",
+      "target": "Paperback"
+    },
+    {
+      "id": "rel-sweeping-hardcover",
+      "type": "inheritance",
+      "direction": "sourceToTarget",
+      "source": "Sweeping",
+      "target": "Hardcover"
+    }
+  ]
+}

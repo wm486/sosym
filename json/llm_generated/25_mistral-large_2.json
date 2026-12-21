@@ -1,0 +1,34 @@
+{
+  "id": "diagram_001",
+  "name": "CompanyStructure",
+  "classes": [
+    {
+      "id": "class_001",
+      "name": "Company",
+      "type": "class",
+      "stereotype": "none",
+      "attributes": [],
+      "methods": []
+    },
+    {
+      "id": "class_002",
+      "name": "Division",
+      "type": "class",
+      "stereotype": "none",
+      "attributes": [],
+      "methods": []
+    }
+  ],
+  "relationships": [
+    {
+      "id": "rel_001",
+      "name": "divisions",
+      "type": "aggregation",
+      "direction": "sourceToTarget",
+      "source": "Company",
+      "target": "Division",
+      "source_cardinality": "1",
+      "target_cardinality": ""
+    }
+  ]
+}

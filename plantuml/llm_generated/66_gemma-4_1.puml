@@ -1,0 +1,31 @@
+@startuml
+' Diagram ID: system<U+005F>01
+title 66<U+005F>gemma<U+002D>4<U+005F>1.json
+skinparam classAttributeIconSize 0
+hide empty members
+
+' Class ID: class<U+005F>01
+class "Church" as C1 {
+  {field} +denomination : String
+}
+
+' Class ID: class<U+005F>02
+class "Nave" as C2 {
+}
+
+' Class ID: class<U+005F>03
+class "Chair" as C3 {
+}
+
+' Class ID: class<U+005F>04
+class "Aisle" as C4 {
+}
+
+' Relationship ID: rel<U+005F>01
+C1 "1" -- "1" C2
+' Relationship ID: rel<U+005F>02
+C1 "1" -- "1" C3
+' Relationship ID: rel<U+005F>03
+C1 "1" -- C4 : aisles
+
+@enduml

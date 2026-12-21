@@ -1,0 +1,26 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<xmi:XMI xmlns:xmi="http://www.omg.org/spec/XMI/20131001" xmlns:uml="http://www.omg.org/spec/UML/20131001" xmlns:StandardProfile="http://www.omg.org/spec/UML/20131001/StandardProfile">
+  <uml:Model xmi:type="uml:Model" xmi:id="_m163f09cc06cd7d319651df47eb1cce75_model" name="30_mistral-large_1.json">
+    <packagedElement xmi:type="uml:Class" xmi:id="_m163f09cc06cd7d319651df47eb1cce75_class_1" name="Order">
+      <ownedAttribute xmi:type="uml:Property" xmi:id="_m163f09cc06cd7d319651df47eb1cce75_class_1_attribute_1" name="orderNumber" visibility="private" type="_m163f09cc06cd7d319651df47eb1cce75_type_1" />
+      <ownedAttribute xmi:type="uml:Property" xmi:id="_m163f09cc06cd7d319651df47eb1cce75_class_1_attribute_2" name="total" visibility="private" type="_m163f09cc06cd7d319651df47eb1cce75_type_2" />
+      <ownedAttribute xmi:type="uml:Property" xmi:id="_m163f09cc06cd7d319651df47eb1cce75_aggregation_1_target_end" visibility="private" type="_m163f09cc06cd7d319651df47eb1cce75_class_2" association="_m163f09cc06cd7d319651df47eb1cce75_aggregation_1" aggregation="shared" />
+    </packagedElement>
+    <packagedElement xmi:type="uml:Class" xmi:id="_m163f09cc06cd7d319651df47eb1cce75_class_2" name="Item">
+      <ownedAttribute xmi:type="uml:Property" xmi:id="_m163f09cc06cd7d319651df47eb1cce75_class_2_attribute_1" name="item" visibility="private" type="_m163f09cc06cd7d319651df47eb1cce75_type_1" />
+      <ownedAttribute xmi:type="uml:Property" xmi:id="_m163f09cc06cd7d319651df47eb1cce75_class_2_attribute_2" name="quantity" visibility="private" type="_m163f09cc06cd7d319651df47eb1cce75_type_3" />
+      <ownedAttribute xmi:type="uml:Property" xmi:id="_m163f09cc06cd7d319651df47eb1cce75_class_2_attribute_3" name="price" visibility="private" type="_m163f09cc06cd7d319651df47eb1cce75_type_2" />
+    </packagedElement>
+    <packagedElement xmi:type="uml:PrimitiveType" xmi:id="_m163f09cc06cd7d319651df47eb1cce75_type_1" name="String" />
+    <packagedElement xmi:type="uml:PrimitiveType" xmi:id="_m163f09cc06cd7d319651df47eb1cce75_type_2" name="Real" />
+    <packagedElement xmi:type="uml:PrimitiveType" xmi:id="_m163f09cc06cd7d319651df47eb1cce75_type_3" name="Integer" />
+    <packagedElement xmi:type="uml:Association" xmi:id="_m163f09cc06cd7d319651df47eb1cce75_aggregation_1" name="items">
+      <memberEnd xmi:idref="_m163f09cc06cd7d319651df47eb1cce75_aggregation_1_target_end" />
+      <memberEnd xmi:idref="_m163f09cc06cd7d319651df47eb1cce75_aggregation_1_source_end" />
+      <ownedEnd xmi:type="uml:Property" xmi:id="_m163f09cc06cd7d319651df47eb1cce75_aggregation_1_source_end" visibility="private" type="_m163f09cc06cd7d319651df47eb1cce75_class_1" association="_m163f09cc06cd7d319651df47eb1cce75_aggregation_1" aggregation="none">
+        <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_m163f09cc06cd7d319651df47eb1cce75_aggregation_1_source_end_lower" value="1" />
+        <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_m163f09cc06cd7d319651df47eb1cce75_aggregation_1_source_end_upper" value="1" />
+      </ownedEnd>
+    </packagedElement>
+  </uml:Model>
+</xmi:XMI>

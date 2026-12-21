@@ -1,0 +1,26 @@
+@startuml
+' Diagram ID: composite<U+005F>pattern<U+005F>model
+title 52<U+005F>gemma<U+002D>4<U+005F>2.json
+skinparam classAttributeIconSize 0
+hide empty members
+
+' Class ID: class<U+005F>component
+class "Component" as C1 {
+}
+
+' Class ID: class<U+005F>leaf
+class "Leaf" as C2 {
+}
+
+' Class ID: class<U+005F>composite
+class "Composite" as C3 {
+}
+
+' Relationship ID: rel<U+005F>leaf<U+005F>inheritance
+C2 --|> C1
+' Relationship ID: rel<U+005F>composite<U+005F>inheritance
+C3 --|> C1
+' Relationship ID: rel<U+005F>composite<U+005F>association
+C3 "1" -- "0.." C1 : child
+
+@enduml

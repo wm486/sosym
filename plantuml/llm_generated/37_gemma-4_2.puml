@@ -1,0 +1,25 @@
+@startuml
+' Diagram ID: uml<U+005F>model<U+005F>001
+title 37<U+005F>gemma<U+002D>4<U+005F>2.json
+skinparam classAttributeIconSize 0
+hide empty members
+
+' Class ID: class<U+005F>engine
+class "Engine" as C1 {
+  {field} +rpm : int
+}
+
+' Class ID: class<U+005F>temp<U+005F>sensor
+class "Temperature Sensor" as C2 {
+}
+
+' Class ID: class<U+005F>display
+class "Display" as C3 {
+}
+
+' Relationship ID: rel<U+005F>engine<U+005F>sensor
+C1 "1" -- "1" C2 : owner
+' Relationship ID: rel<U+005F>engine<U+005F>display
+C1 "1" -- "1" C3 : owner
+
+@enduml

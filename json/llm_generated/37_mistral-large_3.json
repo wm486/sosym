@@ -1,0 +1,83 @@
+{
+  "id": "uml_sketch_001",
+  "name": "SensorSystem",
+  "classes": [
+    {
+      "id": "class_1",
+      "name": "Sensor",
+      "type": "class",
+      "stereotype": "none",
+      "attributes": [
+        {
+          "name": "sensow",
+          "type": "unknown",
+          "visibility": "private"
+        }
+      ],
+      "methods": [
+        {
+          "name": "getValue",
+          "returnType": "unknown",
+          "visibility": "public",
+          "parameters": []
+        }
+      ]
+    },
+    {
+      "id": "class_2",
+      "name": "Owned",
+      "type": "interface",
+      "stereotype": "none",
+      "attributes": [],
+      "methods": [
+        {
+          "name": "getOwner",
+          "returnType": "unknown",
+          "visibility": "public",
+          "parameters": []
+        },
+        {
+          "name": "setOwner",
+          "returnType": "void",
+          "visibility": "public",
+          "parameters": [
+            {
+              "name": "o",
+              "type": "unknown"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "class_3",
+      "name": "Display",
+      "type": "class",
+      "stereotype": "none",
+      "attributes": [],
+      "methods": []
+    }
+  ],
+  "relationships": [
+    {
+      "id": "rel_1",
+      "name": "none",
+      "type": "inheritance",
+      "direction": "sourceToTarget",
+      "source": "Sensor",
+      "target": "Owned",
+      "source_cardinality": "none",
+      "target_cardinality": "none"
+    },
+    {
+      "id": "rel_2",
+      "name": "none",
+      "type": "association",
+      "direction": "sourceToTarget",
+      "source": "Owned",
+      "target": "Display",
+      "source_cardinality": "1",
+      "target_cardinality": "1.."
+    }
+  ]
+}

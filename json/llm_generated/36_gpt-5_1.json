@@ -1,0 +1,234 @@
+{
+  "id": "model-1",
+  "name": "",
+  "classes": [
+    {
+      "id": "c1",
+      "name": "Manager",
+      "type": "class",
+      "attributes": [
+        {
+          "name": "name",
+          "type": "string"
+        },
+        {
+          "name": "id",
+          "type": "int"
+        },
+        {
+          "name": "phone",
+          "type": "int"
+        },
+        {
+          "name": "location",
+          "type": "string"
+        }
+      ],
+      "methods": []
+    },
+    {
+      "id": "c2",
+      "name": "Guest",
+      "type": "class",
+      "attributes": [
+        {
+          "name": "name",
+          "type": "string"
+        },
+        {
+          "name": "id",
+          "type": "int"
+        },
+        {
+          "name": "phone",
+          "type": "string"
+        },
+        {
+          "name": "address",
+          "type": "string"
+        },
+        {
+          "name": "room",
+          "type": "int"
+        }
+      ],
+      "methods": []
+    },
+    {
+      "id": "c3",
+      "name": "Inventory",
+      "type": "class",
+      "attributes": [
+        {
+          "name": "type",
+          "type": "str"
+        },
+        {
+          "name": "status",
+          "type": "str"
+        }
+      ],
+      "methods": []
+    },
+    {
+      "id": "c4",
+      "name": "Rooms",
+      "type": "class",
+      "attributes": [
+        {
+          "name": "number",
+          "type": "int"
+        },
+        {
+          "name": "location",
+          "type": "string"
+        }
+      ],
+      "methods": []
+    },
+    {
+      "id": "c5",
+      "name": "Food",
+      "type": "class",
+      "attributes": [
+        {
+          "name": "Id"
+        },
+        {
+          "name": "name"
+        }
+      ],
+      "methods": []
+    },
+    {
+      "id": "c6",
+      "name": "Chef",
+      "type": "class",
+      "attributes": [
+        {
+          "name": "name",
+          "type": "str"
+        },
+        {
+          "name": "id",
+          "type": "int"
+        },
+        {
+          "name": "location",
+          "type": "str"
+        }
+      ],
+      "methods": []
+    },
+    {
+      "id": "c7",
+      "name": "Housekeeping",
+      "type": "class",
+      "attributes": [
+        {
+          "name": "name",
+          "type": "string"
+        },
+        {
+          "name": "id",
+          "type": "int"
+        }
+      ],
+      "methods": []
+    },
+    {
+      "id": "c8",
+      "name": "Receptionist",
+      "type": "class",
+      "attributes": [
+        {
+          "name": "name",
+          "type": "string"
+        },
+        {
+          "name": "id",
+          "type": "int"
+        },
+        {
+          "name": "number",
+          "type": "string"
+        },
+        {
+          "name": "location",
+          "type": "string"
+        }
+      ],
+      "methods": []
+    },
+    {
+      "id": "c9",
+      "name": "Bill",
+      "type": "class",
+      "attributes": [
+        {
+          "name": "number",
+          "type": "int"
+        },
+        {
+          "name": "guestName",
+          "type": "str"
+        }
+      ],
+      "methods": []
+    }
+  ],
+  "relationships": [
+    {
+      "id": "r1",
+      "name": "none",
+      "type": "association",
+      "direction": "none",
+      "source": "Manager",
+      "target": "Guest",
+      "target_cardinality": "*"
+    },
+    {
+      "id": "r2",
+      "name": "none",
+      "type": "association",
+      "direction": "none",
+      "source": "Manager",
+      "target": "Inventory"
+    },
+    {
+      "id": "r3",
+      "name": "none",
+      "type": "association",
+      "direction": "none",
+      "source": "Guest",
+      "target": "Rooms"
+    },
+    {
+      "id": "r4",
+      "name": "none",
+      "type": "association",
+      "direction": "none",
+      "source": "Receptionist",
+      "target": "Bill",
+      "target_cardinality": "0..*"
+    },
+    {
+      "id": "r5",
+      "name": "none",
+      "type": "association",
+      "direction": "none",
+      "source": "Chef",
+      "target": "Food",
+      "source_cardinality": "1..*",
+      "target_cardinality": "1..*"
+    },
+    {
+      "id": "r6",
+      "name": "none",
+      "type": "association",
+      "direction": "none",
+      "source": "Food",
+      "target": "Housekeeping"
+    }
+  ]
+}

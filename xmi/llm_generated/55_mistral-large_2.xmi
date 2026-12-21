@@ -1,0 +1,38 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<xmi:XMI xmlns:xmi="http://www.omg.org/spec/XMI/20131001" xmlns:uml="http://www.omg.org/spec/UML/20131001" xmlns:StandardProfile="http://www.omg.org/spec/UML/20131001/StandardProfile">
+  <uml:Model xmi:type="uml:Model" xmi:id="_m038d8016270e1eac29da48d7302c3799_model" name="55_mistral-large_2.json">
+    <packagedElement xmi:type="uml:Class" xmi:id="_m038d8016270e1eac29da48d7302c3799_class_1" name="User">
+      <ownedAttribute xmi:type="uml:Property" xmi:id="_m038d8016270e1eac29da48d7302c3799_class_1_attribute_1" name="creationDate" visibility="public" type="_m038d8016270e1eac29da48d7302c3799_type_1" />
+      <ownedAttribute xmi:type="uml:Property" xmi:id="_m038d8016270e1eac29da48d7302c3799_class_1_attribute_2" name="profilePicture" visibility="public" type="_m038d8016270e1eac29da48d7302c3799_type_2" />
+      <ownedAttribute xmi:type="uml:Property" xmi:id="_m038d8016270e1eac29da48d7302c3799_class_1_attribute_3" name="name" visibility="public" type="_m038d8016270e1eac29da48d7302c3799_type_3" />
+      <ownedAttribute xmi:type="uml:Property" xmi:id="_m038d8016270e1eac29da48d7302c3799_class_1_attribute_4" name="surname" visibility="public" type="_m038d8016270e1eac29da48d7302c3799_type_3" />
+      <ownedAttribute xmi:type="uml:Property" xmi:id="_m038d8016270e1eac29da48d7302c3799_class_1_attribute_5" name="dateOfBirth" visibility="public" type="_m038d8016270e1eac29da48d7302c3799_type_1" />
+      <ownedAttribute xmi:type="uml:Property" xmi:id="_m038d8016270e1eac29da48d7302c3799_class_1_attribute_6" name="sex" visibility="public" type="_m038d8016270e1eac29da48d7302c3799_type_3" />
+      <ownedAttribute xmi:type="uml:Property" xmi:id="_m038d8016270e1eac29da48d7302c3799_class_1_attribute_7" name="email" visibility="public" type="_m038d8016270e1eac29da48d7302c3799_type_3" />
+      <ownedAttribute xmi:type="uml:Property" xmi:id="_m038d8016270e1eac29da48d7302c3799_class_1_attribute_8" name="phone" visibility="public" type="_m038d8016270e1eac29da48d7302c3799_type_3" />
+      <ownedAttribute xmi:type="uml:Property" xmi:id="_m038d8016270e1eac29da48d7302c3799_class_1_attribute_9" name="address" visibility="public" type="_m038d8016270e1eac29da48d7302c3799_type_3" />
+    </packagedElement>
+    <packagedElement xmi:type="uml:Class" xmi:id="_m038d8016270e1eac29da48d7302c3799_class_2" name="Admin">
+      <generalization xmi:type="uml:Generalization" xmi:id="_m038d8016270e1eac29da48d7302c3799_inheritance_1" general="_m038d8016270e1eac29da48d7302c3799_class_1" />
+    </packagedElement>
+    <packagedElement xmi:type="uml:Class" xmi:id="_m038d8016270e1eac29da48d7302c3799_class_3" name="Staff">
+      <generalization xmi:type="uml:Generalization" xmi:id="_m038d8016270e1eac29da48d7302c3799_inheritance_2" general="_m038d8016270e1eac29da48d7302c3799_class_1" />
+    </packagedElement>
+    <packagedElement xmi:type="uml:Class" xmi:id="_m038d8016270e1eac29da48d7302c3799_class_4" name="Nurse">
+      <generalization xmi:type="uml:Generalization" xmi:id="_m038d8016270e1eac29da48d7302c3799_inheritance_3" general="_m038d8016270e1eac29da48d7302c3799_class_3" />
+    </packagedElement>
+    <packagedElement xmi:type="uml:Class" xmi:id="_m038d8016270e1eac29da48d7302c3799_class_5" name="Assistant">
+      <generalization xmi:type="uml:Generalization" xmi:id="_m038d8016270e1eac29da48d7302c3799_inheritance_4" general="_m038d8016270e1eac29da48d7302c3799_class_3" />
+    </packagedElement>
+    <packagedElement xmi:type="uml:Class" xmi:id="_m038d8016270e1eac29da48d7302c3799_class_6" name="Doctor">
+      <generalization xmi:type="uml:Generalization" xmi:id="_m038d8016270e1eac29da48d7302c3799_inheritance_5" general="_m038d8016270e1eac29da48d7302c3799_class_3" />
+    </packagedElement>
+    <packagedElement xmi:type="uml:Class" xmi:id="_m038d8016270e1eac29da48d7302c3799_class_7" name="Patient">
+      <generalization xmi:type="uml:Generalization" xmi:id="_m038d8016270e1eac29da48d7302c3799_inheritance_6" general="_m038d8016270e1eac29da48d7302c3799_class_1" />
+    </packagedElement>
+    <packagedElement xmi:type="uml:Class" xmi:id="_m038d8016270e1eac29da48d7302c3799_class_8" name="Transport" />
+    <packagedElement xmi:type="uml:DataType" xmi:id="_m038d8016270e1eac29da48d7302c3799_type_1" name="Date" />
+    <packagedElement xmi:type="uml:DataType" xmi:id="_m038d8016270e1eac29da48d7302c3799_type_2" name="Image" />
+    <packagedElement xmi:type="uml:PrimitiveType" xmi:id="_m038d8016270e1eac29da48d7302c3799_type_3" name="String" />
+  </uml:Model>
+</xmi:XMI>

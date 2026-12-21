@@ -1,0 +1,138 @@
+{
+  "id": "order_payment_model",
+  "name": "Order Payment Model",
+  "classes": [
+    {
+      "id": "order",
+      "name": "Order",
+      "type": "class",
+      "stereotype": "none",
+      "attributes": [
+        {
+          "name": "date",
+          "type": "string",
+          "visibility": "package"
+        },
+        {
+          "name": "status",
+          "type": "string",
+          "visibility": "package"
+        }
+      ],
+      "methods": []
+    },
+    {
+      "id": "payment",
+      "name": "Payment",
+      "type": "class",
+      "stereotype": "none",
+      "attributes": [
+        {
+          "name": "amount",
+          "type": "double",
+          "visibility": "package"
+        }
+      ],
+      "methods": []
+    },
+    {
+      "id": "cash",
+      "name": "Cash",
+      "type": "class",
+      "stereotype": "none",
+      "attributes": [
+        {
+          "name": "cash",
+          "type": "double",
+          "visibility": "package"
+        }
+      ],
+      "methods": []
+    },
+    {
+      "id": "check",
+      "name": "Check",
+      "type": "class",
+      "stereotype": "none",
+      "attributes": [
+        {
+          "name": "name",
+          "type": "string",
+          "visibility": "package"
+        },
+        {
+          "name": "id",
+          "type": "string",
+          "visibility": "package"
+        }
+      ],
+      "methods": []
+    },
+    {
+      "id": "credit",
+      "name": "Credit",
+      "type": "class",
+      "stereotype": "none",
+      "attributes": [
+        {
+          "name": "number",
+          "type": "string",
+          "visibility": "package"
+        },
+        {
+          "name": "type",
+          "type": "string",
+          "visibility": "package"
+        },
+        {
+          "name": "date",
+          "type": "string",
+          "visibility": "package"
+        }
+      ],
+      "methods": []
+    }
+  ],
+  "relationships": [
+    {
+      "id": "payment_inheritance",
+      "name": "none",
+      "type": "inheritance",
+      "direction": "none",
+      "source": "Cash",
+      "target": "Payment",
+      "source_cardinality": "none",
+      "target_cardinality": "none"
+    },
+    {
+      "id": "payment_inheritance_check",
+      "name": "none",
+      "type": "inheritance",
+      "direction": "none",
+      "source": "Check",
+      "target": "Payment",
+      "source_cardinality": "none",
+      "target_cardinality": "none"
+    },
+    {
+      "id": "payment_inheritance_credit",
+      "name": "none",
+      "type": "inheritance",
+      "direction": "none",
+      "source": "Credit",
+      "target": "Payment",
+      "source_cardinality": "none",
+      "target_cardinality": "none"
+    },
+    {
+      "id": "order_payment_association",
+      "name": "none",
+      "type": "association",
+      "direction": "sourceToTarget",
+      "source": "Order",
+      "target": "Payment",
+      "source_cardinality": "1",
+      "target_cardinality": "1"
+    }
+  ]
+}

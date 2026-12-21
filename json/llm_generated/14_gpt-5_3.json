@@ -1,0 +1,40 @@
+{
+  "id": "model-1",
+  "name": "",
+  "classes": [
+    {
+      "id": "class-Task",
+      "name": "Task",
+      "type": "class",
+      "attributes": [
+        {
+          "name": "name",
+          "type": "string"
+        }
+      ],
+      "methods": []
+    },
+    {
+      "id": "class-PeriodicTask",
+      "name": "Periodic Task",
+      "type": "class",
+      "attributes": [
+        {
+          "name": "periodicity",
+          "type": "String",
+          "visibility": "private"
+        }
+      ],
+      "methods": []
+    }
+  ],
+  "relationships": [
+    {
+      "id": "rel-1",
+      "type": "inheritance",
+      "direction": "sourceToTarget",
+      "source": "Periodic Task",
+      "target": "Task"
+    }
+  ]
+}

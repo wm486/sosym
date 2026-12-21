@@ -1,0 +1,80 @@
+{
+  "id": "uml-1",
+  "name": "",
+  "classes": [
+    {
+      "id": "cls-SystemUser",
+      "name": "SystemUser",
+      "type": "class",
+      "stereotype": "none",
+      "attributes": [
+        {
+          "name": "code",
+          "type": "integer"
+        }
+      ],
+      "methods": []
+    },
+    {
+      "id": "cls-Customer",
+      "name": "Customer",
+      "type": "class",
+      "stereotype": "none",
+      "attributes": [
+        {
+          "name": "customerNo",
+          "type": "String"
+        },
+        {
+          "name": "loyaltyCard",
+          "type": "Boolean"
+        }
+      ],
+      "methods": []
+    },
+    {
+      "id": "cls-Staff",
+      "name": "Staff",
+      "type": "class",
+      "stereotype": "none",
+      "attributes": [
+        {
+          "name": "staffId",
+          "type": "String"
+        }
+      ],
+      "methods": []
+    },
+    {
+      "id": "cls-Administrator",
+      "name": "Administrator",
+      "type": "class",
+      "stereotype": "none",
+      "attributes": [],
+      "methods": []
+    }
+  ],
+  "relationships": [
+    {
+      "id": "rel-1",
+      "type": "inheritance",
+      "direction": "sourceToTarget",
+      "source": "Customer",
+      "target": "SystemUser"
+    },
+    {
+      "id": "rel-2",
+      "type": "inheritance",
+      "direction": "sourceToTarget",
+      "source": "Staff",
+      "target": "SystemUser"
+    },
+    {
+      "id": "rel-3",
+      "type": "inheritance",
+      "direction": "sourceToTarget",
+      "source": "Administrator",
+      "target": "SystemUser"
+    }
+  ]
+}

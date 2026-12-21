@@ -1,0 +1,33 @@
+@startuml
+' Diagram ID: uml<U+002D>diagram<U+002D>001
+title 43<U+005F>qwen3<U+002D>vl<U+005F>3.json
+skinparam classAttributeIconSize 0
+hide empty members
+
+' Class ID: class<U+002D>1
+class "StockManager" as C1 {
+}
+
+' Class ID: class<U+002D>2
+class "Part" as C2 {
+  {field} -name : string
+}
+
+' Class ID: class<U+002D>3
+class "BasicPart" as C3 {
+  {field} -unitPrice : double
+}
+
+' Class ID: class<U+002D>4
+class "CompoundPart" as C4 {
+  {field} -cost : double
+}
+
+' Relationship ID: rel<U+002D>1
+C1 "0..1" -- C2
+' Relationship ID: rel<U+002D>2
+C3 --|> C2
+' Relationship ID: rel<U+002D>3
+C4 --|> C2
+
+@enduml

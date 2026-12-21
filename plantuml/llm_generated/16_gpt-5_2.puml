@@ -1,0 +1,28 @@
+@startuml
+' Diagram ID: model<U+002D>1
+title 16<U+005F>gpt<U+002D>5<U+005F>2.json
+skinparam classAttributeIconSize 0
+hide empty members
+
+' Class ID: cls1
+class "BankAccount" as C1 {
+  {field} owner : string
+  {field} balance : float
+}
+
+' Class ID: cls2
+class "CheckingAccount" as C2 {
+  {field} fee : double
+}
+
+' Class ID: cls3
+class "SavingsAccount" as C3 {
+  {field} rate : float
+}
+
+' Relationship ID: rel1
+C2 --|> C1
+' Relationship ID: rel2
+C3 --|> C1
+
+@enduml

@@ -1,0 +1,86 @@
+@startuml
+' Diagram ID: model<U+002D>1
+title 38.json
+skinparam classAttributeIconSize 0
+hide empty members
+
+' Class ID: cls1
+class "Web User" as C1 {
+  {field} Id : string
+  {field} password : string
+  {field} state : UserState
+}
+
+' Class ID: cls2
+class "Customer" as C2 {
+  {field} id : string
+  {field} address : string
+  {field} phone : Phone
+  {field} email : string
+}
+
+' Class ID: cls3
+class "Shopping Cart" as C3 {
+  {field} date : string
+}
+
+' Class ID: cls4
+class "Account" as C4 {
+  {field} id : string
+  {field} address
+  {field} isClosed : boolean
+  {field} openDate
+  {field} closedDate
+}
+
+' Class ID: cls5
+class "Payment" as C5 {
+  {field} id : string
+  {field} paidDate
+  {field} total
+  {field} details
+}
+
+' Class ID: cls6
+class "Line Item" as C6 {
+  {field} quantity
+  {field} price
+}
+
+' Class ID: cls7
+class "Order" as C7 {
+  {field} number
+  {field} date
+  {field} shippedDate
+  {field} address
+  {field} status
+  {field} total
+}
+
+' Class ID: cls8
+class "Product" as C8 {
+  {field} Id
+  {field} name
+  {field} Supplier
+}
+
+' Relationship ID: rel1
+C1 "0..1" -- "1" C2
+' Relationship ID: rel2
+C1 "1" -- "0..1" C3
+' Relationship ID: rel3
+C3 "1" -- "1" C4
+' Relationship ID: rel4
+C2 "1" -- "1" C4
+' Relationship ID: rel5
+C4 "1" -- "<U+002A>" C7
+' Relationship ID: rel6
+C7 "1" -- "<U+002A>" C6
+' Relationship ID: rel7
+C8 "1" -- "<U+002A>" C6
+' Relationship ID: rel8
+C7 "1" -- "<U+002A>" C5
+' Relationship ID: rel9
+C4 "1" -- "0..1" C5
+
+@enduml

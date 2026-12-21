@@ -1,0 +1,52 @@
+{
+  "id": "system_01",
+  "name": "Habitante System",
+  "classes": [
+    {
+      "id": "class_01",
+      "name": "Habitante",
+      "type": "class",
+      "stereotype": "none",
+      "attributes": [],
+      "methods": []
+    },
+    {
+      "id": "class_02",
+      "name": "Aldeano",
+      "type": "class",
+      "stereotype": "none",
+      "attributes": [],
+      "methods": []
+    },
+    {
+      "id": "class_03",
+      "name": "Guerrero",
+      "type": "class",
+      "stereotype": "none",
+      "attributes": [],
+      "methods": []
+    }
+  ],
+  "relationships": [
+    {
+      "id": "rel_01",
+      "name": "none",
+      "type": "inheritance",
+      "direction": "sourceToTarget",
+      "source": "Aldeano",
+      "target": "Habitante",
+      "source_cardinality": "none",
+      "target_cardinality": "none"
+    },
+    {
+      "id": "rel_02",
+      "name": "none",
+      "type": "inheritance",
+      "direction": "sourceToTarget",
+      "source": "Guerrero",
+      "target": "Habitante",
+      "source_cardinality": "none",
+      "target_cardinality": "none"
+    }
+  ]
+}

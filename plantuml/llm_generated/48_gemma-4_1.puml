@@ -1,0 +1,36 @@
+@startuml
+' Diagram ID: uml<U+005F>model<U+005F>001
+title 48<U+005F>gemma<U+002D>4<U+005F>1.json
+skinparam classAttributeIconSize 0
+hide empty members
+
+' Class ID: class<U+005F>account<U+005F>holder
+class "AccountHolder" as C1 {
+  {field} +id : int
+  {field} +address : str
+}
+
+' Class ID: class<U+005F>account
+class "Account" as C2 {
+  {field} +balance : float
+}
+
+' Class ID: class<U+005F>individual<U+005F>holder
+class "IndividualHolder" as C3 {
+  {field} +home : string
+  {field} +SSN : string
+}
+
+' Class ID: class<U+005F>corporate<U+005F>holder
+class "CorporateHolder" as C4 {
+  {field} +contact : string
+}
+
+' Relationship ID: rel<U+005F>holder<U+005F>account
+C1 "1" --> "1.." C2 : holder<U+002F>accounts
+' Relationship ID: rel<U+005F>individual<U+005F>inheritance
+C3 --|> C1
+' Relationship ID: rel<U+005F>corporate<U+005F>inheritance
+C4 --|> C1
+
+@enduml

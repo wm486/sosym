@@ -1,0 +1,36 @@
+@startuml
+' Diagram ID: rental<U+005F>system
+title 42<U+005F>mistral<U+002D>large<U+005F>1.json
+skinparam classAttributeIconSize 0
+hide empty members
+
+' Class ID: tenant
+class "Tenant" as C1 {
+}
+
+' Class ID: house
+class "House" as C2 {
+}
+
+' Class ID: landlord
+class "Landlord" as C3 {
+}
+
+' Class ID: maintenance<U+005F>agency
+class "MaintenanceAgency" as C4 {
+}
+
+' Class ID: real<U+005F>estate<U+005F>agency
+class "RealEstateAgency" as C5 {
+}
+
+' Relationship ID: rel1
+C1 "0..1" -- "0..1" C2 : lease
+' Relationship ID: rel2
+C4 "0..1" -- C2 : maintain
+' Relationship ID: rel3
+C3 -- C2
+' Relationship ID: rel4
+C5 -- C2
+
+@enduml

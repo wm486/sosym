@@ -1,0 +1,27 @@
+@startuml
+' Diagram ID: uml<U+005F>model<U+005F>001
+title 15<U+005F>gemma<U+002D>4<U+005F>2.json
+skinparam classAttributeIconSize 0
+hide empty members
+
+' Class ID: class<U+005F>component
+class "Component" as C1 {
+  {field} -attriA : string
+}
+
+' Class ID: class<U+005F>concrete<U+005F>component
+class "ConcreteComponent" as C2 {
+  {field} -attB : string
+}
+
+' Class ID: class<U+005F>decorator
+class "Decorator" as C3 {
+  {field} -component : string
+}
+
+' Relationship ID: rel<U+005F>1
+C2 --|> C1
+' Relationship ID: rel<U+005F>2
+C3 --|> C1
+
+@enduml

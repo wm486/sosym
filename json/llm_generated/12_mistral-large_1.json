@@ -1,0 +1,86 @@
+{
+  "id": "library_materials_model",
+  "name": "Library Materials Model",
+  "classes": [
+    {
+      "id": "lib_material",
+      "name": "LibMaterial",
+      "type": "class",
+      "stereotype": "none",
+      "attributes": [
+        {
+          "name": "id",
+          "type": "string",
+          "visibility": "private"
+        },
+        {
+          "name": "available",
+          "type": "boolean",
+          "visibility": "private"
+        },
+        {
+          "name": "author",
+          "type": "string",
+          "visibility": "private"
+        }
+      ],
+      "methods": []
+    },
+    {
+      "id": "text",
+      "name": "Text",
+      "type": "class",
+      "stereotype": "none",
+      "attributes": [],
+      "methods": []
+    },
+    {
+      "id": "audio",
+      "name": "Audio",
+      "type": "class",
+      "stereotype": "none",
+      "attributes": [],
+      "methods": []
+    },
+    {
+      "id": "video",
+      "name": "Video",
+      "type": "class",
+      "stereotype": "none",
+      "attributes": [],
+      "methods": []
+    }
+  ],
+  "relationships": [
+    {
+      "id": "lib_material_to_text",
+      "name": "none",
+      "type": "inheritance",
+      "direction": "none",
+      "source": "Text",
+      "target": "LibMaterial",
+      "source_cardinality": "none",
+      "target_cardinality": "none"
+    },
+    {
+      "id": "lib_material_to_audio",
+      "name": "none",
+      "type": "inheritance",
+      "direction": "none",
+      "source": "Audio",
+      "target": "LibMaterial",
+      "source_cardinality": "none",
+      "target_cardinality": "none"
+    },
+    {
+      "id": "lib_material_to_video",
+      "name": "none",
+      "type": "inheritance",
+      "direction": "none",
+      "source": "Video",
+      "target": "LibMaterial",
+      "source_cardinality": "none",
+      "target_cardinality": "none"
+    }
+  ]
+}

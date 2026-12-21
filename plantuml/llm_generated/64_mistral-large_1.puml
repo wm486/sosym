@@ -1,0 +1,40 @@
+@startuml
+' Diagram ID: journey<U+005F>management<U+005F>system
+title 64<U+005F>mistral<U+002D>large<U+005F>1.json
+skinparam classAttributeIconSize 0
+hide empty members
+
+' Class ID: journey
+class "Journey" as C1 {
+  {field} -jId : String
+}
+
+' Class ID: route
+class "Route" as C2 {
+  {field} -rId : String
+}
+
+' Class ID: place
+class "Place" as C3 {
+  {field} -pId : String
+  {field} -name : String
+  {field} -x : double
+  {field} -y : double
+}
+
+' Class ID: transport<U+005F>mode
+class "TransportMode" as C4 {
+  {field} -name : String
+  {field} -emissions : double
+}
+
+' Relationship ID: journey<U+005F>to<U+005F>route
+C1 "1" o--> C2 : possibleRoutes
+' Relationship ID: route<U+005F>to<U+005F>place<U+005F>from
+C2 --> "1" C3 : from
+' Relationship ID: route<U+005F>to<U+005F>place<U+005F>to
+C2 --> "1" C3 : to
+' Relationship ID: route<U+005F>to<U+005F>transport<U+005F>mode
+C2 --> C4
+
+@enduml

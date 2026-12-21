@@ -1,0 +1,98 @@
+{
+  "id": "model-uml-001",
+  "name": "ExtractedModel",
+  "classes": [
+    {
+      "id": "class-AccountHolder",
+      "name": "AccountHolder",
+      "type": "class",
+      "stereotype": "none",
+      "attributes": [
+        {
+          "name": "id",
+          "type": "int"
+        },
+        {
+          "name": "address",
+          "type": "str"
+        }
+      ],
+      "methods": []
+    },
+    {
+      "id": "class-IndividualHolder",
+      "name": "IndividualHolder",
+      "type": "class",
+      "stereotype": "none",
+      "attributes": [
+        {
+          "name": "name",
+          "type": "string"
+        },
+        {
+          "name": "SSN",
+          "type": "string"
+        }
+      ],
+      "methods": []
+    },
+    {
+      "id": "class-CorporateHolder",
+      "name": "CorporateHolder",
+      "type": "class",
+      "stereotype": "none",
+      "attributes": [
+        {
+          "name": "contact",
+          "type": "string"
+        }
+      ],
+      "methods": []
+    },
+    {
+      "id": "class-Account",
+      "name": "Account",
+      "type": "class",
+      "stereotype": "none",
+      "attributes": [
+        {
+          "name": "balance",
+          "type": "float"
+        }
+      ],
+      "methods": []
+    }
+  ],
+  "relationships": [
+    {
+      "id": "rel-AccountHolder-Account",
+      "name": "none",
+      "type": "association",
+      "direction": "none",
+      "source": "AccountHolder",
+      "target": "Account",
+      "source_cardinality": "1",
+      "target_cardinality": "1..*"
+    },
+    {
+      "id": "rel-IndividualHolder-AccountHolder",
+      "name": "none",
+      "type": "inheritance",
+      "direction": "sourceToTarget",
+      "source": "IndividualHolder",
+      "target": "AccountHolder",
+      "source_cardinality": "none",
+      "target_cardinality": "none"
+    },
+    {
+      "id": "rel-CorporateHolder-AccountHolder",
+      "name": "none",
+      "type": "inheritance",
+      "direction": "sourceToTarget",
+      "source": "CorporateHolder",
+      "target": "AccountHolder",
+      "source_cardinality": "none",
+      "target_cardinality": "none"
+    }
+  ]
+}

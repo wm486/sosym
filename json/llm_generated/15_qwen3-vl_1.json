@@ -1,0 +1,62 @@
+{
+  "id": "uml_diagram_001",
+  "name": "Component Diagram",
+  "classes": [
+    {
+      "id": "class_1",
+      "name": "Component",
+      "type": "class",
+      "attributes": [
+        {
+          "name": "attri A",
+          "visibility": "private"
+        }
+      ],
+      "methods": []
+    },
+    {
+      "id": "class_2",
+      "name": "ConcreteComponent",
+      "type": "class",
+      "attributes": [
+        {
+          "name": "att B",
+          "visibility": "private"
+        }
+      ],
+      "methods": []
+    },
+    {
+      "id": "class_3",
+      "name": "Decorator",
+      "type": "class",
+      "attributes": [
+        {
+          "name": "component",
+          "visibility": "private"
+        }
+      ],
+      "methods": []
+    }
+  ],
+  "relationships": [
+    {
+      "id": "rel_1",
+      "type": "inheritance",
+      "source": "ConcreteComponent",
+      "target": "Component",
+      "direction": "sourceToTarget",
+      "source_cardinality": "none",
+      "target_cardinality": "none"
+    },
+    {
+      "id": "rel_2",
+      "type": "inheritance",
+      "source": "Decorator",
+      "target": "Component",
+      "direction": "sourceToTarget",
+      "source_cardinality": "none",
+      "target_cardinality": "none"
+    }
+  ]
+}

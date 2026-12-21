@@ -1,0 +1,35 @@
+@startuml
+' Diagram ID: model<U+002D>001
+title 69.json
+skinparam classAttributeIconSize 0
+hide empty members
+
+' Class ID: cls<U+002D>1
+class "SecuritySystem" as C1 {
+  {field} location : string
+}
+
+' Class ID: cls<U+002D>2
+class "Monitor" as C2 {
+  {field} location : int
+  {field} mode : int
+}
+
+' Class ID: cls<U+002D>3
+class "Alarm" as C3 {
+  {field} on : Boolean
+}
+
+' Class ID: cls<U+002D>4
+class "Controller" as C4 {
+  {field} active : Boolean
+}
+
+' Relationship ID: rel<U+002D>1
+C1 "1" -- "<U+002A>" C2 : monitors
+' Relationship ID: rel<U+002D>2
+C1 "1" -- "<U+002A>" C3 : alarms
+' Relationship ID: rel<U+002D>3
+C1 "1" -- "1" C4
+
+@enduml

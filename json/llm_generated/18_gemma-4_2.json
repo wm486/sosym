@@ -1,0 +1,63 @@
+{
+  "id": "system_01",
+  "name": "GUI Layout System",
+  "classes": [
+    {
+      "id": "cls_01",
+      "name": "GUILayout",
+      "type": "class",
+      "stereotype": "none",
+      "attributes": [
+        {
+          "name": "width",
+          "type": "double",
+          "visibility": "public"
+        },
+        {
+          "name": "height",
+          "type": "double",
+          "visibility": "public"
+        }
+      ],
+      "methods": []
+    },
+    {
+      "id": "cls_02",
+      "name": "PortraitLayout",
+      "type": "class",
+      "stereotype": "none",
+      "attributes": [],
+      "methods": []
+    },
+    {
+      "id": "cls_03",
+      "name": "LandscapeLayout",
+      "type": "class",
+      "stereotype": "none",
+      "attributes": [],
+      "methods": []
+    }
+  ],
+  "relationships": [
+    {
+      "id": "rel_01",
+      "name": "none",
+      "type": "inheritance",
+      "direction": "sourceToTarget",
+      "source": "PortraitLayout",
+      "target": "GUILayout",
+      "source_cardinality": "none",
+      "target_cardinality": "none"
+    },
+    {
+      "id": "rel_02",
+      "name": "none",
+      "type": "inheritance",
+      "direction": "sourceToTarget",
+      "source": "LandscapeLayout",
+      "target": "GUILayout",
+      "source_cardinality": "none",
+      "target_cardinality": "none"
+    }
+  ]
+}

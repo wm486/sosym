@@ -1,0 +1,80 @@
+{
+  "id": "diagram_001",
+  "name": "DocumentHierarchy",
+  "classes": [
+    {
+      "id": "class_1",
+      "name": "Document",
+      "type": "class",
+      "stereotype": "none",
+      "attributes": [
+        {
+          "name": "authors",
+          "type": "string",
+          "visibility": "public"
+        },
+        {
+          "name": "date",
+          "type": "string",
+          "visibility": "public"
+        }
+      ],
+      "methods": []
+    },
+    {
+      "id": "class_2",
+      "name": "Book",
+      "type": "class",
+      "stereotype": "none",
+      "attributes": [
+        {
+          "name": "title",
+          "type": "String",
+          "visibility": "public"
+        }
+      ],
+      "methods": []
+    },
+    {
+      "id": "class_3",
+      "name": "Email",
+      "type": "class",
+      "stereotype": "none",
+      "attributes": [
+        {
+          "name": "subject",
+          "type": "string",
+          "visibility": "public"
+        },
+        {
+          "name": "to",
+          "type": "string",
+          "visibility": "public"
+        }
+      ],
+      "methods": []
+    }
+  ],
+  "relationships": [
+    {
+      "id": "rel_1",
+      "name": "none",
+      "type": "inheritance",
+      "direction": "sourceToTarget",
+      "source": "Book",
+      "target": "Document",
+      "source_cardinality": "none",
+      "target_cardinality": "none"
+    },
+    {
+      "id": "rel_2",
+      "name": "none",
+      "type": "inheritance",
+      "direction": "sourceToTarget",
+      "source": "Email",
+      "target": "Document",
+      "source_cardinality": "none",
+      "target_cardinality": "none"
+    }
+  ]
+}

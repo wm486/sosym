@@ -1,0 +1,91 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<xmi:XMI xmlns:xmi="http://www.omg.org/spec/XMI/20131001" xmlns:uml="http://www.omg.org/spec/UML/20131001" xmlns:StandardProfile="http://www.omg.org/spec/UML/20131001/StandardProfile">
+  <uml:Model xmi:type="uml:Model" xmi:id="_m5621d1532df970022d5849128d04cd46_model" name="Expanded UML example">
+    <packagedElement xmi:type="uml:Class" xmi:id="_m5621d1532df970022d5849128d04cd46_class_1" name="Entity">
+      <ownedAttribute xmi:type="uml:Property" xmi:id="_m5621d1532df970022d5849128d04cd46_class_1_attribute_1" name="id" visibility="package" type="_m5621d1532df970022d5849128d04cd46_type_1" />
+    </packagedElement>
+    <packagedElement xmi:type="uml:Class" xmi:id="_m5621d1532df970022d5849128d04cd46_class_2" name="Order">
+      <generalization xmi:type="uml:Generalization" xmi:id="_m5621d1532df970022d5849128d04cd46_inheritance_1" general="_m5621d1532df970022d5849128d04cd46_class_1" />
+      <ownedAttribute xmi:type="uml:Property" xmi:id="_m5621d1532df970022d5849128d04cd46_class_2_attribute_1" name="number" visibility="package" type="_m5621d1532df970022d5849128d04cd46_type_1" />
+      <ownedAttribute xmi:type="uml:Property" xmi:id="_m5621d1532df970022d5849128d04cd46_class_2_attribute_2" name="active" visibility="package" type="_m5621d1532df970022d5849128d04cd46_type_2" />
+      <ownedAttribute xmi:type="uml:Property" xmi:id="_m5621d1532df970022d5849128d04cd46_class_2_attribute_3" name="totalAmount" visibility="private" type="_m5621d1532df970022d5849128d04cd46_type_3" />
+      <ownedAttribute xmi:type="uml:Property" xmi:id="_m5621d1532df970022d5849128d04cd46_composition_4_target_end" visibility="private" type="_m5621d1532df970022d5849128d04cd46_class_3" association="_m5621d1532df970022d5849128d04cd46_composition_4" aggregation="composite">
+        <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_m5621d1532df970022d5849128d04cd46_composition_4_target_end_lower" value="0" />
+        <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_m5621d1532df970022d5849128d04cd46_composition_4_target_end_upper" value="*" />
+      </ownedAttribute>
+      <ownedAttribute xmi:type="uml:Property" xmi:id="_m5621d1532df970022d5849128d04cd46_aggregation_5_source_end" visibility="private" type="_m5621d1532df970022d5849128d04cd46_class_6" association="_m5621d1532df970022d5849128d04cd46_aggregation_5" aggregation="none">
+        <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_m5621d1532df970022d5849128d04cd46_aggregation_5_source_end_lower" value="0" />
+        <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_m5621d1532df970022d5849128d04cd46_aggregation_5_source_end_upper" value="1" />
+      </ownedAttribute>
+      <ownedAttribute xmi:type="uml:Property" xmi:id="_m5621d1532df970022d5849128d04cd46_association_6_source_end" visibility="private" type="_m5621d1532df970022d5849128d04cd46_class_1" association="_m5621d1532df970022d5849128d04cd46_association_6" aggregation="none">
+        <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_m5621d1532df970022d5849128d04cd46_association_6_source_end_lower" value="1" />
+        <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_m5621d1532df970022d5849128d04cd46_association_6_source_end_upper" value="1" />
+      </ownedAttribute>
+      <ownedOperation xmi:type="uml:Operation" xmi:id="_m5621d1532df970022d5849128d04cd46_class_2_operation_1" name="addLine" visibility="public">
+        <ownedParameter xmi:type="uml:Parameter" xmi:id="_m5621d1532df970022d5849128d04cd46_class_2_operation_1_parameter_1" name="line" direction="in" type="_m5621d1532df970022d5849128d04cd46_class_3" />
+      </ownedOperation>
+      <ownedOperation xmi:type="uml:Operation" xmi:id="_m5621d1532df970022d5849128d04cd46_class_2_operation_2" name="total" visibility="public">
+        <ownedParameter xmi:type="uml:Parameter" xmi:id="_m5621d1532df970022d5849128d04cd46_class_2_operation_2_return" direction="return" type="_m5621d1532df970022d5849128d04cd46_type_4" />
+      </ownedOperation>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Class" xmi:id="_m5621d1532df970022d5849128d04cd46_class_3" name="Order Line">
+      <ownedAttribute xmi:type="uml:Property" xmi:id="_m5621d1532df970022d5849128d04cd46_class_3_attribute_1" name="quantity" visibility="package" type="_m5621d1532df970022d5849128d04cd46_type_5" />
+      <ownedAttribute xmi:type="uml:Property" xmi:id="_m5621d1532df970022d5849128d04cd46_class_3_attribute_2" name="price" visibility="package" type="_m5621d1532df970022d5849128d04cd46_type_4" />
+    </packagedElement>
+    <packagedElement xmi:type="uml:Interface" xmi:id="_m5621d1532df970022d5849128d04cd46_class_4" name="Repository">
+      <ownedOperation xmi:type="uml:Operation" xmi:id="_m5621d1532df970022d5849128d04cd46_class_4_operation_1" name="find" visibility="public">
+        <ownedParameter xmi:type="uml:Parameter" xmi:id="_m5621d1532df970022d5849128d04cd46_class_4_operation_1_parameter_1" name="id" direction="in" type="_m5621d1532df970022d5849128d04cd46_type_1" />
+        <ownedParameter xmi:type="uml:Parameter" xmi:id="_m5621d1532df970022d5849128d04cd46_class_4_operation_1_return" direction="return" type="_m5621d1532df970022d5849128d04cd46_class_2" />
+      </ownedOperation>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Interface" xmi:id="_m5621d1532df970022d5849128d04cd46_class_5" name="CachingRepository">
+      <generalization xmi:type="uml:Generalization" xmi:id="_m5621d1532df970022d5849128d04cd46_inheritance_2" general="_m5621d1532df970022d5849128d04cd46_class_4" />
+      <ownedOperation xmi:type="uml:Operation" xmi:id="_m5621d1532df970022d5849128d04cd46_class_5_operation_1" name="clear" visibility="public" />
+    </packagedElement>
+    <packagedElement xmi:type="uml:Class" xmi:id="_m5621d1532df970022d5849128d04cd46_class_6" name="MemoryRepository">
+      <ownedComment xmi:type="uml:Comment" xmi:id="_m5621d1532df970022d5849128d04cd46_class_6_stereotype" body="json.stereotype: repository">
+        <annotatedElement xmi:idref="_m5621d1532df970022d5849128d04cd46_class_6" />
+      </ownedComment>
+      <interfaceRealization xmi:type="uml:InterfaceRealization" xmi:id="_m5621d1532df970022d5849128d04cd46_realization_3" name="implements" contract="_m5621d1532df970022d5849128d04cd46_class_5" client="_m5621d1532df970022d5849128d04cd46_class_6" supplier="_m5621d1532df970022d5849128d04cd46_class_5" />
+      <ownedAttribute xmi:type="uml:Property" xmi:id="_m5621d1532df970022d5849128d04cd46_class_6_attribute_1" name="state" visibility="package" type="_m5621d1532df970022d5849128d04cd46_type_6" />
+      <ownedAttribute xmi:type="uml:Property" xmi:id="_m5621d1532df970022d5849128d04cd46_aggregation_5_target_end" visibility="private" type="_m5621d1532df970022d5849128d04cd46_class_2" association="_m5621d1532df970022d5849128d04cd46_aggregation_5" aggregation="shared">
+        <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_m5621d1532df970022d5849128d04cd46_aggregation_5_target_end_lower" value="0" />
+        <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_m5621d1532df970022d5849128d04cd46_aggregation_5_target_end_upper" value="*" />
+      </ownedAttribute>
+      <ownedOperation xmi:type="uml:Operation" xmi:id="_m5621d1532df970022d5849128d04cd46_class_6_operation_1" name="find" visibility="public">
+        <ownedParameter xmi:type="uml:Parameter" xmi:id="_m5621d1532df970022d5849128d04cd46_class_6_operation_1_parameter_1" name="id" direction="in" type="_m5621d1532df970022d5849128d04cd46_type_1" />
+        <ownedParameter xmi:type="uml:Parameter" xmi:id="_m5621d1532df970022d5849128d04cd46_class_6_operation_1_return" direction="return" type="_m5621d1532df970022d5849128d04cd46_class_2" />
+      </ownedOperation>
+      <ownedOperation xmi:type="uml:Operation" xmi:id="_m5621d1532df970022d5849128d04cd46_class_6_operation_2" name="clear" visibility="public" />
+    </packagedElement>
+    <packagedElement xmi:type="uml:Class" xmi:id="_m5621d1532df970022d5849128d04cd46_class_7" name="RepositorySpec" />
+    <packagedElement xmi:type="uml:PrimitiveType" xmi:id="_m5621d1532df970022d5849128d04cd46_type_1" name="String" />
+    <packagedElement xmi:type="uml:PrimitiveType" xmi:id="_m5621d1532df970022d5849128d04cd46_type_2" name="Boolean" />
+    <packagedElement xmi:type="uml:DataType" xmi:id="_m5621d1532df970022d5849128d04cd46_type_3" name="Money" />
+    <packagedElement xmi:type="uml:PrimitiveType" xmi:id="_m5621d1532df970022d5849128d04cd46_type_4" name="Real" />
+    <packagedElement xmi:type="uml:PrimitiveType" xmi:id="_m5621d1532df970022d5849128d04cd46_type_5" name="Integer" />
+    <packagedElement xmi:type="uml:DataType" xmi:id="_m5621d1532df970022d5849128d04cd46_type_6" name="Map&lt;String, Order&gt;" />
+    <packagedElement xmi:type="uml:Association" xmi:id="_m5621d1532df970022d5849128d04cd46_composition_4" name="lines">
+      <memberEnd xmi:idref="_m5621d1532df970022d5849128d04cd46_composition_4_target_end" />
+      <memberEnd xmi:idref="_m5621d1532df970022d5849128d04cd46_composition_4_source_end" />
+      <ownedEnd xmi:type="uml:Property" xmi:id="_m5621d1532df970022d5849128d04cd46_composition_4_source_end" visibility="private" type="_m5621d1532df970022d5849128d04cd46_class_2" association="_m5621d1532df970022d5849128d04cd46_composition_4" aggregation="none">
+        <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_m5621d1532df970022d5849128d04cd46_composition_4_source_end_lower" value="1" />
+        <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_m5621d1532df970022d5849128d04cd46_composition_4_source_end_upper" value="1" />
+      </ownedEnd>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Association" xmi:id="_m5621d1532df970022d5849128d04cd46_aggregation_5" name="cachedOrders">
+      <memberEnd xmi:idref="_m5621d1532df970022d5849128d04cd46_aggregation_5_target_end" />
+      <memberEnd xmi:idref="_m5621d1532df970022d5849128d04cd46_aggregation_5_source_end" />
+    </packagedElement>
+    <packagedElement xmi:type="uml:Association" xmi:id="_m5621d1532df970022d5849128d04cd46_association_6" name="relatedOrders">
+      <memberEnd xmi:idref="_m5621d1532df970022d5849128d04cd46_association_6_target_end" />
+      <memberEnd xmi:idref="_m5621d1532df970022d5849128d04cd46_association_6_source_end" />
+      <ownedEnd xmi:type="uml:Property" xmi:id="_m5621d1532df970022d5849128d04cd46_association_6_target_end" visibility="private" type="_m5621d1532df970022d5849128d04cd46_class_2" association="_m5621d1532df970022d5849128d04cd46_association_6" aggregation="none">
+        <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_m5621d1532df970022d5849128d04cd46_association_6_target_end_lower" value="0" />
+        <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_m5621d1532df970022d5849128d04cd46_association_6_target_end_upper" value="*" />
+      </ownedEnd>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Dependency" xmi:id="_m5621d1532df970022d5849128d04cd46_dependency_7" name="uses" client="_m5621d1532df970022d5849128d04cd46_class_6" supplier="_m5621d1532df970022d5849128d04cd46_class_2" />
+    <packagedElement xmi:type="uml:Realization" xmi:id="_m5621d1532df970022d5849128d04cd46_realization_8" name="fulfills" client="_m5621d1532df970022d5849128d04cd46_class_6" supplier="_m5621d1532df970022d5849128d04cd46_class_7" />
+  </uml:Model>
+</xmi:XMI>

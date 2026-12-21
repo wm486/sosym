@@ -1,0 +1,33 @@
+@startuml
+' Diagram ID: stock<U+005F>manage<U+005F>model
+title 43<U+005F>gemma<U+002D>4<U+005F>1.json
+skinparam classAttributeIconSize 0
+hide empty members
+
+' Class ID: cls<U+005F>part
+class "Part" as C1 {
+  {field} +name : string
+}
+
+' Class ID: cls<U+005F>basic<U+005F>part
+class "Basic Part" as C2 {
+  {field} +unitPrice : float
+}
+
+' Class ID: cls<U+005F>compound<U+005F>part
+class "Compound Part" as C3 {
+  {field} +cost : float
+}
+
+' Automatically added: referenced by a relationship
+class "Stock Manager" as C4 {
+}
+
+' Relationship ID: rel<U+005F>1
+C4 "0..1" --> C1
+' Relationship ID: rel<U+005F>2
+C2 --|> C1
+' Relationship ID: rel<U+005F>3
+C3 --|> C1
+
+@enduml

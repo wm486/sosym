@@ -1,0 +1,67 @@
+@startuml
+' Diagram ID: healthcare<U+005F>system
+title 55<U+005F>mistral<U+002D>large<U+005F>3.json
+skinparam classAttributeIconSize 0
+hide empty members
+
+' Class ID: user
+class "User" as C1 {
+  {field} +name : Str
+  {field} +surname : Str
+  {field} +dateOfBirth : Str
+  {field} +sex : Str
+  {field} +email : Str
+  {field} +phone : Str
+  {field} +address : Str
+}
+
+' Class ID: account
+class "Account" as C2 {
+  {field} +creationDate : Date
+  {field} +profilePicture : Image
+}
+
+' Class ID: admin
+class "Admin" as C3 {
+}
+
+' Class ID: staff
+class "Staff" as C4 {
+}
+
+' Class ID: nurse
+class "Nurse" as C5 {
+}
+
+' Class ID: assistant
+class "Assistant" as C6 {
+}
+
+' Class ID: doctor
+class "Doctor" as C7 {
+}
+
+' Class ID: patient
+class "Patient" as C8 {
+}
+
+' Class ID: transport
+class "Transport" as C9 {
+}
+
+' Relationship ID: user<U+005F>admin
+C3 --|> C1
+' Relationship ID: user<U+005F>staff
+C4 --|> C1
+' Relationship ID: user<U+005F>patient
+C8 --|> C1
+' Relationship ID: staff<U+005F>nurse
+C5 --|> C4
+' Relationship ID: staff<U+005F>assistant
+C6 --|> C4
+' Relationship ID: staff<U+005F>doctor
+C7 --|> C4
+' Relationship ID: patient<U+005F>transport
+C8 -- C9
+
+@enduml

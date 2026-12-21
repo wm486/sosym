@@ -1,0 +1,98 @@
+{
+  "id": "real_estate_system",
+  "name": "RealEstateSystem",
+  "classes": [
+    {
+      "id": "property",
+      "name": "Property",
+      "type": "class",
+      "stereotype": "none",
+      "attributes": [
+        {
+          "name": "price",
+          "type": "double",
+          "visibility": "public"
+        },
+        {
+          "name": "postcode",
+          "type": "String",
+          "visibility": "public"
+        }
+      ],
+      "methods": []
+    },
+    {
+      "id": "vendor",
+      "name": "Vendor",
+      "type": "class",
+      "stereotype": "none",
+      "attributes": [
+        {
+          "name": "name",
+          "type": "String",
+          "visibility": "public"
+        }
+      ],
+      "methods": []
+    },
+    {
+      "id": "estate_agent",
+      "name": "EstateAgent",
+      "type": "class",
+      "stereotype": "none",
+      "attributes": [
+        {
+          "name": "name",
+          "type": "String",
+          "visibility": "public"
+        },
+        {
+          "name": "email",
+          "type": "String",
+          "visibility": "public"
+        }
+      ],
+      "methods": []
+    },
+    {
+      "id": "listings",
+      "name": "Listings",
+      "type": "class",
+      "stereotype": "none",
+      "attributes": [],
+      "methods": []
+    }
+  ],
+  "relationships": [
+    {
+      "id": "property_to_vendor_sell",
+      "name": "sells",
+      "type": "association",
+      "direction": "sourceToTarget",
+      "source": "Vendor",
+      "target": "Property",
+      "source_cardinality": "1",
+      "target_cardinality": ""
+    },
+    {
+      "id": "vendor_to_listings",
+      "name": "none",
+      "type": "association",
+      "direction": "none",
+      "source": "Vendor",
+      "target": "Listings",
+      "source_cardinality": "1",
+      "target_cardinality": ""
+    },
+    {
+      "id": "estate_agent_to_listings",
+      "name": "agent",
+      "type": "association",
+      "direction": "sourceToTarget",
+      "source": "EstateAgent",
+      "target": "Listings",
+      "source_cardinality": "0..1",
+      "target_cardinality": ""
+    }
+  ]
+}

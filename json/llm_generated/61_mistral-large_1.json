@@ -1,0 +1,96 @@
+{
+  "id": "diagram_001",
+  "name": "CatteryManagement",
+  "classes": [
+    {
+      "id": "class_1",
+      "name": "Cattery",
+      "type": "class",
+      "stereotype": "none",
+      "attributes": [
+        {
+          "name": "name",
+          "type": "String",
+          "visibility": "public"
+        },
+        {
+          "name": "addr",
+          "type": "String",
+          "visibility": "public"
+        }
+      ],
+      "methods": []
+    },
+    {
+      "id": "class_2",
+      "name": "Cat",
+      "type": "class",
+      "stereotype": "none",
+      "attributes": [
+        {
+          "name": "breed",
+          "type": "String",
+          "visibility": "public"
+        },
+        {
+          "name": "age",
+          "type": "double",
+          "visibility": "public"
+        },
+        {
+          "name": "id",
+          "type": "String",
+          "visibility": "public"
+        }
+      ],
+      "methods": []
+    },
+    {
+      "id": "class_3",
+      "name": "Person",
+      "type": "class",
+      "stereotype": "none",
+      "attributes": [
+        {
+          "name": "name",
+          "type": "String",
+          "visibility": "public"
+        }
+      ],
+      "methods": []
+    }
+  ],
+  "relationships": [
+    {
+      "id": "rel_1",
+      "name": "manages",
+      "type": "association",
+      "direction": "sourceToTarget",
+      "source": "Cattery",
+      "target": "Person",
+      "source_cardinality": "1",
+      "target_cardinality": "1",
+      "stereotype": "manager"
+    },
+    {
+      "id": "rel_2",
+      "name": "residents",
+      "type": "aggregation",
+      "direction": "sourceToTarget",
+      "source": "Cattery",
+      "target": "Cat",
+      "source_cardinality": "1",
+      "target_cardinality": ""
+    },
+    {
+      "id": "rel_3",
+      "name": "owner",
+      "type": "association",
+      "direction": "sourceToTarget",
+      "source": "Cat",
+      "target": "Person",
+      "source_cardinality": "",
+      "target_cardinality": "1"
+    }
+  ]
+}

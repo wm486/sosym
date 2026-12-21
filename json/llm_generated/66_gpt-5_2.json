@@ -1,0 +1,71 @@
+{
+  "id": "model-1",
+  "name": "Church Diagram",
+  "classes": [
+    {
+      "id": "c1",
+      "name": "Church",
+      "type": "class",
+      "attributes": [
+        {
+          "name": "denomination",
+          "type": "String"
+        }
+      ],
+      "methods": []
+    },
+    {
+      "id": "c2",
+      "name": "Nave",
+      "type": "class",
+      "attributes": [],
+      "methods": []
+    },
+    {
+      "id": "c3",
+      "name": "Aisle",
+      "type": "class",
+      "attributes": [],
+      "methods": []
+    },
+    {
+      "id": "c4",
+      "name": "Chair",
+      "type": "class",
+      "attributes": [],
+      "methods": []
+    }
+  ],
+  "relationships": [
+    {
+      "id": "r1",
+      "name": "none",
+      "type": "association",
+      "direction": "none",
+      "source": "Church",
+      "target": "Nave",
+      "source_cardinality": "1",
+      "target_cardinality": "none"
+    },
+    {
+      "id": "r2",
+      "name": "aisles",
+      "type": "association",
+      "direction": "none",
+      "source": "Church",
+      "target": "Aisle",
+      "source_cardinality": "1",
+      "target_cardinality": "*"
+    },
+    {
+      "id": "r3",
+      "name": "none",
+      "type": "association",
+      "direction": "none",
+      "source": "Church",
+      "target": "Chair",
+      "source_cardinality": "1",
+      "target_cardinality": "none"
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+@startuml
+' Diagram ID: uml<U+005F>sketch<U+005F>001
+title 41<U+005F>qwen3<U+002D>vl<U+005F>3.json
+skinparam classAttributeIconSize 0
+hide empty members
+
+' Class ID: class<U+005F>1
+class "Paperback" as C1 {
+  {field} ~id : int
+}
+
+' Class ID: class<U+005F>2
+class "Publication" as C2 {
+  {field} ~title : string
+}
+
+' Class ID: class<U+005F>3
+class "Hardcover" as C3 {
+  {field} ~id : int
+}
+
+' Class ID: class<U+005F>4
+' Class ID: class<U+005F>6
+class "Compilation" as C4 {
+  {field} ~id : int
+  {field} ~pages : int
+}
+
+' Class ID: class<U+005F>5
+' Class ID: class<U+005F>7
+class "Sweeping" as C5 {
+  {field} ~id : int
+  {field} ~pages : int
+}
+
+' Relationship ID: rel<U+005F>1
+C1 -- C2
+' Relationship ID: rel<U+005F>2
+C2 "1" -- "n" C3
+' Relationship ID: rel<U+005F>3
+C4 <|-- C1
+' Relationship ID: rel<U+005F>4
+C5 <|-- C1
+' Relationship ID: rel<U+005F>5
+C4 <|-- C3
+' Relationship ID: rel<U+005F>6
+C5 <|-- C3
+
+@enduml

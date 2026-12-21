@@ -1,0 +1,88 @@
+{
+  "id": "uml-diagram-001",
+  "name": "StockManager Diagram",
+  "classes": [
+    {
+      "id": "class-1",
+      "name": "StockManager",
+      "type": "class",
+      "stereotype": "none",
+      "attributes": [],
+      "methods": []
+    },
+    {
+      "id": "class-2",
+      "name": "Part",
+      "type": "class",
+      "stereotype": "none",
+      "attributes": [
+        {
+          "name": "name",
+          "type": "string",
+          "visibility": "private"
+        }
+      ],
+      "methods": []
+    },
+    {
+      "id": "class-3",
+      "name": "BasicPart",
+      "type": "class",
+      "stereotype": "none",
+      "attributes": [
+        {
+          "name": "unitPrice",
+          "type": "double",
+          "visibility": "private"
+        }
+      ],
+      "methods": []
+    },
+    {
+      "id": "class-4",
+      "name": "CompoundPart",
+      "type": "class",
+      "stereotype": "none",
+      "attributes": [
+        {
+          "name": "cost",
+          "type": "double",
+          "visibility": "private"
+        }
+      ],
+      "methods": []
+    }
+  ],
+  "relationships": [
+    {
+      "id": "rel-1",
+      "name": "none",
+      "type": "association",
+      "direction": "none",
+      "source": "StockManager",
+      "target": "Part",
+      "source_cardinality": "0..1",
+      "target_cardinality": ""
+    },
+    {
+      "id": "rel-2",
+      "name": "none",
+      "type": "inheritance",
+      "direction": "sourceToTarget",
+      "source": "BasicPart",
+      "target": "Part",
+      "source_cardinality": "none",
+      "target_cardinality": "none"
+    },
+    {
+      "id": "rel-3",
+      "name": "none",
+      "type": "inheritance",
+      "direction": "sourceToTarget",
+      "source": "CompoundPart",
+      "target": "Part",
+      "source_cardinality": "none",
+      "target_cardinality": "none"
+    }
+  ]
+}

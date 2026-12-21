@@ -1,0 +1,64 @@
+{
+  "id": "model-1",
+  "name": "",
+  "classes": [
+    {
+      "id": "class-1",
+      "name": "BankAccount",
+      "type": "class",
+      "attributes": [
+        {
+          "name": "owner",
+          "type": "string"
+        },
+        {
+          "name": "balance",
+          "type": "float"
+        }
+      ],
+      "methods": []
+    },
+    {
+      "id": "class-2",
+      "name": "CheckingAccount",
+      "type": "class",
+      "attributes": [
+        {
+          "name": "fee",
+          "type": "double"
+        }
+      ],
+      "methods": []
+    },
+    {
+      "id": "class-3",
+      "name": "SavingsAccount",
+      "type": "class",
+      "attributes": [
+        {
+          "name": "rate",
+          "type": "float"
+        }
+      ],
+      "methods": []
+    }
+  ],
+  "relationships": [
+    {
+      "id": "rel-1",
+      "name": "none",
+      "type": "inheritance",
+      "direction": "sourceToTarget",
+      "source": "CheckingAccount",
+      "target": "BankAccount"
+    },
+    {
+      "id": "rel-2",
+      "name": "none",
+      "type": "inheritance",
+      "direction": "sourceToTarget",
+      "source": "SavingsAccount",
+      "target": "BankAccount"
+    }
+  ]
+}

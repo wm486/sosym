@@ -1,0 +1,64 @@
+@startuml
+' Diagram ID: corporate<U+005F>voting<U+005F>system
+title 49<U+005F>mistral<U+002D>large<U+005F>2.json
+skinparam classAttributeIconSize 0
+hide empty members
+
+' Class ID: firm
+class "Firm" as C1 {
+  {field} +name : String
+}
+
+' Class ID: administrator
+class "Admin" as C2 {
+  {field} +name : String
+  {field} +address : String
+}
+
+' Class ID: shareholder
+class "Shareholder" as C3 {
+  {field} +shares : int
+  {field} +id : string
+  {field} +name : String
+}
+
+' Class ID: assembly
+class "Assembly" as C4 {
+  {field} +startTime : String
+  {field} +endTime : String
+  {field} +percShares : String
+  {field} +maxNoDeleg : String
+}
+
+' Class ID: delegation
+class "Delegation" as C5 {
+}
+
+' Class ID: vote
+class "Vote" as C6 {
+  {field} +choice : str
+}
+
+' Class ID: voting
+class "Voting" as C7 {
+  {field} +name : Str
+  {field} +choiceA : Str
+  {field} +choiceB : Str
+}
+
+' Relationship ID: rel1
+C1 "1" -- C3
+' Relationship ID: rel2
+C1 "1" -- "1" C2
+' Relationship ID: rel3
+C3 -- "1" C4
+' Relationship ID: rel4
+C4 "1" -- C7
+' Relationship ID: rel5
+C3 "1" -- C5
+' Relationship ID: rel6
+C5 -- C3
+' Relationship ID: rel7
+C3 -- "0..1" C6
+
+@enduml

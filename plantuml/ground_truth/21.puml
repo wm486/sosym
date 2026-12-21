@@ -1,0 +1,21 @@
+@startuml
+' Diagram ID: model<U+002D>1
+title 21.json
+skinparam classAttributeIconSize 0
+hide empty members
+
+' Class ID: class<U+002D>1
+class "Person" as C1 {
+  {field} name : String
+}
+
+' Class ID: class<U+002D>2
+class "User" as C2 {
+  {field} userName : String
+  {field} password : String
+}
+
+' Relationship ID: rel<U+002D>1
+C2 --|> C1
+
+@enduml

@@ -1,0 +1,52 @@
+{
+  "id": "model-001",
+  "name": "Unnamed System",
+  "classes": [
+    {
+      "id": "c1",
+      "name": "GUILayout",
+      "type": "class",
+      "attributes": [
+        {
+          "name": "width",
+          "type": "double"
+        },
+        {
+          "name": "height",
+          "type": "double"
+        }
+      ],
+      "methods": []
+    },
+    {
+      "id": "c2",
+      "name": "Portrait Layout",
+      "type": "class",
+      "attributes": [],
+      "methods": []
+    },
+    {
+      "id": "c3",
+      "name": "Landscape Layout",
+      "type": "class",
+      "attributes": [],
+      "methods": []
+    }
+  ],
+  "relationships": [
+    {
+      "id": "r1",
+      "type": "inheritance",
+      "direction": "sourceToTarget",
+      "source": "Portrait Layout",
+      "target": "GUILayout"
+    },
+    {
+      "id": "r2",
+      "type": "inheritance",
+      "direction": "sourceToTarget",
+      "source": "Landscape Layout",
+      "target": "GUILayout"
+    }
+  ]
+}

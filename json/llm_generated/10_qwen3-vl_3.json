@@ -1,0 +1,49 @@
+{
+  "id": "diagram_001",
+  "name": "Member Hierarchy",
+  "classes": [
+    {
+      "id": "class_member",
+      "name": "Member",
+      "type": "class",
+      "attributes": [],
+      "methods": []
+    },
+    {
+      "id": "class_lecturer",
+      "name": "Lecturer",
+      "type": "class",
+      "attributes": [],
+      "methods": []
+    },
+    {
+      "id": "class_student",
+      "name": "Student",
+      "type": "class",
+      "attributes": [],
+      "methods": []
+    }
+  ],
+  "relationships": [
+    {
+      "id": "rel_lecturer_member",
+      "name": "none",
+      "type": "inheritance",
+      "direction": "sourceToTarget",
+      "source": "Lecturer",
+      "target": "Member",
+      "source_cardinality": "none",
+      "target_cardinality": "none"
+    },
+    {
+      "id": "rel_student_member",
+      "name": "none",
+      "type": "inheritance",
+      "direction": "sourceToTarget",
+      "source": "Student",
+      "target": "Member",
+      "source_cardinality": "none",
+      "target_cardinality": "none"
+    }
+  ]
+}

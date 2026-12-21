@@ -1,0 +1,70 @@
+{
+  "id": "model-1",
+  "name": "UML Model",
+  "classes": [
+    {
+      "id": "class-Document",
+      "name": "Document",
+      "type": "class",
+      "attributes": [
+        {
+          "name": "authors",
+          "type": "string"
+        },
+        {
+          "name": "date",
+          "type": "string"
+        }
+      ],
+      "methods": []
+    },
+    {
+      "id": "class-Book",
+      "name": "Book",
+      "type": "class",
+      "attributes": [
+        {
+          "name": "title",
+          "type": "string"
+        }
+      ],
+      "methods": []
+    },
+    {
+      "id": "class-Email",
+      "name": "Email",
+      "type": "class",
+      "attributes": [
+        {
+          "name": "subject",
+          "type": "string"
+        },
+        {
+          "name": "to",
+          "type": "string"
+        }
+      ],
+      "methods": []
+    }
+  ],
+  "relationships": [
+    {
+      "id": "rel-1",
+      "type": "inheritance",
+      "direction": "sourceToTarget",
+      "source": "Book",
+      "target": "Document",
+      "source_cardinality": "none",
+      "target_cardinality": "none"
+    },
+    {
+      "id": "rel-2",
+      "type": "inheritance",
+      "direction": "sourceToTarget",
+      "source": "Email",
+      "target": "Document",
+      "source_cardinality": "none",
+      "target_cardinality": "none"
+    }
+  ]
+}

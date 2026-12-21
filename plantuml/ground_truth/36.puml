@@ -1,0 +1,88 @@
+@startuml
+' Diagram ID: model<U+002D>001
+title 36.json
+skinparam classAttributeIconSize 0
+hide empty members
+
+' Class ID: cls<U+002D>Manager
+class "Manager" as C1 {
+  {field} name : string
+  {field} id : int
+  {field} phone : int
+  {field} location : string
+}
+
+' Class ID: cls<U+002D>Guest
+class "Guest" as C2 {
+  {field} name : string
+  {field} id : int
+  {field} phone : string
+  {field} address : string
+  {field} room : int
+}
+
+' Class ID: cls<U+002D>Rooms
+class "Rooms" as C3 {
+  {field} number : int
+  {field} location : string
+}
+
+' Class ID: cls<U+002D>Receptionist
+class "Receptionist" as C4 {
+  {field} name : string
+  {field} id : int
+  {field} number : string
+  {field} location : string
+}
+
+' Class ID: cls<U+002D>Bill
+class "Bill" as C5 {
+  {field} number : int
+  {field} guestName : str
+}
+
+' Class ID: cls<U+002D>Chef
+class "Chef" as C6 {
+  {field} name : str
+  {field} id : int
+  {field} location : str
+}
+
+' Class ID: cls<U+002D>Inventory
+class "Inventory" as C7 {
+  {field} type : str
+  {field} status : str
+}
+
+' Class ID: cls<U+002D>Food
+class "Food" as C8 {
+  {field} id
+  {field} name
+}
+
+' Class ID: cls<U+002D>Housekeeping
+class "Housekeeping" as C9 {
+  {field} name : string
+  {field} id : int
+}
+
+' Relationship ID: rel<U+002D>001
+C1 "1" -- "<U+002A>" C2
+' Relationship ID: rel<U+002D>002
+C2 -- C3
+' Relationship ID: rel<U+002D>003
+C1 -- C7
+' Relationship ID: rel<U+002D>005
+C8 -- C9
+' Relationship ID: rel<U+002D>006
+C6 "1..<U+002A>" -- "1..<U+002A>" C8
+' Relationship ID: rel<U+002D>007
+C4 "1" -- "0..<U+002A>" C5
+' Relationship ID: rel<U+002D>100
+C2 "1" -- "1" C5
+' Relationship ID: rel<U+002D>200
+C8 -- C2
+' Relationship ID: rel<U+002D>300
+C3 -- C4
+
+@enduml

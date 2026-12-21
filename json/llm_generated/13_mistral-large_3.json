@@ -1,0 +1,34 @@
+{
+  "id": "diagram_001",
+  "name": "ProductHierarchy",
+  "classes": [
+    {
+      "id": "class_001",
+      "name": "Product",
+      "type": "class",
+      "stereotype": "none",
+      "attributes": [],
+      "methods": []
+    },
+    {
+      "id": "class_002",
+      "name": "ConcreteProduct",
+      "type": "class",
+      "stereotype": "none",
+      "attributes": [],
+      "methods": []
+    }
+  ],
+  "relationships": [
+    {
+      "id": "relationship_001",
+      "name": "none",
+      "type": "inheritance",
+      "direction": "sourceToTarget",
+      "source": "ConcreteProduct",
+      "target": "Product",
+      "source_cardinality": "none",
+      "target_cardinality": "none"
+    }
+  ]
+}

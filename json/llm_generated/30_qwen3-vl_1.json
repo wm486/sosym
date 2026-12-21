@@ -1,0 +1,61 @@
+{
+  "id": "diagram-order-system-01",
+  "name": "Order System Sketch",
+  "classes": [
+    {
+      "id": "class-order",
+      "name": "Order",
+      "type": "class",
+      "stereotype": "none",
+      "attributes": [
+        {
+          "name": "orderNumber",
+          "type": "String",
+          "visibility": "public"
+        },
+        {
+          "name": "total",
+          "type": "double",
+          "visibility": "public"
+        }
+      ],
+      "methods": []
+    },
+    {
+      "id": "class-order-item",
+      "name": "OrderItem",
+      "type": "class",
+      "stereotype": "none",
+      "attributes": [
+        {
+          "name": "item",
+          "type": "String",
+          "visibility": "public"
+        },
+        {
+          "name": "quantity",
+          "type": "int",
+          "visibility": "public"
+        },
+        {
+          "name": "price",
+          "type": "double",
+          "visibility": "public"
+        }
+      ],
+      "methods": []
+    }
+  ],
+  "relationships": [
+    {
+      "id": "rel-order-orderitem",
+      "name": "items",
+      "type": "association",
+      "direction": "none",
+      "source": "Order",
+      "target": "OrderItem",
+      "source_cardinality": "1",
+      "target_cardinality": ""
+    }
+  ]
+}

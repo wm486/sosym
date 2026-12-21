@@ -1,0 +1,29 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<xmi:XMI xmlns:xmi="http://www.omg.org/spec/XMI/20131001" xmlns:uml="http://www.omg.org/spec/UML/20131001" xmlns:StandardProfile="http://www.omg.org/spec/UML/20131001/StandardProfile">
+  <uml:Model xmi:type="uml:Model" xmi:id="_md0da59734082289f1ad0d178a9c7bb48_model" name="15_mistral-large_2.json">
+    <packagedElement xmi:type="uml:Interface" xmi:id="_md0da59734082289f1ad0d178a9c7bb48_class_1" name="Component">
+      <ownedAttribute xmi:type="uml:Property" xmi:id="_md0da59734082289f1ad0d178a9c7bb48_class_1_attribute_1" name="attrA" visibility="public" type="_md0da59734082289f1ad0d178a9c7bb48_type_1" />
+      <ownedAttribute xmi:type="uml:Property" xmi:id="_md0da59734082289f1ad0d178a9c7bb48_association_3_source_end" visibility="public" type="_md0da59734082289f1ad0d178a9c7bb48_class_3" association="_md0da59734082289f1ad0d178a9c7bb48_association_3" aggregation="none">
+        <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_md0da59734082289f1ad0d178a9c7bb48_association_3_source_end_lower" value="1" />
+        <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_md0da59734082289f1ad0d178a9c7bb48_association_3_source_end_upper" value="1" />
+      </ownedAttribute>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Class" xmi:id="_md0da59734082289f1ad0d178a9c7bb48_class_2" name="ConcreteComponent">
+      <interfaceRealization xmi:type="uml:InterfaceRealization" xmi:id="_md0da59734082289f1ad0d178a9c7bb48_realization_1" contract="_md0da59734082289f1ad0d178a9c7bb48_class_1" client="_md0da59734082289f1ad0d178a9c7bb48_class_2" supplier="_md0da59734082289f1ad0d178a9c7bb48_class_1" />
+      <ownedAttribute xmi:type="uml:Property" xmi:id="_md0da59734082289f1ad0d178a9c7bb48_class_2_attribute_1" name="attrB" visibility="private" type="_md0da59734082289f1ad0d178a9c7bb48_type_1" />
+    </packagedElement>
+    <packagedElement xmi:type="uml:Class" xmi:id="_md0da59734082289f1ad0d178a9c7bb48_class_3" name="Decorator">
+      <interfaceRealization xmi:type="uml:InterfaceRealization" xmi:id="_md0da59734082289f1ad0d178a9c7bb48_realization_2" contract="_md0da59734082289f1ad0d178a9c7bb48_class_1" client="_md0da59734082289f1ad0d178a9c7bb48_class_3" supplier="_md0da59734082289f1ad0d178a9c7bb48_class_1" />
+      <ownedAttribute xmi:type="uml:Property" xmi:id="_md0da59734082289f1ad0d178a9c7bb48_class_3_attribute_1" name="component" visibility="private" type="_md0da59734082289f1ad0d178a9c7bb48_class_1" />
+      <ownedAttribute xmi:type="uml:Property" xmi:id="_md0da59734082289f1ad0d178a9c7bb48_association_3_target_end" visibility="private" type="_md0da59734082289f1ad0d178a9c7bb48_class_1" association="_md0da59734082289f1ad0d178a9c7bb48_association_3" aggregation="none">
+        <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_md0da59734082289f1ad0d178a9c7bb48_association_3_target_end_lower" value="1" />
+        <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_md0da59734082289f1ad0d178a9c7bb48_association_3_target_end_upper" value="1" />
+      </ownedAttribute>
+    </packagedElement>
+    <packagedElement xmi:type="uml:PrimitiveType" xmi:id="_md0da59734082289f1ad0d178a9c7bb48_type_1" name="String" />
+    <packagedElement xmi:type="uml:Association" xmi:id="_md0da59734082289f1ad0d178a9c7bb48_association_3">
+      <memberEnd xmi:idref="_md0da59734082289f1ad0d178a9c7bb48_association_3_target_end" />
+      <memberEnd xmi:idref="_md0da59734082289f1ad0d178a9c7bb48_association_3_source_end" />
+    </packagedElement>
+  </uml:Model>
+</xmi:XMI>

@@ -1,0 +1,33 @@
+@startuml
+' Diagram ID: game<U+002D>system<U+002D>diagram<U+002D>001
+title 62<U+005F>qwen3<U+002D>vl<U+005F>3.json
+skinparam classAttributeIconSize 0
+hide empty members
+
+' Class ID: class<U+002D>game
+class "Game" as C1 {
+}
+
+' Class ID: class<U+002D>board
+class "Board" as C2 {
+}
+
+' Class ID: class<U+002D>square
+class "Square" as C3 {
+  {field} ~x : int
+  {field} ~y : int
+}
+
+' Class ID: class<U+002D>piece
+class "Piece" as C4 {
+  {field} ~label : String
+}
+
+' Relationship ID: rel<U+002D>game<U+002D>board
+C1 "1" -- "1" C2
+' Relationship ID: rel<U+002D>board<U+002D>square
+C2 "1" -- C3 : squares
+' Relationship ID: rel<U+002D>piece<U+002D>square
+C4 "0..1" -- "0..1" C3
+
+@enduml

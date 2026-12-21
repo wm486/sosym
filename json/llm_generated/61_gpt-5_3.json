@@ -1,0 +1,89 @@
+{
+  "id": "model-1",
+  "name": "Cattery Model",
+  "classes": [
+    {
+      "id": "class-1",
+      "name": "Cattery",
+      "type": "class",
+      "stereotype": "none",
+      "attributes": [
+        {
+          "name": "name",
+          "type": "String"
+        },
+        {
+          "name": "address",
+          "type": "String"
+        }
+      ],
+      "methods": []
+    },
+    {
+      "id": "class-2",
+      "name": "Cat",
+      "type": "class",
+      "stereotype": "none",
+      "attributes": [
+        {
+          "name": "breed",
+          "type": "String"
+        },
+        {
+          "name": "age",
+          "type": "double"
+        },
+        {
+          "name": "id",
+          "type": "String"
+        }
+      ],
+      "methods": []
+    },
+    {
+      "id": "class-3",
+      "name": "Person",
+      "type": "class",
+      "stereotype": "none",
+      "attributes": [
+        {
+          "name": "name",
+          "type": "String"
+        }
+      ],
+      "methods": []
+    }
+  ],
+  "relationships": [
+    {
+      "id": "rel-1",
+      "name": "residents",
+      "type": "association",
+      "direction": "none",
+      "source": "Cattery",
+      "target": "Cat",
+      "source_cardinality": "*",
+      "target_cardinality": "0..1"
+    },
+    {
+      "id": "rel-2",
+      "name": "manages",
+      "type": "association",
+      "direction": "none",
+      "source": "Person",
+      "target": "Cattery",
+      "source_cardinality": "1",
+      "target_cardinality": "*"
+    },
+    {
+      "id": "rel-3",
+      "name": "owner",
+      "type": "association",
+      "direction": "none",
+      "source": "Person",
+      "target": "Cat",
+      "source_cardinality": "1",
+      "target_cardinality": "*"
+    }
+  ]
+}

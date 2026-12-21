@@ -1,0 +1,57 @@
+@startuml
+' Diagram ID: model<U+002D>1
+title 44.json
+skinparam classAttributeIconSize 0
+hide empty members
+
+' Class ID: c1
+class "User" as C1 {
+  {field} Id
+  {field} name
+  {field} surname
+  {field} phone
+  {field} email
+  {field} paswd
+}
+
+' Class ID: c2
+class "Admin" as C2 {
+}
+
+' Class ID: c3
+class "Reservation" as C3 {
+  {field} Id : int
+  {field} payment : int
+  {field} seat : int
+}
+
+' Class ID: c4
+class "Ticket List" as C4 {
+  {field} time : str
+  {field} isActive : bool
+}
+
+' Class ID: c5
+class "Airport" as C5 {
+  {field} name : str
+  {field} phone : str
+  {field} address : str
+}
+
+' Class ID: c6
+class "City" as C6 {
+  {field} name : str
+}
+
+' Relationship ID: r1
+C2 --|> C1
+' Relationship ID: r2
+C1 -- C3
+' Relationship ID: r3
+C3 -- C4
+' Relationship ID: r4
+C5 -- C4
+' Relationship ID: r5
+C6 -- C5
+
+@enduml

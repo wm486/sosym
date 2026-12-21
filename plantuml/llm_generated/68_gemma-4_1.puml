@@ -1,0 +1,26 @@
+@startuml
+' Diagram ID: uml<U+005F>model<U+005F>001
+title 68<U+005F>gemma<U+002D>4<U+005F>1.json
+skinparam classAttributeIconSize 0
+hide empty members
+
+' Class ID: class<U+005F>program
+class "Program" as C1 {
+  {field} +Language : String
+}
+
+' Class ID: class<U+005F>procedure
+class "Procedure" as C2 {
+  {field} +sequential : boolean
+}
+
+' Class ID: class<U+005F>statement
+class "Statement" as C3 {
+}
+
+' Relationship ID: rel<U+005F>program<U+005F>procedure
+C1 "1" --> C2 : procedures
+' Relationship ID: rel<U+005F>procedure<U+005F>statement
+C2 "1" --> C3 : statement
+
+@enduml

@@ -1,0 +1,27 @@
+@startuml
+' Diagram ID: model<U+002D>1
+title 50<U+005F>gpt<U+002D>5<U+005F>1.json
+skinparam classAttributeIconSize 0
+hide empty members
+
+' Class ID: class<U+002D>Worker
+class "Worker" as C1 {
+  {field} name : string
+}
+
+' Class ID: class<U+002D>Task
+class "Task" as C2 {
+  {field} name : string
+}
+
+' Class ID: class<U+002D>PeriodicTask
+class "PeriodicTask" as C3 {
+  {field} periodicity : string
+}
+
+' Relationship ID: rel<U+002D>1
+C3 --|> C2
+' Relationship ID: rel<U+002D>2
+C1 "0..1" -- "<U+002A>" C3
+
+@enduml

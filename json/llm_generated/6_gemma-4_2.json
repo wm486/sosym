@@ -1,0 +1,100 @@
+{
+  "id": "uml_diagram_001",
+  "name": "Person-Address-Student Model",
+  "classes": [
+    {
+      "id": "class_person",
+      "name": "Person",
+      "type": "class",
+      "stereotype": "none",
+      "attributes": [
+        {
+          "name": "name",
+          "type": "",
+          "visibility": ""
+        },
+        {
+          "name": "number",
+          "type": "",
+          "visibility": ""
+        },
+        {
+          "name": "email",
+          "type": "",
+          "visibility": ""
+        }
+      ],
+      "methods": []
+    },
+    {
+      "id": "class_address",
+      "name": "Address",
+      "type": "class",
+      "stereotype": "none",
+      "attributes": [
+        {
+          "name": "street",
+          "type": "",
+          "visibility": ""
+        },
+        {
+          "name": "city",
+          "type": "",
+          "visibility": ""
+        },
+        {
+          "name": "state",
+          "type": "",
+          "visibility": ""
+        },
+        {
+          "name": "postcode",
+          "type": "",
+          "visibility": ""
+        }
+      ],
+      "methods": []
+    },
+    {
+      "id": "class_student",
+      "name": "Student",
+      "type": "class",
+      "stereotype": "none",
+      "attributes": [
+        {
+          "name": "number",
+          "type": "",
+          "visibility": ""
+        },
+        {
+          "name": "mark",
+          "type": "",
+          "visibility": ""
+        }
+      ],
+      "methods": []
+    }
+  ],
+  "relationships": [
+    {
+      "id": "rel_person_address",
+      "name": "none",
+      "type": "association",
+      "direction": "none",
+      "source": "Person",
+      "target": "Address",
+      "source_cardinality": "0...1",
+      "target_cardinality": "1"
+    },
+    {
+      "id": "rel_student_person",
+      "name": "none",
+      "type": "inheritance",
+      "direction": "sourceToTarget",
+      "source": "Student",
+      "target": "Person",
+      "source_cardinality": "none",
+      "target_cardinality": "none"
+    }
+  ]
+}

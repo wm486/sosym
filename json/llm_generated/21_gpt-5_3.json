@@ -1,0 +1,43 @@
+{
+  "id": "model-1",
+  "name": "",
+  "classes": [
+    {
+      "id": "class-1",
+      "name": "Person",
+      "type": "class",
+      "attributes": [
+        {
+          "name": "name",
+          "type": "String"
+        }
+      ],
+      "methods": []
+    },
+    {
+      "id": "class-2",
+      "name": "User",
+      "type": "class",
+      "attributes": [
+        {
+          "name": "userName",
+          "type": "String"
+        },
+        {
+          "name": "password",
+          "type": "String"
+        }
+      ],
+      "methods": []
+    }
+  ],
+  "relationships": [
+    {
+      "id": "rel-1",
+      "type": "inheritance",
+      "direction": "sourceToTarget",
+      "source": "User",
+      "target": "Person"
+    }
+  ]
+}

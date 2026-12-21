@@ -1,0 +1,12 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<xmi:XMI xmlns:xmi="http://www.omg.org/spec/XMI/20131001" xmlns:uml="http://www.omg.org/spec/UML/20131001" xmlns:StandardProfile="http://www.omg.org/spec/UML/20131001/StandardProfile">
+  <uml:Model xmi:type="uml:Model" xmi:id="_m13162462e758af4df4a3e8e29f8f31c2_model" name="10_qwen3-vl_3.json">
+    <packagedElement xmi:type="uml:Class" xmi:id="_m13162462e758af4df4a3e8e29f8f31c2_class_1" name="Member" />
+    <packagedElement xmi:type="uml:Class" xmi:id="_m13162462e758af4df4a3e8e29f8f31c2_class_2" name="Lecturer">
+      <generalization xmi:type="uml:Generalization" xmi:id="_m13162462e758af4df4a3e8e29f8f31c2_inheritance_1" general="_m13162462e758af4df4a3e8e29f8f31c2_class_1" />
+    </packagedElement>
+    <packagedElement xmi:type="uml:Class" xmi:id="_m13162462e758af4df4a3e8e29f8f31c2_class_3" name="Student">
+      <generalization xmi:type="uml:Generalization" xmi:id="_m13162462e758af4df4a3e8e29f8f31c2_inheritance_2" general="_m13162462e758af4df4a3e8e29f8f31c2_class_1" />
+    </packagedElement>
+  </uml:Model>
+</xmi:XMI>

@@ -1,0 +1,104 @@
+{
+  "id": "model-1",
+  "name": "SequenceInteractionModel",
+  "classes": [
+    {
+      "id": "class-Interaction",
+      "name": "Interaction",
+      "type": "class",
+      "attributes": [
+        {
+          "name": "processId",
+          "type": "String"
+        }
+      ],
+      "methods": []
+    },
+    {
+      "id": "class-LifeLine",
+      "name": "LifeLine",
+      "type": "class",
+      "attributes": [
+        {
+          "name": "terminates",
+          "type": "boolean"
+        }
+      ],
+      "methods": []
+    },
+    {
+      "id": "class-Object",
+      "name": "Object",
+      "type": "class",
+      "attributes": [
+        {
+          "name": "name",
+          "type": "String"
+        },
+        {
+          "name": "class",
+          "type": "String"
+        }
+      ],
+      "methods": []
+    },
+    {
+      "id": "class-Message",
+      "name": "Message",
+      "type": "class",
+      "attributes": [
+        {
+          "name": "operation",
+          "type": "String"
+        },
+        {
+          "name": "sequenceNumber",
+          "type": "String"
+        }
+      ],
+      "methods": []
+    }
+  ],
+  "relationships": [
+    {
+      "id": "rel-1",
+      "name": "instances",
+      "type": "association",
+      "direction": "none",
+      "source": "Interaction",
+      "target": "LifeLine",
+      "source_cardinality": "1",
+      "target_cardinality": "*"
+    },
+    {
+      "id": "rel-2",
+      "name": "object",
+      "type": "association",
+      "direction": "none",
+      "source": "LifeLine",
+      "target": "Object",
+      "source_cardinality": "0..1",
+      "target_cardinality": "1"
+    },
+    {
+      "id": "rel-3",
+      "name": "from",
+      "type": "association",
+      "direction": "none",
+      "source": "LifeLine",
+      "target": "Message",
+      "source_cardinality": "*",
+      "target_cardinality": "1"
+    },
+    {
+      "id": "rel-4",
+      "name": "to",
+      "type": "association",
+      "direction": "none",
+      "source": "LifeLine",
+      "target": "Message",
+      "source_cardinality": "*",
+      "target_cardinality": "1"
+    }
+  ]
+}

@@ -1,0 +1,46 @@
+@startuml
+' Diagram ID: diagram<U+005F>01
+title 53<U+005F>gemma<U+002D>4<U+005F>1.json
+skinparam classAttributeIconSize 0
+hide empty members
+
+' Class ID: class<U+005F>student
+class "Student" as C1 {
+  {field} +name
+  {field} +address
+  {field} +phone
+  {field} +id
+  {field} +mark
+}
+
+' Class ID: class<U+005F>enrollment
+class "Enrollment" as C2 {
+  {field} +marks
+}
+
+' Class ID: class<U+005F>seminar
+class "Seminar" as C3 {
+  {field} +name
+  {field} +id
+  {field} +fees
+}
+
+' Class ID: class<U+005F>professor
+class "Professor" as C4 {
+  {field} +name
+  {field} +address
+  {field} +phone
+  {field} +email
+  {field} +salary
+}
+
+' Relationship ID: rel<U+005F>student<U+005F>enrollment
+C1 "1" -- "1.." C2 : enrolled
+' Relationship ID: rel<U+005F>enrollment<U+005F>seminar
+C2 "1.." -- "1" C3 : in
+' Relationship ID: rel<U+005F>student<U+005F>seminar
+C1 "0.." -- "0.." C3 : on waiting list
+' Relationship ID: rel<U+005F>professor<U+005F>seminar
+C4 "1" -- "0.." C3 : instructs
+
+@enduml

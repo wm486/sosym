@@ -1,0 +1,62 @@
+{
+  "id": "composite-pattern-sketch",
+  "name": "Component Diagram",
+  "classes": [
+    {
+      "id": "class_component",
+      "name": "Component",
+      "type": "class",
+      "stereotype": "none",
+      "attributes": [],
+      "methods": []
+    },
+    {
+      "id": "class_leaf",
+      "name": "Leaf",
+      "type": "class",
+      "stereotype": "none",
+      "attributes": [],
+      "methods": []
+    },
+    {
+      "id": "class_composite",
+      "name": "Composite",
+      "type": "class",
+      "stereotype": "none",
+      "attributes": [],
+      "methods": []
+    }
+  ],
+  "relationships": [
+    {
+      "id": "rel_leaf_component",
+      "name": "none",
+      "type": "inheritance",
+      "direction": "sourceToTarget",
+      "source": "Leaf",
+      "target": "Component",
+      "source_cardinality": "none",
+      "target_cardinality": "none"
+    },
+    {
+      "id": "rel_composite_component",
+      "name": "none",
+      "type": "inheritance",
+      "direction": "sourceToTarget",
+      "source": "Composite",
+      "target": "Component",
+      "source_cardinality": "none",
+      "target_cardinality": "none"
+    },
+    {
+      "id": "rel_component_composite",
+      "name": "parent-child",
+      "type": "association",
+      "direction": "none",
+      "source": "Component",
+      "target": "Composite",
+      "source_cardinality": "0..",
+      "target_cardinality": "1"
+    }
+  ]
+}

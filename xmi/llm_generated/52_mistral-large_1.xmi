@@ -1,0 +1,39 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<xmi:XMI xmlns:xmi="http://www.omg.org/spec/XMI/20131001" xmlns:uml="http://www.omg.org/spec/UML/20131001" xmlns:StandardProfile="http://www.omg.org/spec/UML/20131001/StandardProfile">
+  <uml:Model xmi:type="uml:Model" xmi:id="_me1eec845c4fc6f80f31357b9a9662cbe_model" name="52_mistral-large_1.json">
+    <packagedElement xmi:type="uml:Class" xmi:id="_me1eec845c4fc6f80f31357b9a9662cbe_class_1" name="Component">
+      <ownedOperation xmi:type="uml:Operation" xmi:id="_me1eec845c4fc6f80f31357b9a9662cbe_class_1_operation_1" name="operation" visibility="public" />
+    </packagedElement>
+    <packagedElement xmi:type="uml:Class" xmi:id="_me1eec845c4fc6f80f31357b9a9662cbe_class_2" name="Leaf">
+      <generalization xmi:type="uml:Generalization" xmi:id="_me1eec845c4fc6f80f31357b9a9662cbe_inheritance_1" general="_me1eec845c4fc6f80f31357b9a9662cbe_class_1" />
+      <ownedOperation xmi:type="uml:Operation" xmi:id="_me1eec845c4fc6f80f31357b9a9662cbe_class_2_operation_1" name="operation" visibility="public" />
+    </packagedElement>
+    <packagedElement xmi:type="uml:Class" xmi:id="_me1eec845c4fc6f80f31357b9a9662cbe_class_3" name="Composite">
+      <generalization xmi:type="uml:Generalization" xmi:id="_me1eec845c4fc6f80f31357b9a9662cbe_inheritance_2" general="_me1eec845c4fc6f80f31357b9a9662cbe_class_1" />
+      <ownedAttribute xmi:type="uml:Property" xmi:id="_me1eec845c4fc6f80f31357b9a9662cbe_composition_3_target_end" visibility="private" type="_me1eec845c4fc6f80f31357b9a9662cbe_class_1" association="_me1eec845c4fc6f80f31357b9a9662cbe_composition_3" aggregation="composite">
+        <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_me1eec845c4fc6f80f31357b9a9662cbe_composition_3_target_end_lower" value="0" />
+        <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_me1eec845c4fc6f80f31357b9a9662cbe_composition_3_target_end_upper" value="*" />
+      </ownedAttribute>
+      <ownedOperation xmi:type="uml:Operation" xmi:id="_me1eec845c4fc6f80f31357b9a9662cbe_class_3_operation_1" name="operation" visibility="public" />
+      <ownedOperation xmi:type="uml:Operation" xmi:id="_me1eec845c4fc6f80f31357b9a9662cbe_class_3_operation_2" name="add" visibility="public">
+        <ownedParameter xmi:type="uml:Parameter" xmi:id="_me1eec845c4fc6f80f31357b9a9662cbe_class_3_operation_2_parameter_1" name="child" direction="in" type="_me1eec845c4fc6f80f31357b9a9662cbe_class_1" />
+      </ownedOperation>
+      <ownedOperation xmi:type="uml:Operation" xmi:id="_me1eec845c4fc6f80f31357b9a9662cbe_class_3_operation_3" name="remove" visibility="public">
+        <ownedParameter xmi:type="uml:Parameter" xmi:id="_me1eec845c4fc6f80f31357b9a9662cbe_class_3_operation_3_parameter_1" name="child" direction="in" type="_me1eec845c4fc6f80f31357b9a9662cbe_class_1" />
+      </ownedOperation>
+      <ownedOperation xmi:type="uml:Operation" xmi:id="_me1eec845c4fc6f80f31357b9a9662cbe_class_3_operation_4" name="getChild" visibility="public">
+        <ownedParameter xmi:type="uml:Parameter" xmi:id="_me1eec845c4fc6f80f31357b9a9662cbe_class_3_operation_4_parameter_1" name="index" direction="in" type="_me1eec845c4fc6f80f31357b9a9662cbe_type_1" />
+        <ownedParameter xmi:type="uml:Parameter" xmi:id="_me1eec845c4fc6f80f31357b9a9662cbe_class_3_operation_4_return" direction="return" type="_me1eec845c4fc6f80f31357b9a9662cbe_class_1" />
+      </ownedOperation>
+    </packagedElement>
+    <packagedElement xmi:type="uml:PrimitiveType" xmi:id="_me1eec845c4fc6f80f31357b9a9662cbe_type_1" name="Integer" />
+    <packagedElement xmi:type="uml:Association" xmi:id="_me1eec845c4fc6f80f31357b9a9662cbe_composition_3" name="children">
+      <memberEnd xmi:idref="_me1eec845c4fc6f80f31357b9a9662cbe_composition_3_target_end" />
+      <memberEnd xmi:idref="_me1eec845c4fc6f80f31357b9a9662cbe_composition_3_source_end" />
+      <ownedEnd xmi:type="uml:Property" xmi:id="_me1eec845c4fc6f80f31357b9a9662cbe_composition_3_source_end" visibility="private" type="_me1eec845c4fc6f80f31357b9a9662cbe_class_3" association="_me1eec845c4fc6f80f31357b9a9662cbe_composition_3" aggregation="none">
+        <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_me1eec845c4fc6f80f31357b9a9662cbe_composition_3_source_end_lower" value="1" />
+        <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_me1eec845c4fc6f80f31357b9a9662cbe_composition_3_source_end_upper" value="1" />
+      </ownedEnd>
+    </packagedElement>
+  </uml:Model>
+</xmi:XMI>

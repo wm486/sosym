@@ -1,0 +1,52 @@
+{
+  "id": "model_01",
+  "name": "Box System",
+  "classes": [
+    {
+      "id": "class_01",
+      "name": "Box",
+      "type": "class",
+      "stereotype": "none",
+      "attributes": [],
+      "methods": []
+    },
+    {
+      "id": "class_02",
+      "name": "BoxMaximumweight",
+      "type": "class",
+      "stereotype": "none",
+      "attributes": [],
+      "methods": []
+    },
+    {
+      "id": "class_03",
+      "name": "Item",
+      "type": "class",
+      "stereotype": "none",
+      "attributes": [],
+      "methods": []
+    }
+  ],
+  "relationships": [
+    {
+      "id": "rel_01",
+      "name": "none",
+      "type": "inheritance",
+      "direction": "sourceToTarget",
+      "source": "BoxMaximumweight",
+      "target": "Box",
+      "source_cardinality": "none",
+      "target_cardinality": "none"
+    },
+    {
+      "id": "rel_02",
+      "name": "none",
+      "type": "association",
+      "direction": "none",
+      "source": "BoxMaximumweight",
+      "target": "Item",
+      "source_cardinality": "1",
+      "target_cardinality": ""
+    }
+  ]
+}

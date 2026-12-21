@@ -1,0 +1,116 @@
+{
+  "id": "composite_pattern_diagram",
+  "name": "CompositePattern",
+  "classes": [
+    {
+      "id": "component",
+      "name": "Component",
+      "type": "class",
+      "stereotype": "none",
+      "attributes": [],
+      "methods": [
+        {
+          "name": "operation",
+          "returnType": "void",
+          "visibility": "public",
+          "parameters": []
+        }
+      ]
+    },
+    {
+      "id": "leaf",
+      "name": "Leaf",
+      "type": "class",
+      "stereotype": "none",
+      "attributes": [],
+      "methods": [
+        {
+          "name": "operation",
+          "returnType": "void",
+          "visibility": "public",
+          "parameters": []
+        }
+      ]
+    },
+    {
+      "id": "composite",
+      "name": "Composite",
+      "type": "class",
+      "stereotype": "none",
+      "attributes": [],
+      "methods": [
+        {
+          "name": "operation",
+          "returnType": "void",
+          "visibility": "public",
+          "parameters": []
+        },
+        {
+          "name": "add",
+          "returnType": "void",
+          "visibility": "public",
+          "parameters": [
+            {
+              "name": "child",
+              "type": "Component"
+            }
+          ]
+        },
+        {
+          "name": "remove",
+          "returnType": "void",
+          "visibility": "public",
+          "parameters": [
+            {
+              "name": "child",
+              "type": "Component"
+            }
+          ]
+        },
+        {
+          "name": "getChild",
+          "returnType": "Component",
+          "visibility": "public",
+          "parameters": [
+            {
+              "name": "index",
+              "type": "int"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "relationships": [
+    {
+      "id": "inheritance_leaf_component",
+      "name": "none",
+      "type": "inheritance",
+      "direction": "sourceToTarget",
+      "source": "Leaf",
+      "target": "Component",
+      "source_cardinality": "none",
+      "target_cardinality": "none"
+    },
+    {
+      "id": "inheritance_composite_component",
+      "name": "none",
+      "type": "inheritance",
+      "direction": "sourceToTarget",
+      "source": "Composite",
+      "target": "Component",
+      "source_cardinality": "none",
+      "target_cardinality": "none"
+    },
+    {
+      "id": "composition_composite_component",
+      "name": "children",
+      "type": "composition",
+      "direction": "sourceToTarget",
+      "source": "Composite",
+      "target": "Component",
+      "source_cardinality": "1",
+      "target_cardinality": "0.."
+    }
+  ]
+}

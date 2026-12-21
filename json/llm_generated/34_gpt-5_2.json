@@ -1,0 +1,83 @@
+{
+  "id": "model-001",
+  "name": "Unspecified System",
+  "classes": [
+    {
+      "id": "cls-customer",
+      "name": "Customer",
+      "type": "class",
+      "stereotype": "none",
+      "attributes": [
+        {
+          "name": "customerId",
+          "type": "String"
+        }
+      ],
+      "methods": []
+    },
+    {
+      "id": "cls-order",
+      "name": "Order",
+      "type": "class",
+      "stereotype": "none",
+      "attributes": [
+        {
+          "name": "orderNo",
+          "type": "int"
+        },
+        {
+          "name": "total",
+          "type": "double"
+        }
+      ],
+      "methods": []
+    },
+    {
+      "id": "cls-orderitem",
+      "name": "Order Item",
+      "type": "class",
+      "stereotype": "none",
+      "attributes": [
+        {
+          "name": "productCode",
+          "type": "int"
+        },
+        {
+          "name": "product",
+          "type": "String"
+        },
+        {
+          "name": "price",
+          "type": "int"
+        },
+        {
+          "name": "quantity",
+          "type": "int"
+        }
+      ],
+      "methods": []
+    }
+  ],
+  "relationships": [
+    {
+      "id": "rel-customer-order",
+      "name": "none",
+      "type": "association",
+      "direction": "none",
+      "source": "Customer",
+      "target": "Order",
+      "source_cardinality": "1",
+      "target_cardinality": "*"
+    },
+    {
+      "id": "rel-order-orderitem",
+      "name": "none",
+      "type": "association",
+      "direction": "none",
+      "source": "Order",
+      "target": "Order Item",
+      "source_cardinality": "1",
+      "target_cardinality": "*"
+    }
+  ]
+}

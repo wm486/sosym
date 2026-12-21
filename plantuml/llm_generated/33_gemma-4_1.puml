@@ -1,0 +1,35 @@
+@startuml
+' Diagram ID: system<U+005F>01
+title 33<U+005F>gemma<U+002D>4<U+005F>1.json
+skinparam classAttributeIconSize 0
+hide empty members
+
+' Class ID: cls<U+005F>student
+class "Student" as C1 {
+  {field} +id : String
+  {field} +name : String
+  {field} +year : int
+}
+
+' Class ID: cls<U+005F>course
+class "Course" as C2 {
+  {field} +code : String
+  {field} +credits : int
+}
+
+' Class ID: cls<U+005F>bscstudent
+class "BScStudent" as C3 {
+}
+
+' Class ID: cls<U+005F>mscstudent
+class "MScStudent" as C4 {
+}
+
+' Relationship ID: rel<U+005F>01
+C1 -- C2 : attends
+' Relationship ID: rel<U+005F>02
+C3 --|> C1
+' Relationship ID: rel<U+005F>03
+C4 --|> C1
+
+@enduml

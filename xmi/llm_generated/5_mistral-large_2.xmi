@@ -1,0 +1,12 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<xmi:XMI xmlns:xmi="http://www.omg.org/spec/XMI/20131001" xmlns:uml="http://www.omg.org/spec/UML/20131001" xmlns:StandardProfile="http://www.omg.org/spec/UML/20131001/StandardProfile">
+  <uml:Model xmi:type="uml:Model" xmi:id="_m01cb3a5cec67d8397acef8cc441dc289_model" name="5_mistral-large_2.json">
+    <packagedElement xmi:type="uml:Class" xmi:id="_m01cb3a5cec67d8397acef8cc441dc289_class_1" name="Citizen">
+      <generalization xmi:type="uml:Generalization" xmi:id="_m01cb3a5cec67d8397acef8cc441dc289_inheritance_1" general="_m01cb3a5cec67d8397acef8cc441dc289_class_2" />
+    </packagedElement>
+    <packagedElement xmi:type="uml:Class" xmi:id="_m01cb3a5cec67d8397acef8cc441dc289_class_2" name="Person" />
+    <packagedElement xmi:type="uml:Class" xmi:id="_m01cb3a5cec67d8397acef8cc441dc289_class_3" name="Forlager">
+      <generalization xmi:type="uml:Generalization" xmi:id="_m01cb3a5cec67d8397acef8cc441dc289_inheritance_2" general="_m01cb3a5cec67d8397acef8cc441dc289_class_2" />
+    </packagedElement>
+  </uml:Model>
+</xmi:XMI>

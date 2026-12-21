@@ -1,0 +1,35 @@
+@startuml
+' Diagram ID: sec<U+005F>sys<U+005F>001
+title 69<U+005F>gemma<U+002D>4<U+005F>1.json
+skinparam classAttributeIconSize 0
+hide empty members
+
+' Class ID: cls<U+005F>security<U+005F>system
+class "SecuritySystem" as C1 {
+  {field} +location : String
+}
+
+' Class ID: cls<U+005F>monitor
+class "Monitor" as C2 {
+  {field} +location : int
+  {field} +mode : int
+}
+
+' Class ID: cls<U+005F>alarm
+class "Alarm" as C3 {
+  {field} +on : Boolean
+}
+
+' Class ID: cls<U+005F>controller
+class "Controller" as C4 {
+  {field} +active : Boolean
+}
+
+' Relationship ID: rel<U+005F>sys<U+005F>monitor
+C1 "1" --> C2 : monitors
+' Relationship ID: rel<U+005F>sys<U+005F>alarm
+C1 "1" --> C3 : alarms
+' Relationship ID: rel<U+005F>sys<U+005F>controller
+C1 "1" -- "1" C4
+
+@enduml

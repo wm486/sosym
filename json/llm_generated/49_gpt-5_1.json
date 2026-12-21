@@ -1,0 +1,215 @@
+{
+  "id": "model-1",
+  "name": "unknown",
+  "classes": [
+    {
+      "id": "c1",
+      "name": "Firm",
+      "type": "class",
+      "attributes": [
+        {
+          "name": "name",
+          "type": "string"
+        }
+      ],
+      "methods": []
+    },
+    {
+      "id": "c2",
+      "name": "Admin",
+      "type": "class",
+      "attributes": [
+        {
+          "name": "name",
+          "type": "string"
+        },
+        {
+          "name": "address",
+          "type": "string"
+        }
+      ],
+      "methods": []
+    },
+    {
+      "id": "c3",
+      "name": "Shareholder",
+      "type": "class",
+      "attributes": [
+        {
+          "name": "shares",
+          "type": "int"
+        },
+        {
+          "name": "id",
+          "type": "string"
+        },
+        {
+          "name": "name",
+          "type": "string"
+        }
+      ],
+      "methods": []
+    },
+    {
+      "id": "c4",
+      "name": "Assembly",
+      "type": "class",
+      "attributes": [
+        {
+          "name": "startTime"
+        },
+        {
+          "name": "endTime"
+        },
+        {
+          "name": "percShares"
+        },
+        {
+          "name": "maxNoDeleg"
+        }
+      ],
+      "methods": []
+    },
+    {
+      "id": "c5",
+      "name": "Delegation",
+      "type": "class",
+      "attributes": [],
+      "methods": []
+    },
+    {
+      "id": "c6",
+      "name": "Voting",
+      "type": "class",
+      "attributes": [
+        {
+          "name": "name",
+          "type": "string"
+        },
+        {
+          "name": "choiceA",
+          "type": "string"
+        },
+        {
+          "name": "choiceB",
+          "type": "string"
+        }
+      ],
+      "methods": []
+    },
+    {
+      "id": "c7",
+      "name": "Vote",
+      "type": "class",
+      "attributes": [
+        {
+          "name": "choice",
+          "type": "string"
+        }
+      ],
+      "methods": []
+    }
+  ],
+  "relationships": [
+    {
+      "id": "r1",
+      "name": "none",
+      "type": "association",
+      "direction": "none",
+      "source": "Firm",
+      "target": "Admin",
+      "source_cardinality": "none",
+      "target_cardinality": "1"
+    },
+    {
+      "id": "r2",
+      "name": "none",
+      "type": "association",
+      "direction": "none",
+      "source": "Firm",
+      "target": "Shareholder",
+      "source_cardinality": "none",
+      "target_cardinality": "1..*"
+    },
+    {
+      "id": "r3",
+      "name": "none",
+      "type": "association",
+      "direction": "none",
+      "source": "Firm",
+      "target": "Assembly",
+      "source_cardinality": "none",
+      "target_cardinality": "0..*"
+    },
+    {
+      "id": "r4",
+      "name": "none",
+      "type": "association",
+      "direction": "none",
+      "source": "Admin",
+      "target": "Assembly",
+      "source_cardinality": "none",
+      "target_cardinality": "none"
+    },
+    {
+      "id": "r5",
+      "name": "none",
+      "type": "association",
+      "direction": "none",
+      "source": "Shareholder",
+      "target": "Assembly",
+      "source_cardinality": "0..*",
+      "target_cardinality": "1"
+    },
+    {
+      "id": "r6",
+      "name": "none",
+      "type": "association",
+      "direction": "none",
+      "source": "Assembly",
+      "target": "Delegation",
+      "source_cardinality": "1",
+      "target_cardinality": "0..*"
+    },
+    {
+      "id": "r7",
+      "name": "none",
+      "type": "association",
+      "direction": "none",
+      "source": "Shareholder",
+      "target": "Delegation",
+      "source_cardinality": "none",
+      "target_cardinality": "0..*"
+    },
+    {
+      "id": "r8",
+      "name": "none",
+      "type": "association",
+      "direction": "none",
+      "source": "Assembly",
+      "target": "Voting",
+      "source_cardinality": "1",
+      "target_cardinality": "0..*"
+    },
+    {
+      "id": "r9",
+      "name": "none",
+      "type": "association",
+      "direction": "none",
+      "source": "Shareholder",
+      "target": "Vote",
+      "source_cardinality": "none",
+      "target_cardinality": "none"
+    },
+    {
+      "id": "r10",
+      "name": "none",
+      "type": "association",
+      "direction": "none",
+      "source": "Vote",
+      "target": "Voting",
+      "source_cardinality": "0..1",
+      "target_cardinality": "1"
+    }
+  ]
+}

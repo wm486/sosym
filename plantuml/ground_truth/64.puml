@@ -1,0 +1,40 @@
+@startuml
+' Diagram ID: model<U+002D>journey<U+002D>route<U+002D>1
+title 64.json
+skinparam classAttributeIconSize 0
+hide empty members
+
+' Class ID: cls<U+002D>journey
+class "Journey" as C1 {
+  {field} jId : String
+}
+
+' Class ID: cls<U+002D>route
+class "Route" as C2 {
+  {field} rId : String
+}
+
+' Class ID: cls<U+002D>place
+class "Place" as C3 {
+  {field} pId : String
+  {field} name : String
+  {field} x : double
+  {field} y : double
+}
+
+' Class ID: cls<U+002D>transportmode
+class "TransportMode" as C4 {
+  {field} name : String
+  {field} emissions : double
+}
+
+' Relationship ID: rel<U+002D>journey<U+002D>route
+C1 "1" -- "<U+002A>" C2 : possibleRoutes
+' Relationship ID: rel<U+002D>route<U+002D>place<U+002D>locations
+C2 "<U+002A>" -- "<U+002A>" C3 : locations
+' Relationship ID: rel<U+002D>route<U+002D>place<U+002D>to
+C3 "1" -- "<U+002A>" C4 : to
+' Relationship ID: rel<U+002D>route<U+002D>transportmode
+C3 "1" -- "<U+002A>" C4 : from
+
+@enduml

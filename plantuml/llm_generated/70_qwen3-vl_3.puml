@@ -1,0 +1,46 @@
+@startuml
+' Diagram ID: doc<U+005F>structure<U+005F>001
+title 70<U+005F>qwen3<U+002D>vl<U+005F>3.json
+skinparam classAttributeIconSize 0
+hide empty members
+
+' Class ID: cls<U+005F>document
+class "Document" as C1 {
+  {field} -title : String
+  {field} -author : String
+  {field} -url : String
+}
+
+' Class ID: cls<U+005F>part
+class "Part" as C2 {
+  {field} -name : String
+  {field} -number : String
+}
+
+' Class ID: cls<U+005F>chapter
+class "Chapter" as C3 {
+  {field} -name : String
+  {field} -number : int
+}
+
+' Class ID: cls<U+005F>section
+class "Section" as C4 {
+  {field} -title : String
+  {field} -number : String
+}
+
+' Class ID: cls<U+005F>paragraph
+class "Paragraph" as C5 {
+  {field} -text : String
+}
+
+' Relationship ID: rel<U+005F>doc<U+005F>part
+C1 "1" --> C2 : parts
+' Relationship ID: rel<U+005F>part<U+005F>chapter
+C2 "1" --> C3 : chapters
+' Relationship ID: rel<U+005F>chapter<U+005F>section
+C3 "1" --> C4 : sections
+' Relationship ID: rel<U+005F>section<U+005F>paragraph
+C4 "1" --> C5 : paragraphs
+
+@enduml

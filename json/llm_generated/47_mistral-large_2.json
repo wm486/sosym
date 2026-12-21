@@ -1,0 +1,128 @@
+{
+  "id": "sketch_uml_001",
+  "name": "AccessControlModel",
+  "classes": [
+    {
+      "id": "user_001",
+      "name": "User",
+      "type": "class",
+      "stereotype": "none",
+      "attributes": [
+        {
+          "name": "id",
+          "type": "str",
+          "visibility": "public"
+        }
+      ],
+      "methods": []
+    },
+    {
+      "id": "role_002",
+      "name": "Role",
+      "type": "class",
+      "stereotype": "none",
+      "attributes": [
+        {
+          "name": "name",
+          "type": "string",
+          "visibility": "public"
+        }
+      ],
+      "methods": []
+    },
+    {
+      "id": "session_003",
+      "name": "Session",
+      "type": "class",
+      "stereotype": "none",
+      "attributes": [],
+      "methods": []
+    },
+    {
+      "id": "permission_004",
+      "name": "Permission",
+      "type": "class",
+      "stereotype": "none",
+      "attributes": [],
+      "methods": []
+    },
+    {
+      "id": "object_005",
+      "name": "Object",
+      "type": "class",
+      "stereotype": "none",
+      "attributes": [],
+      "methods": []
+    },
+    {
+      "id": "operation_006",
+      "name": "Operation",
+      "type": "class",
+      "stereotype": "none",
+      "attributes": [],
+      "methods": []
+    }
+  ],
+  "relationships": [
+    {
+      "id": "rel_001",
+      "name": "none",
+      "type": "association",
+      "direction": "none",
+      "source": "User",
+      "target": "Session",
+      "source_cardinality": "none",
+      "target_cardinality": "none"
+    },
+    {
+      "id": "rel_002",
+      "name": "none",
+      "type": "association",
+      "direction": "none",
+      "source": "User",
+      "target": "Role",
+      "source_cardinality": "none",
+      "target_cardinality": "none"
+    },
+    {
+      "id": "rel_003",
+      "name": "none",
+      "type": "association",
+      "direction": "none",
+      "source": "Role",
+      "target": "Permission",
+      "source_cardinality": "none",
+      "target_cardinality": "none"
+    },
+    {
+      "id": "rel_004",
+      "name": "none",
+      "type": "association",
+      "direction": "none",
+      "source": "Permission",
+      "target": "Object",
+      "source_cardinality": "none",
+      "target_cardinality": "none"
+    },
+    {
+      "id": "rel_005",
+      "name": "none",
+      "type": "association",
+      "direction": "none",
+      "source": "Permission",
+      "target": "Operation",
+      "source_cardinality": "none",
+      "target_cardinality": "none"
+    },
+    {
+      "id": "rel_006",
+      "name": "none",
+      "type": "association",
+      "direction": "none",
+      "source": "Session",
+      "target": "Role",
+      "source_cardinality": "none",
+      "target_cardinality": "none"
+    }
+  ]
+}

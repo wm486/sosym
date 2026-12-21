@@ -1,0 +1,18 @@
+@startuml
+' Diagram ID: uml<U+005F>model<U+005F>001
+title 20<U+005F>gemma<U+002D>4<U+005F>3.json
+skinparam classAttributeIconSize 0
+hide empty members
+
+' Class ID: cls<U+005F>gp
+class "GP" as C1 {
+}
+
+' Class ID: cls<U+005F>doctor
+class "Doctor" as C2 {
+}
+
+' Relationship ID: rel<U+005F>doctor<U+005F>gp
+C2 --|> C1
+
+@enduml

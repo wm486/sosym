@@ -1,0 +1,12 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<xmi:XMI xmlns:xmi="http://www.omg.org/spec/XMI/20131001" xmlns:uml="http://www.omg.org/spec/UML/20131001" xmlns:StandardProfile="http://www.omg.org/spec/UML/20131001/StandardProfile">
+  <uml:Model xmi:type="uml:Model" xmi:id="_md802baf3e3a87006042a62d0f726e179_model" name="5_gpt-5_1.json">
+    <packagedElement xmi:type="uml:Class" xmi:id="_md802baf3e3a87006042a62d0f726e179_class_1" name="Person" />
+    <packagedElement xmi:type="uml:Class" xmi:id="_md802baf3e3a87006042a62d0f726e179_class_2" name="Citizen">
+      <generalization xmi:type="uml:Generalization" xmi:id="_md802baf3e3a87006042a62d0f726e179_inheritance_1" general="_md802baf3e3a87006042a62d0f726e179_class_1" />
+    </packagedElement>
+    <packagedElement xmi:type="uml:Class" xmi:id="_md802baf3e3a87006042a62d0f726e179_class_3" name="Foreigner">
+      <generalization xmi:type="uml:Generalization" xmi:id="_md802baf3e3a87006042a62d0f726e179_inheritance_2" general="_md802baf3e3a87006042a62d0f726e179_class_1" />
+    </packagedElement>
+  </uml:Model>
+</xmi:XMI>

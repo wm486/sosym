@@ -1,0 +1,186 @@
+{
+  "id": "uml_model_01",
+  "name": "Publication System",
+  "classes": [
+    {
+      "id": "class_publication",
+      "name": "Publication",
+      "type": "class",
+      "stereotype": "none",
+      "attributes": [
+        {
+          "name": "title",
+          "type": "string",
+          "visibility": "public"
+        }
+      ],
+      "methods": []
+    },
+    {
+      "id": "class_paperback",
+      "name": "Paperback",
+      "type": "class",
+      "stereotype": "none",
+      "attributes": [
+        {
+          "name": "id",
+          "type": "int",
+          "visibility": "public"
+        }
+      ],
+      "methods": []
+    },
+    {
+      "id": "class_hardcover",
+      "name": "Hardcover",
+      "type": "class",
+      "stereotype": "none",
+      "attributes": [
+        {
+          "name": "id",
+          "type": "int",
+          "visibility": "public"
+        }
+      ],
+      "methods": []
+    },
+    {
+      "id": "class_compilation_pb",
+      "name": "Compilation",
+      "type": "class",
+      "stereotype": "none",
+      "attributes": [
+        {
+          "name": "id",
+          "type": "int",
+          "visibility": "public"
+        },
+        {
+          "name": "pages",
+          "type": "int",
+          "visibility": "public"
+        }
+      ],
+      "methods": []
+    },
+    {
+      "id": "class_sweeping_pb",
+      "name": "Sweeping",
+      "type": "class",
+      "stereotype": "none",
+      "attributes": [
+        {
+          "name": "id",
+          "type": "int",
+          "visibility": "public"
+        },
+        {
+          "name": "pages",
+          "type": "int",
+          "visibility": "public"
+        }
+      ],
+      "methods": []
+    },
+    {
+      "id": "class_compilation_hc",
+      "name": "Compilation",
+      "type": "class",
+      "stereotype": "none",
+      "attributes": [
+        {
+          "name": "id",
+          "type": "number",
+          "visibility": "public"
+        },
+        {
+          "name": "pages",
+          "type": "int",
+          "visibility": "public"
+        }
+      ],
+      "methods": []
+    },
+    {
+      "id": "class_sweeping_hc",
+      "name": "Sweeping",
+      "type": "class",
+      "stereotype": "none",
+      "attributes": [
+        {
+          "name": "id",
+          "type": "int",
+          "visibility": "public"
+        },
+        {
+          "name": "pages",
+          "type": "int",
+          "visibility": "public"
+        }
+      ],
+      "methods": []
+    }
+  ],
+  "relationships": [
+    {
+      "id": "rel_pub_pb",
+      "name": "none",
+      "type": "association",
+      "direction": "none",
+      "source": "Publication",
+      "target": "Paperback",
+      "source_cardinality": "none",
+      "target_cardinality": "none"
+    },
+    {
+      "id": "rel_pub_hc",
+      "name": "none",
+      "type": "association",
+      "direction": "none",
+      "source": "Publication",
+      "target": "Hardcover",
+      "source_cardinality": "none",
+      "target_cardinality": "n"
+    },
+    {
+      "id": "rel_pb_comp",
+      "name": "none",
+      "type": "inheritance",
+      "direction": "sourceToTarget",
+      "source": "Compilation",
+      "target": "Paperback",
+      "source_cardinality": "none",
+      "target_cardinality": "none"
+    },
+    {
+      "id": "rel_pb_sweep",
+      "name": "none",
+      "type": "inheritance",
+      "direction": "sourceToTarget",
+      "source": "Sweeping",
+      "target": "Paperback",
+      "source_cardinality": "none",
+      "target_cardinality": "none"
+    },
+    {
+      "id": "rel_hc_comp",
+      "name": "none",
+      "type": "inheritance",
+      "direction": "sourceToTarget",
+      "source": "Compilation",
+      "target": "Hardcover",
+      "source_cardinality": "none",
+      "target_cardinality": "none"
+    },
+    {
+      "id": "rel_hc_sweep",
+      "name": "none",
+      "type": "inheritance",
+      "direction": "sourceToTarget",
+      "source": "Sweeping",
+      "target": "Hardcover",
+      "source_cardinality": "none",
+      "target_cardinality": "none"
+    }
+  ]
+}

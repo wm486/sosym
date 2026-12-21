@@ -1,0 +1,24 @@
+@startuml
+' Diagram ID: model<U+002D>1
+title 11<U+005F>gpt<U+002D>5<U+005F>1.json
+skinparam classAttributeIconSize 0
+hide empty members
+
+' Class ID: c<U+002D>habitante
+class "Habitante" as C1 {
+}
+
+' Class ID: c<U+002D>aldeano
+class "Aldeano" as C2 {
+}
+
+' Class ID: c<U+002D>guerrero
+class "Guerrero" as C3 {
+}
+
+' Relationship ID: r<U+002D>aldeano<U+002D>habitante
+C2 --|> C1
+' Relationship ID: r<U+002D>guerrero<U+002D>habitante
+C3 --|> C1
+
+@enduml

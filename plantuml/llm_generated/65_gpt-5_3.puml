@@ -1,0 +1,29 @@
+@startuml
+' Diagram ID: model<U+002D>1
+title 65<U+005F>gpt<U+002D>5<U+005F>3.json
+skinparam classAttributeIconSize 0
+hide empty members
+
+' Class ID: class<U+002D>ocr
+class "OCR" as C1 {
+}
+
+' Class ID: class<U+002D>region
+class "Region" as C2 {
+  {field} x1 : int
+  {field} y1 : int
+  {field} x2 : int
+  {field} y2 : int
+}
+
+' Class ID: class<U+002D>content
+class "Content" as C3 {
+  {field} text : String
+}
+
+' Relationship ID: rel<U+002D>1
+C1 "1" -- "<U+002A>" C2 : regions
+' Relationship ID: rel<U+002D>2
+C2 "1" -- "<U+002A>" C3 : content
+
+@enduml

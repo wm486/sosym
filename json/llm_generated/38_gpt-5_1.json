@@ -1,0 +1,257 @@
+{
+  "id": "model-1",
+  "name": "",
+  "classes": [
+    {
+      "id": "cls1",
+      "name": "Web User",
+      "type": "class",
+      "attributes": [
+        {
+          "name": "Id",
+          "type": "string"
+        },
+        {
+          "name": "password",
+          "type": "string"
+        },
+        {
+          "name": "state",
+          "type": "UserState"
+        }
+      ],
+      "methods": []
+    },
+    {
+      "id": "cls2",
+      "name": "Customer",
+      "type": "class",
+      "attributes": [
+        {
+          "name": "id",
+          "type": "string"
+        },
+        {
+          "name": "address",
+          "type": "string"
+        },
+        {
+          "name": "phone",
+          "type": "Phone"
+        },
+        {
+          "name": "email",
+          "type": "string"
+        }
+      ],
+      "methods": []
+    },
+    {
+      "id": "cls3",
+      "name": "Shopping Cart",
+      "type": "class",
+      "attributes": [
+        {
+          "name": "date",
+          "type": "string"
+        }
+      ],
+      "methods": []
+    },
+    {
+      "id": "cls4",
+      "name": "Account",
+      "type": "class",
+      "attributes": [
+        {
+          "name": "id",
+          "type": "string"
+        },
+        {
+          "name": "address"
+        },
+        {
+          "name": "isClosed",
+          "type": "boolean"
+        },
+        {
+          "name": "openDate"
+        },
+        {
+          "name": "closedDate"
+        }
+      ],
+      "methods": []
+    },
+    {
+      "id": "cls5",
+      "name": "Payment",
+      "type": "class",
+      "attributes": [
+        {
+          "name": "id",
+          "type": "string"
+        },
+        {
+          "name": "paidDate"
+        },
+        {
+          "name": "total"
+        },
+        {
+          "name": "details"
+        }
+      ],
+      "methods": []
+    },
+    {
+      "id": "cls6",
+      "name": "Line Item",
+      "type": "class",
+      "attributes": [
+        {
+          "name": "quantity"
+        },
+        {
+          "name": "price"
+        }
+      ],
+      "methods": []
+    },
+    {
+      "id": "cls7",
+      "name": "Order",
+      "type": "class",
+      "attributes": [
+        {
+          "name": "number"
+        },
+        {
+          "name": "date"
+        },
+        {
+          "name": "shippedDate"
+        },
+        {
+          "name": "address"
+        },
+        {
+          "name": "status"
+        },
+        {
+          "name": "total"
+        }
+      ],
+      "methods": []
+    },
+    {
+      "id": "cls8",
+      "name": "Product",
+      "type": "class",
+      "attributes": [
+        {
+          "name": "Id"
+        },
+        {
+          "name": "name"
+        },
+        {
+          "name": "Supplier"
+        }
+      ],
+      "methods": []
+    }
+  ],
+  "relationships": [
+    {
+      "id": "rel1",
+      "name": "none",
+      "type": "association",
+      "direction": "none",
+      "source": "Web User",
+      "target": "Customer",
+      "source_cardinality": "0..1",
+      "target_cardinality": "none"
+    },
+    {
+      "id": "rel2",
+      "name": "none",
+      "type": "association",
+      "direction": "none",
+      "source": "Web User",
+      "target": "Shopping Cart",
+      "source_cardinality": "none",
+      "target_cardinality": "none"
+    },
+    {
+      "id": "rel3",
+      "name": "none",
+      "type": "association",
+      "direction": "none",
+      "source": "Shopping Cart",
+      "target": "Account",
+      "source_cardinality": "none",
+      "target_cardinality": "none"
+    },
+    {
+      "id": "rel4",
+      "name": "none",
+      "type": "association",
+      "direction": "none",
+      "source": "Customer",
+      "target": "Account",
+      "source_cardinality": "none",
+      "target_cardinality": "none"
+    },
+    {
+      "id": "rel5",
+      "name": "none",
+      "type": "association",
+      "direction": "none",
+      "source": "Account",
+      "target": "Order",
+      "source_cardinality": "none",
+      "target_cardinality": "*"
+    },
+    {
+      "id": "rel6",
+      "name": "none",
+      "type": "association",
+      "direction": "none",
+      "source": "Order",
+      "target": "Line Item",
+      "source_cardinality": "none",
+      "target_cardinality": "*"
+    },
+    {
+      "id": "rel7",
+      "name": "none",
+      "type": "association",
+      "direction": "none",
+      "source": "Product",
+      "target": "Line Item",
+      "source_cardinality": "none",
+      "target_cardinality": "*"
+    },
+    {
+      "id": "rel8",
+      "name": "none",
+      "type": "association",
+      "direction": "none",
+      "source": "Order",
+      "target": "Payment",
+      "source_cardinality": "none",
+      "target_cardinality": "*"
+    },
+    {
+      "id": "rel9",
+      "name": "none",
+      "type": "association",
+      "direction": "none",
+      "source": "Account",
+      "target": "Payment",
+      "source_cardinality": "none",
+      "target_cardinality": "0..1"
+    }
+  ]
+}

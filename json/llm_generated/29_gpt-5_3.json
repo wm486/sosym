@@ -1,0 +1,104 @@
+{
+  "id": "model-1",
+  "name": "Unnamed System",
+  "classes": [
+    {
+      "id": "c1",
+      "name": "Interaction",
+      "type": "class",
+      "attributes": [
+        {
+          "name": "processId",
+          "type": "String"
+        }
+      ],
+      "methods": []
+    },
+    {
+      "id": "c2",
+      "name": "LifeLine",
+      "type": "class",
+      "attributes": [
+        {
+          "name": "terminates",
+          "type": "boolean"
+        }
+      ],
+      "methods": []
+    },
+    {
+      "id": "c3",
+      "name": "Object",
+      "type": "class",
+      "attributes": [
+        {
+          "name": "name",
+          "type": "String"
+        },
+        {
+          "name": "class",
+          "type": "String"
+        }
+      ],
+      "methods": []
+    },
+    {
+      "id": "c4",
+      "name": "Message",
+      "type": "class",
+      "attributes": [
+        {
+          "name": "operation",
+          "type": "String"
+        },
+        {
+          "name": "sequence Number",
+          "type": "String"
+        }
+      ],
+      "methods": []
+    }
+  ],
+  "relationships": [
+    {
+      "id": "r1",
+      "name": "instances",
+      "type": "association",
+      "direction": "none",
+      "source": "Interaction",
+      "target": "LifeLine",
+      "source_cardinality": "1",
+      "target_cardinality": "*"
+    },
+    {
+      "id": "r2",
+      "name": "object",
+      "type": "association",
+      "direction": "none",
+      "source": "LifeLine",
+      "target": "Object",
+      "source_cardinality": "0..1",
+      "target_cardinality": "1"
+    },
+    {
+      "id": "r3",
+      "name": "from",
+      "type": "association",
+      "direction": "none",
+      "source": "Message",
+      "target": "LifeLine",
+      "source_cardinality": "*",
+      "target_cardinality": "1"
+    },
+    {
+      "id": "r4",
+      "name": "to",
+      "type": "association",
+      "direction": "none",
+      "source": "Message",
+      "target": "LifeLine",
+      "source_cardinality": "*",
+      "target_cardinality": "1"
+    }
+  ]
+}

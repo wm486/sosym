@@ -1,0 +1,133 @@
+{
+  "id": "model-1",
+  "name": "Document Structure Model",
+  "classes": [
+    {
+      "id": "class-Document",
+      "name": "Document",
+      "type": "class",
+      "stereotype": "none",
+      "attributes": [
+        {
+          "name": "title",
+          "type": "String"
+        },
+        {
+          "name": "author",
+          "type": "String"
+        },
+        {
+          "name": "url",
+          "type": "String"
+        }
+      ],
+      "methods": []
+    },
+    {
+      "id": "class-Part",
+      "name": "Part",
+      "type": "class",
+      "stereotype": "none",
+      "attributes": [
+        {
+          "name": "name",
+          "type": "String"
+        },
+        {
+          "name": "number",
+          "type": "String"
+        }
+      ],
+      "methods": []
+    },
+    {
+      "id": "class-Chapter",
+      "name": "Chapter",
+      "type": "class",
+      "stereotype": "none",
+      "attributes": [
+        {
+          "name": "name",
+          "type": "String"
+        },
+        {
+          "name": "number",
+          "type": "int"
+        }
+      ],
+      "methods": []
+    },
+    {
+      "id": "class-Section",
+      "name": "Section",
+      "type": "class",
+      "stereotype": "none",
+      "attributes": [
+        {
+          "name": "title",
+          "type": "String"
+        },
+        {
+          "name": "number",
+          "type": "String"
+        }
+      ],
+      "methods": []
+    },
+    {
+      "id": "class-Paragraph",
+      "name": "Paragraph",
+      "type": "class",
+      "stereotype": "none",
+      "attributes": [
+        {
+          "name": "text",
+          "type": "String"
+        }
+      ],
+      "methods": []
+    }
+  ],
+  "relationships": [
+    {
+      "id": "rel-1",
+      "name": "parts",
+      "type": "association",
+      "direction": "none",
+      "source": "Document",
+      "target": "Part",
+      "source_cardinality": "1",
+      "target_cardinality": "*"
+    },
+    {
+      "id": "rel-2",
+      "name": "chapters",
+      "type": "association",
+      "direction": "none",
+      "source": "Part",
+      "target": "Chapter",
+      "source_cardinality": "1",
+      "target_cardinality": "*"
+    },
+    {
+      "id": "rel-3",
+      "name": "sections",
+      "type": "association",
+      "direction": "none",
+      "source": "Chapter",
+      "target": "Section",
+      "source_cardinality": "1",
+      "target_cardinality": "*"
+    },
+    {
+      "id": "rel-4",
+      "name": "paragraphs",
+      "type": "association",
+      "direction": "none",
+      "source": "Section",
+      "target": "Paragraph",
+      "source_cardinality": "1",
+      "target_cardinality": "*"
+    }
+  ]
+}

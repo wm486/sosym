@@ -1,0 +1,54 @@
+{
+  "id": "model-1",
+  "name": "Unnamed System",
+  "classes": [
+    {
+      "id": "class-Order",
+      "name": "Order",
+      "type": "class",
+      "attributes": [
+        {
+          "name": "orderNumber",
+          "type": "String"
+        },
+        {
+          "name": "total",
+          "type": "double"
+        }
+      ],
+      "methods": []
+    },
+    {
+      "id": "class-OrderItem",
+      "name": "Order Item",
+      "type": "class",
+      "attributes": [
+        {
+          "name": "item",
+          "type": "String"
+        },
+        {
+          "name": "quantity",
+          "type": "int"
+        },
+        {
+          "name": "price",
+          "type": "double"
+        }
+      ],
+      "methods": []
+    }
+  ],
+  "relationships": [
+    {
+      "id": "rel-1",
+      "name": "items",
+      "type": "association",
+      "direction": "none",
+      "source": "Order",
+      "target": "Order Item",
+      "source_cardinality": "1",
+      "target_cardinality": "*"
+    }
+  ]
+}

@@ -1,0 +1,110 @@
+{
+  "id": "model-1",
+  "name": "",
+  "classes": [
+    {
+      "id": "C1",
+      "name": "Bank",
+      "type": "class",
+      "attributes": [
+        {
+          "name": "name",
+          "type": "String"
+        }
+      ],
+      "methods": []
+    },
+    {
+      "id": "C2",
+      "name": "BankBranch",
+      "type": "class",
+      "attributes": [
+        {
+          "name": "sortCode",
+          "type": "int"
+        },
+        {
+          "name": "address",
+          "type": "String"
+        }
+      ],
+      "methods": []
+    },
+    {
+      "id": "C3",
+      "name": "Customer",
+      "type": "class",
+      "attributes": [
+        {
+          "name": "name",
+          "type": "String"
+        },
+        {
+          "name": "cId",
+          "type": "int"
+        }
+      ],
+      "methods": []
+    },
+    {
+      "id": "C4",
+      "name": "Account",
+      "type": "class",
+      "attributes": [
+        {
+          "name": "number",
+          "type": "int"
+        },
+        {
+          "name": "balance",
+          "type": "double"
+        },
+        {
+          "name": "overdrawn",
+          "type": "boolean"
+        }
+      ],
+      "methods": []
+    }
+  ],
+  "relationships": [
+    {
+      "id": "R1",
+      "name": "branches",
+      "type": "association",
+      "direction": "none",
+      "source": "Bank",
+      "target": "BankBranch",
+      "source_cardinality": "1",
+      "target_cardinality": "*"
+    },
+    {
+      "id": "R2",
+      "name": "customers",
+      "type": "association",
+      "direction": "none",
+      "source": "Bank",
+      "target": "Customer"
+    },
+    {
+      "id": "R3",
+      "name": "owners",
+      "type": "association",
+      "direction": "none",
+      "source": "Customer",
+      "target": "Account",
+      "source_cardinality": "1..*",
+      "target_cardinality": "*"
+    },
+    {
+      "id": "R4",
+      "name": "hosted",
+      "type": "association",
+      "direction": "none",
+      "source": "BankBranch",
+      "target": "Account",
+      "source_cardinality": "1",
+      "target_cardinality": "*"
+    }
+  ]
+}

@@ -1,0 +1,46 @@
+@startuml
+' Diagram ID: access<U+005F>control<U+005F>model
+title 47<U+005F>mistral<U+002D>large<U+005F>1.json
+skinparam classAttributeIconSize 0
+hide empty members
+
+' Class ID: user
+class "User" as C1 {
+  {field} +id : str
+}
+
+' Class ID: session
+class "Session" as C2 {
+}
+
+' Class ID: role
+class "Role" as C3 {
+  {field} +name : string
+}
+
+' Class ID: permission
+class "Permission" as C4 {
+}
+
+' Class ID: object
+class "Object" as C5 {
+}
+
+' Class ID: operation
+class "Operation" as C6 {
+}
+
+' Relationship ID: user<U+005F>session
+C1 -- C2
+' Relationship ID: user<U+005F>role
+C1 -- C3
+' Relationship ID: role<U+005F>permission
+C3 -- C4
+' Relationship ID: permission<U+005F>object
+C4 -- C5
+' Relationship ID: permission<U+005F>operation
+C4 -- C6
+' Relationship ID: role<U+005F>session
+C3 -- C2
+
+@enduml

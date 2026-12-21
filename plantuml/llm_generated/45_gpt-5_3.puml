@@ -1,0 +1,87 @@
+@startuml
+' Diagram ID: model<U+002D>1
+title 45<U+005F>gpt<U+002D>5<U+005F>3.json
+skinparam classAttributeIconSize 0
+hide empty members
+
+' Class ID: c1
+class "Person" as C1 {
+  {field} name : string
+  {field} address : string
+  {field} phone : string
+}
+
+' Class ID: c2
+class "Restaurant" as C2 {
+  {field} name : string
+  {field} address : string
+  {field} phone : string
+  {field} website : string
+}
+
+' Class ID: c3
+class "Customer" as C3 {
+  {field} name : string
+  {field} reservation : string
+  {field} allergies : string
+}
+
+' Class ID: c4
+class "Staff" as C4 {
+  {field} name : str
+  {field} address : str
+  {field} phone : str
+}
+
+' Class ID: c5
+class "Waiting Staff" as C5 {
+}
+
+' Class ID: c6
+class "Cleaning Staff" as C6 {
+}
+
+' Class ID: c7
+class "Cooking Staff" as C7 {
+}
+
+' Class ID: c8
+class "Waiter" as C8 {
+}
+
+' Class ID: c9
+class "Sommelier" as C9 {
+}
+
+' Class ID: c10
+class "Cleaner" as C10 {
+}
+
+' Class ID: c11
+class "Sous<U+002D>chef" as C11 {
+}
+
+' Relationship ID: r1
+C1 "<U+002A>" -- "<U+002A>" C2
+' Relationship ID: r2
+C3 --|> C1
+' Relationship ID: r3
+C2 -- "<U+002A>" C4
+' Relationship ID: r4
+C5 --|> C4
+' Relationship ID: r5
+C6 --|> C4
+' Relationship ID: r6
+C7 --|> C4
+' Relationship ID: r7
+C8 --|> C5
+' Relationship ID: r8
+C9 --|> C5
+' Relationship ID: r9
+C10 --|> C6
+' Relationship ID: r10
+C11 --|> C7
+' Relationship ID: r11
+C3 "<U+002A>" -- C5
+
+@enduml

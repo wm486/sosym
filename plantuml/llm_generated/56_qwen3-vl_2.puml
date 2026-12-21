@@ -1,0 +1,60 @@
+@startuml
+' Diagram ID: uml<U+002D>sketch<U+002D>001
+title 56<U+005F>qwen3<U+002D>vl<U+005F>2.json
+skinparam classAttributeIconSize 0
+hide empty members
+
+' Class ID: class<U+002D>001
+class "Order" as C1 {
+  {field} +dateReceived
+  {field} +isPrepaid
+  {field} +number
+  {field} +price
+}
+
+' Class ID: class<U+002D>002
+class "OrderLine" as C2 {
+  {field} +quantity
+  {field} +price
+}
+
+' Class ID: class<U+002D>003
+class "Product" as C3 {
+}
+
+' Class ID: class<U+002D>004
+class "Customer" as C4 {
+  {field} +name
+  {field} +address
+}
+
+' Class ID: class<U+002D>005
+class "Corporate Customer" as C5 {
+  {field} +contact
+  {field} +creditRate
+  {field} +creditLimit
+}
+
+' Class ID: class<U+002D>006
+class "Personal Customer" as C6 {
+  {field} +Credit Card
+}
+
+' Class ID: class<U+002D>007
+class "Employee" as C7 {
+}
+
+' Relationship ID: rel<U+002D>001
+C1 -- "1" C4
+' Relationship ID: rel<U+002D>002
+C1 "1" -- C2
+' Relationship ID: rel<U+002D>003
+C2 -- "1" C3
+' Relationship ID: rel<U+002D>004
+C5 --|> C4
+' Relationship ID: rel<U+002D>005
+C6 --|> C4
+' Relationship ID: rel<U+002D>006
+C5 -- "0..1" C7
+
+@enduml

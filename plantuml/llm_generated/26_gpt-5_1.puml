@@ -1,0 +1,22 @@
+@startuml
+' Diagram ID: model<U+002D>1
+title 26<U+005F>gpt<U+002D>5<U+005F>1.json
+skinparam classAttributeIconSize 0
+hide empty members
+
+' Class ID: cls<U+002D>State
+class "State" as C1 {
+  {field} name : String
+}
+
+' Class ID: cls<U+002D>Transition
+class "Transition" as C2 {
+  {field} trigger : String
+}
+
+' Relationship ID: rel<U+002D>source
+C2 "<U+002A>" -- "1" C1 : source
+' Relationship ID: rel<U+002D>target
+C2 "<U+002A>" -- "1" C1 : target
+
+@enduml

@@ -1,0 +1,74 @@
+{
+  "id": "model_1",
+  "name": "Unspecified",
+  "classes": [
+    {
+      "id": "cls_StockManager",
+      "name": "StockManager",
+      "type": "class",
+      "attributes": [],
+      "methods": []
+    },
+    {
+      "id": "cls_Part",
+      "name": "Part",
+      "type": "class",
+      "attributes": [
+        {
+          "name": "name"
+        }
+      ],
+      "methods": []
+    },
+    {
+      "id": "cls_BasicPart",
+      "name": "BasicPart",
+      "type": "class",
+      "attributes": [
+        {
+          "name": "unitprice"
+        }
+      ],
+      "methods": []
+    },
+    {
+      "id": "cls_CompoundPart",
+      "name": "CompoundPart",
+      "type": "class",
+      "attributes": [
+        {
+          "name": "cost"
+        }
+      ],
+      "methods": []
+    }
+  ],
+  "relationships": [
+    {
+      "id": "rel_assoc_1",
+      "name": "none",
+      "type": "association",
+      "direction": "none",
+      "source": "StockManager",
+      "target": "Part",
+      "source_cardinality": "0..1",
+      "target_cardinality": "*"
+    },
+    {
+      "id": "rel_inh_1",
+      "name": "none",
+      "type": "inheritance",
+      "direction": "sourceToTarget",
+      "source": "BasicPart",
+      "target": "Part"
+    },
+    {
+      "id": "rel_inh_2",
+      "name": "none",
+      "type": "inheritance",
+      "direction": "sourceToTarget",
+      "source": "CompoundPart",
+      "target": "Part"
+    }
+  ]
+}

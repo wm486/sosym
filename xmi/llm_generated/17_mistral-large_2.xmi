@@ -1,0 +1,21 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<xmi:XMI xmlns:xmi="http://www.omg.org/spec/XMI/20131001" xmlns:uml="http://www.omg.org/spec/UML/20131001" xmlns:StandardProfile="http://www.omg.org/spec/UML/20131001/StandardProfile">
+  <uml:Model xmi:type="uml:Model" xmi:id="_m6f6869d99caa456908811b0b3ee488ef_model" name="17_mistral-large_2.json">
+    <packagedElement xmi:type="uml:Class" xmi:id="_m6f6869d99caa456908811b0b3ee488ef_class_1" name="Language">
+      <ownedAttribute xmi:type="uml:Property" xmi:id="_m6f6869d99caa456908811b0b3ee488ef_class_1_attribute_1" name="name" visibility="package" type="_m6f6869d99caa456908811b0b3ee488ef_type_1" />
+      <ownedAttribute xmi:type="uml:Property" xmi:id="_m6f6869d99caa456908811b0b3ee488ef_class_1_attribute_2" name="numberOfSpeakers" visibility="package" type="_m6f6869d99caa456908811b0b3ee488ef_type_2" />
+    </packagedElement>
+    <packagedElement xmi:type="uml:Class" xmi:id="_m6f6869d99caa456908811b0b3ee488ef_class_2" name="UKEnglish">
+      <generalization xmi:type="uml:Generalization" xmi:id="_m6f6869d99caa456908811b0b3ee488ef_inheritance_1" general="_m6f6869d99caa456908811b0b3ee488ef_class_1" />
+    </packagedElement>
+    <packagedElement xmi:type="uml:Class" xmi:id="_m6f6869d99caa456908811b0b3ee488ef_class_3" name="USEnglish">
+      <generalization xmi:type="uml:Generalization" xmi:id="_m6f6869d99caa456908811b0b3ee488ef_inheritance_2" general="_m6f6869d99caa456908811b0b3ee488ef_class_1" />
+    </packagedElement>
+    <packagedElement xmi:type="uml:Class" xmi:id="_m6f6869d99caa456908811b0b3ee488ef_class_4" name="French">
+      <generalization xmi:type="uml:Generalization" xmi:id="_m6f6869d99caa456908811b0b3ee488ef_inheritance_3" general="_m6f6869d99caa456908811b0b3ee488ef_class_1" />
+      <ownedAttribute xmi:type="uml:Property" xmi:id="_m6f6869d99caa456908811b0b3ee488ef_class_4_attribute_1" name="dialect" visibility="package" type="_m6f6869d99caa456908811b0b3ee488ef_type_1" />
+    </packagedElement>
+    <packagedElement xmi:type="uml:PrimitiveType" xmi:id="_m6f6869d99caa456908811b0b3ee488ef_type_1" name="String" />
+    <packagedElement xmi:type="uml:PrimitiveType" xmi:id="_m6f6869d99caa456908811b0b3ee488ef_type_2" name="Integer" />
+  </uml:Model>
+</xmi:XMI>

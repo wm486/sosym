@@ -1,0 +1,71 @@
+{
+  "id": "uml_sketch_001",
+  "name": "SensorSystem",
+  "classes": [
+    {
+      "id": "class_1",
+      "name": "Sensor",
+      "type": "class",
+      "stereotype": "none",
+      "attributes": [
+        {
+          "name": "sensow",
+          "type": "unknown",
+          "visibility": "private"
+        }
+      ],
+      "methods": [
+        {
+          "name": "getValue",
+          "returnType": "unknown",
+          "visibility": "public",
+          "parameters": []
+        }
+      ]
+    },
+    {
+      "id": "class_2",
+      "name": "Display",
+      "type": "class",
+      "stereotype": "none",
+      "attributes": [],
+      "methods": []
+    },
+    {
+      "id": "class_3",
+      "name": "Owner",
+      "type": "class",
+      "stereotype": "none",
+      "attributes": [
+        {
+          "name": "owns",
+          "type": "Sensor",
+          "visibility": "public"
+        }
+      ],
+      "methods": []
+    }
+  ],
+  "relationships": [
+    {
+      "id": "rel_1",
+      "name": "owns",
+      "type": "association",
+      "direction": "sourceToTarget",
+      "source": "Owner",
+      "target": "Sensor",
+      "source_cardinality": "1",
+      "target_cardinality": "1.."
+    },
+    {
+      "id": "rel_2",
+      "name": "displays",
+      "type": "dependency",
+      "direction": "sourceToTarget",
+      "source": "Display",
+      "target": "Owner",
+      "source_cardinality": "none",
+      "target_cardinality": "none"
+    }
+  ]
+}

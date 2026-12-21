@@ -1,0 +1,165 @@
+{
+  "id": "model-1",
+  "name": "",
+  "classes": [
+    {
+      "id": "c1",
+      "name": "User",
+      "type": "class",
+      "stereotype": "none",
+      "attributes": [
+        {
+          "name": "Id"
+        },
+        {
+          "name": "name"
+        },
+        {
+          "name": "surname"
+        },
+        {
+          "name": "phone"
+        },
+        {
+          "name": "email"
+        },
+        {
+          "name": "paswd"
+        }
+      ],
+      "methods": []
+    },
+    {
+      "id": "c2",
+      "name": "Admin",
+      "type": "class",
+      "stereotype": "none",
+      "attributes": [],
+      "methods": []
+    },
+    {
+      "id": "c3",
+      "name": "Reservation",
+      "type": "class",
+      "stereotype": "none",
+      "attributes": [
+        {
+          "name": "Id",
+          "type": "int"
+        },
+        {
+          "name": "payment",
+          "type": "int"
+        },
+        {
+          "name": "seat",
+          "type": "int"
+        }
+      ],
+      "methods": []
+    },
+    {
+      "id": "c4",
+      "name": "Ticket List",
+      "type": "class",
+      "stereotype": "none",
+      "attributes": [
+        {
+          "name": "time",
+          "type": "str"
+        },
+        {
+          "name": "isActive",
+          "type": "bool"
+        }
+      ],
+      "methods": []
+    },
+    {
+      "id": "c5",
+      "name": "Airport",
+      "type": "class",
+      "stereotype": "none",
+      "attributes": [
+        {
+          "name": "name",
+          "type": "str"
+        },
+        {
+          "name": "phone",
+          "type": "str"
+        },
+        {
+          "name": "address",
+          "type": "str"
+        }
+      ],
+      "methods": []
+    },
+    {
+      "id": "c6",
+      "name": "City",
+      "type": "class",
+      "stereotype": "none",
+      "attributes": [
+        {
+          "name": "name",
+          "type": "str"
+        }
+      ],
+      "methods": []
+    }
+  ],
+  "relationships": [
+    {
+      "id": "r1",
+      "name": "none",
+      "type": "inheritance",
+      "direction": "sourceToTarget",
+      "source": "Admin",
+      "target": "User",
+      "source_cardinality": "none",
+      "target_cardinality": "none"
+    },
+    {
+      "id": "r2",
+      "name": "none",
+      "type": "association",
+      "direction": "none",
+      "source": "User",
+      "target": "Reservation",
+      "source_cardinality": "none",
+      "target_cardinality": "none"
+    },
+    {
+      "id": "r3",
+      "name": "none",
+      "type": "association",
+      "direction": "none",
+      "source": "Reservation",
+      "target": "Ticket List",
+      "source_cardinality": "none",
+      "target_cardinality": "none"
+    },
+    {
+      "id": "r4",
+      "name": "none",
+      "type": "association",
+      "direction": "none",
+      "source": "Airport",
+      "target": "Ticket List",
+      "source_cardinality": "none",
+      "target_cardinality": "none"
+    },
+    {
+      "id": "r5",
+      "name": "none",
+      "type": "association",
+      "direction": "none",
+      "source": "City",
+      "target": "Airport",
+      "source_cardinality": "none",
+      "target_cardinality": "none"
+    }
+  ]
+}

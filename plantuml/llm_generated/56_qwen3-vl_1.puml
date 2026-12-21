@@ -1,0 +1,60 @@
+@startuml
+' Diagram ID: uml<U+002D>sketch<U+002D>001
+title 56<U+005F>qwen3<U+002D>vl<U+005F>1.json
+skinparam classAttributeIconSize 0
+hide empty members
+
+' Class ID: class<U+002D>order
+class "Order" as C1 {
+  {field} dateReceived
+  {field} isPrepaid
+  {field} number
+  {field} price
+}
+
+' Class ID: class<U+002D>orderline
+class "OrderLine" as C2 {
+  {field} quantity
+  {field} price
+}
+
+' Class ID: class<U+002D>product
+class "Product" as C3 {
+}
+
+' Class ID: class<U+002D>customer
+class "Customer" as C4 {
+  {field} name
+  {field} address
+}
+
+' Class ID: class<U+002D>corporatecustomer
+class "Corporate Customer" as C5 {
+  {field} contact
+  {field} creditRate
+  {field} creditLimit
+}
+
+' Class ID: class<U+002D>personalcustomer
+class "Personal Customer" as C6 {
+  {field} Credit Card
+}
+
+' Class ID: class<U+002D>employee
+class "Employee" as C7 {
+}
+
+' Relationship ID: rel<U+002D>order<U+002D>customer
+C1 -- "1" C4
+' Relationship ID: rel<U+002D>order<U+002D>orderline
+C1 "1" -- C2
+' Relationship ID: rel<U+002D>orderline<U+002D>product
+C2 -- "1" C3
+' Relationship ID: rel<U+002D>corp<U+002D>customer<U+002D>inherit
+C5 --|> C4
+' Relationship ID: rel<U+002D>personal<U+002D>customer<U+002D>inherit
+C6 --|> C4
+' Relationship ID: rel<U+002D>corp<U+002D>employee
+C5 -- "0..1" C7
+
+@enduml

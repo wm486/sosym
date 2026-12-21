@@ -1,0 +1,73 @@
+{
+  "id": "model-1",
+  "name": "none",
+  "classes": [
+    {
+      "id": "c1",
+      "name": "Student",
+      "type": "class",
+      "attributes": [],
+      "methods": []
+    },
+    {
+      "id": "c2",
+      "name": "Module",
+      "type": "class",
+      "attributes": [
+        {
+          "name": "name",
+          "type": "String"
+        },
+        {
+          "name": "weight",
+          "type": "int"
+        }
+      ],
+      "methods": []
+    },
+    {
+      "id": "c3",
+      "name": "Degree Programme",
+      "type": "class",
+      "attributes": [
+        {
+          "name": "title",
+          "type": "String"
+        }
+      ],
+      "methods": []
+    }
+  ],
+  "relationships": [
+    {
+      "id": "r1",
+      "name": "none",
+      "type": "association",
+      "direction": "none",
+      "source": "Student",
+      "target": "Degree Programme",
+      "source_cardinality": "*",
+      "target_cardinality": "1"
+    },
+    {
+      "id": "r2",
+      "name": "attending",
+      "type": "association",
+      "direction": "none",
+      "source": "Student",
+      "target": "Module",
+      "source_cardinality": "*",
+      "target_cardinality": "*"
+    },
+    {
+      "id": "r3",
+      "name": "none",
+      "type": "association",
+      "direction": "none",
+      "source": "Module",
+      "target": "Degree Programme",
+      "source_cardinality": "*",
+      "target_cardinality": "*"
+    }
+  ]
+}

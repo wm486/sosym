@@ -1,0 +1,64 @@
+{
+  "id": "uml_sketch_001",
+  "name": "ProgramModel",
+  "classes": [
+    {
+      "id": "class_1",
+      "name": "Program",
+      "type": "class",
+      "stereotype": "none",
+      "attributes": [
+        {
+          "name": "Language",
+          "type": "String",
+          "visibility": "public"
+        }
+      ],
+      "methods": []
+    },
+    {
+      "id": "class_2",
+      "name": "Procedure",
+      "type": "class",
+      "stereotype": "none",
+      "attributes": [
+        {
+          "name": "sequential",
+          "type": "boolean",
+          "visibility": "public"
+        }
+      ],
+      "methods": []
+    },
+    {
+      "id": "class_3",
+      "name": "Statement",
+      "type": "class",
+      "stereotype": "none",
+      "attributes": [],
+      "methods": []
+    }
+  ],
+  "relationships": [
+    {
+      "id": "rel_1",
+      "name": "procedures",
+      "type": "aggregation",
+      "direction": "sourceToTarget",
+      "source": "Program",
+      "target": "Procedure",
+      "source_cardinality": "1",
+      "target_cardinality": ""
+    },
+    {
+      "id": "rel_2",
+      "name": "statements",
+      "type": "aggregation",
+      "direction": "sourceToTarget",
+      "source": "Procedure",
+      "target": "Statement",
+      "source_cardinality": "1",
+      "target_cardinality": ""
+    }
+  ]
+}

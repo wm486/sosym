@@ -1,0 +1,84 @@
+@startuml
+' Diagram ID: uml<U+002D>model<U+002D>001
+title 38<U+005F>gemma<U+002D>4<U+005F>3.json
+skinparam classAttributeIconSize 0
+hide empty members
+
+' Class ID: class<U+002D>1
+class "Web User" as C1 {
+  {field} +id : string
+  {field} +password : string
+  {field} +state : UserState
+}
+
+' Class ID: class<U+002D>2
+class "Customer" as C2 {
+  {field} +id : string
+  {field} +address : string
+  {field} +phone : Phone
+  {field} +email : string
+}
+
+' Class ID: class<U+002D>3
+class "Account" as C3 {
+  {field} +id : string
+  {field} +address : string
+  {field} +isclosed : boolean
+  {field} +openDate : string
+  {field} +closedDate : string
+}
+
+' Class ID: class<U+002D>4
+class "Payment" as C4 {
+  {field} +id : string
+  {field} +paidDate : string
+  {field} +total : string
+  {field} +details : string
+}
+
+' Class ID: class<U+002D>5
+class "Shopping Cart" as C5 {
+  {field} +date : string
+}
+
+' Class ID: class<U+002D>6
+class "Order" as C6 {
+  {field} +number : string
+  {field} +date : string
+  {field} +shippedDate : string
+  {field} +address : string
+  {field} +status : string
+  {field} +total : string
+}
+
+' Class ID: class<U+002D>7
+class "Line Item" as C7 {
+  {field} +quantity : string
+  {field} +price : string
+}
+
+' Class ID: class<U+002D>8
+class "Product" as C8 {
+  {field} +id : string
+  {field} +name : string
+  {field} +Supplier : string
+}
+
+' Relationship ID: rel<U+002D>1
+C1 "1" -- "0..1" C2
+' Relationship ID: rel<U+002D>2
+C2 -- C3
+' Relationship ID: rel<U+002D>3
+C3 "1" -- "0.." C4
+' Relationship ID: rel<U+002D>4
+C3 -- C5
+' Relationship ID: rel<U+002D>5
+C5 -- C7
+' Relationship ID: rel<U+002D>6
+C7 -- C6
+' Relationship ID: rel<U+002D>7
+C6 -- C4
+' Relationship ID: rel<U+002D>8
+C7 -- C8
+
+@enduml

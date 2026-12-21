@@ -1,0 +1,51 @@
+@startuml
+' Diagram ID: model<U+002D>1
+title 1<U+005F>gpt<U+002D>5<U+005F>1.json
+skinparam classAttributeIconSize 0
+hide empty members
+
+' Class ID: cls<U+002D>Order
+class "Order" as C1 {
+  {field} date
+  {field} prepaid
+  {field} number
+  {field} price
+}
+
+' Class ID: cls<U+002D>Customer
+class "Customer" as C2 {
+  {field} name
+  {field} address
+  {field} ratings
+}
+
+' Class ID: cls<U+002D>OrderLine
+class "Order Line" as C3 {
+  {field} product
+  {field} price
+  {field} quantity
+}
+
+' Class ID: cls<U+002D>Corporate
+class "Corporate" as C4 {
+  {field} name
+  {field} rating
+  {field} limit
+}
+
+' Class ID: cls<U+002D>Personal
+class "Personal" as C5 {
+  {field} id
+  {field} contact
+}
+
+' Relationship ID: rel<U+002D>1
+C1 "n" -- "1" C2
+' Relationship ID: rel<U+002D>2
+C1 "1" -- "n" C3
+' Relationship ID: rel<U+002D>3
+C4 --|> C2
+' Relationship ID: rel<U+002D>4
+C5 --|> C2
+
+@enduml

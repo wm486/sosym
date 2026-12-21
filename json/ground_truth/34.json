@@ -1,0 +1,80 @@
+{
+  "id": "model-1",
+  "name": "Unknown System",
+  "classes": [
+    {
+      "id": "class-Customer",
+      "name": "Customer",
+      "type": "class",
+      "attributes": [
+        {
+          "name": "customerId",
+          "type": "String"
+        }
+      ],
+      "methods": []
+    },
+    {
+      "id": "class-Order",
+      "name": "Order",
+      "type": "class",
+      "attributes": [
+        {
+          "name": "orderNo",
+          "type": "int"
+        },
+        {
+          "name": "total",
+          "type": "double"
+        }
+      ],
+      "methods": []
+    },
+    {
+      "id": "class-OrderItem",
+      "name": "OrderItem",
+      "type": "class",
+      "attributes": [
+        {
+          "name": "productCode",
+          "type": "int"
+        },
+        {
+          "name": "product",
+          "type": "String"
+        },
+        {
+          "name": "price",
+          "type": "int"
+        },
+        {
+          "name": "quantity",
+          "type": "int"
+        }
+      ],
+      "methods": []
+    }
+  ],
+  "relationships": [
+    {
+      "id": "rel-Customer-Order",
+      "name": "orders",
+      "type": "association",
+      "direction": "none",
+      "source": "Customer",
+      "target": "Order",
+      "source_cardinality": "1",
+      "target_cardinality": "*"
+    },
+    {
+      "id": "rel-Order-OrderItem",
+      "name": "items",
+      "type": "association",
+      "direction": "none",
+      "source": "Order",
+      "target": "OrderItem",
+      "source_cardinality": "1",
+      "target_cardinality": "*"
+    }
+  ]
+}

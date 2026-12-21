@@ -1,0 +1,48 @@
+@startuml
+' Diagram ID: uml<U+005F>model<U+005F>01
+title 47<U+005F>gemma<U+002D>4<U+005F>3.json
+skinparam classAttributeIconSize 0
+hide empty members
+
+' Class ID: class<U+005F>user
+class "User" as C1 {
+  {field} +id : str
+}
+
+' Class ID: class<U+005F>role
+class "Role" as C2 {
+  {field} +name : string
+}
+
+' Class ID: class<U+005F>permission
+class "Permission" as C3 {
+}
+
+' Class ID: class<U+005F>session
+class "Session" as C4 {
+}
+
+' Class ID: class<U+005F>object
+class "Object" as C5 {
+}
+
+' Class ID: class<U+005F>operation
+class "Operation" as C6 {
+}
+
+' Relationship ID: rel<U+005F>user<U+005F>role
+C1 -- C2
+' Relationship ID: rel<U+005F>role<U+005F>permission
+C2 -- C3
+' Relationship ID: rel<U+005F>user<U+005F>session
+C1 -- C4
+' Relationship ID: rel<U+005F>role<U+005F>session
+C2 -- C4
+' Relationship ID: rel<U+005F>permission<U+005F>object
+C3 -- C5
+' Relationship ID: rel<U+005F>permission<U+005F>operation
+C3 -- C6
+' Relationship ID: rel<U+005F>object<U+005F>operation
+C5 -- C6
+
+@enduml

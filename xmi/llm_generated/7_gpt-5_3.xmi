@@ -1,0 +1,22 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<xmi:XMI xmlns:xmi="http://www.omg.org/spec/XMI/20131001" xmlns:uml="http://www.omg.org/spec/UML/20131001" xmlns:StandardProfile="http://www.omg.org/spec/UML/20131001/StandardProfile">
+  <uml:Model xmi:type="uml:Model" xmi:id="_mb4e0c3c0ea30f1648f4b2507625e9630_model" name="7_gpt-5_3.json">
+    <packagedElement xmi:type="uml:Class" xmi:id="_mb4e0c3c0ea30f1648f4b2507625e9630_class_1" name="Box">
+      <ownedAttribute xmi:type="uml:Property" xmi:id="_mb4e0c3c0ea30f1648f4b2507625e9630_class_1_attribute_1" name="maximumWeight" visibility="package" />
+      <ownedAttribute xmi:type="uml:Property" xmi:id="_mb4e0c3c0ea30f1648f4b2507625e9630_association_1_target_end" visibility="private" type="_mb4e0c3c0ea30f1648f4b2507625e9630_class_2" association="_mb4e0c3c0ea30f1648f4b2507625e9630_association_1" aggregation="none">
+        <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_mb4e0c3c0ea30f1648f4b2507625e9630_association_1_target_end_lower" value="0" />
+        <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_mb4e0c3c0ea30f1648f4b2507625e9630_association_1_target_end_upper" value="*" />
+      </ownedAttribute>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Class" xmi:id="_mb4e0c3c0ea30f1648f4b2507625e9630_class_2" name="Item">
+      <ownedAttribute xmi:type="uml:Property" xmi:id="_mb4e0c3c0ea30f1648f4b2507625e9630_association_1_source_end" visibility="private" type="_mb4e0c3c0ea30f1648f4b2507625e9630_class_1" association="_mb4e0c3c0ea30f1648f4b2507625e9630_association_1" aggregation="none">
+        <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_mb4e0c3c0ea30f1648f4b2507625e9630_association_1_source_end_lower" value="1" />
+        <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_mb4e0c3c0ea30f1648f4b2507625e9630_association_1_source_end_upper" value="1" />
+      </ownedAttribute>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Association" xmi:id="_mb4e0c3c0ea30f1648f4b2507625e9630_association_1">
+      <memberEnd xmi:idref="_mb4e0c3c0ea30f1648f4b2507625e9630_association_1_target_end" />
+      <memberEnd xmi:idref="_mb4e0c3c0ea30f1648f4b2507625e9630_association_1_source_end" />
+    </packagedElement>
+  </uml:Model>
+</xmi:XMI>

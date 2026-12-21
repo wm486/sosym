@@ -1,0 +1,29 @@
+@startuml
+' Diagram ID: uml<U+002D>sketch<U+002D>001
+title 60<U+005F>qwen3<U+002D>vl<U+005F>1.json
+skinparam classAttributeIconSize 0
+hide empty members
+
+' Class ID: class<U+002D>1
+class "Property" as C1 {
+  {field} +price : double
+  {field} +postcode : String
+}
+
+' Class ID: class<U+002D>2
+class "Vendor" as C2 {
+  {field} +name : String
+}
+
+' Class ID: class<U+002D>3
+class "Estate Agent" as C3 {
+  {field} +name : String
+  {field} +email : String
+}
+
+' Relationship ID: rel<U+002D>1
+C1 -- C2 : sells
+' Relationship ID: rel<U+002D>2
+C3 "0..1" -- C1
+
+@enduml

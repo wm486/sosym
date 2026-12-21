@@ -1,0 +1,72 @@
+{
+  "id": "model-1",
+  "name": "Unnamed System",
+  "classes": [
+    {
+      "id": "class-1",
+      "name": "Family",
+      "type": "class",
+      "attributes": [
+        {
+          "name": "familyName",
+          "type": "String"
+        }
+      ],
+      "methods": []
+    },
+    {
+      "id": "class-2",
+      "name": "FamilyMember",
+      "type": "class",
+      "attributes": [
+        {
+          "name": "memberName",
+          "type": "String"
+        }
+      ],
+      "methods": []
+    }
+  ],
+  "relationships": [
+    {
+      "id": "rel-1",
+      "name": "father",
+      "type": "association",
+      "direction": "none",
+      "source": "Family",
+      "target": "FamilyMember",
+      "source_cardinality": "*",
+      "target_cardinality": "1"
+    },
+    {
+      "id": "rel-2",
+      "name": "mother",
+      "type": "association",
+      "direction": "none",
+      "source": "Family",
+      "target": "FamilyMember",
+      "source_cardinality": "*",
+      "target_cardinality": "1"
+    },
+    {
+      "id": "rel-3",
+      "name": "sons",
+      "type": "association",
+      "direction": "none",
+      "source": "Family",
+      "target": "FamilyMember",
+      "source_cardinality": "0..1",
+      "target_cardinality": "*"
+    },
+    {
+      "id": "rel-4",
+      "name": "daughters",
+      "type": "association",
+      "direction": "none",
+      "source": "Family",
+      "target": "FamilyMember",
+      "source_cardinality": "0..1",
+      "target_cardinality": "*"
+    }
+  ]
+}

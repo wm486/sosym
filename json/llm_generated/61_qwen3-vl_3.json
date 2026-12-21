@@ -1,0 +1,95 @@
+{
+  "id": "uml-sketch-001",
+  "name": "Cattery Management System",
+  "classes": [
+    {
+      "id": "class-1",
+      "name": "Cattery",
+      "type": "class",
+      "stereotype": "none",
+      "attributes": [
+        {
+          "name": "name",
+          "type": "String",
+          "visibility": "public"
+        },
+        {
+          "name": "address",
+          "type": "String",
+          "visibility": "public"
+        }
+      ],
+      "methods": []
+    },
+    {
+      "id": "class-2",
+      "name": "Cat",
+      "type": "class",
+      "stereotype": "none",
+      "attributes": [
+        {
+          "name": "breed",
+          "type": "String",
+          "visibility": "public"
+        },
+        {
+          "name": "age",
+          "type": "double",
+          "visibility": "public"
+        },
+        {
+          "name": "id",
+          "type": "String",
+          "visibility": "public"
+        }
+      ],
+      "methods": []
+    },
+    {
+      "id": "class-3",
+      "name": "Person",
+      "type": "class",
+      "stereotype": "none",
+      "attributes": [
+        {
+          "name": "name",
+          "type": "String",
+          "visibility": "public"
+        }
+      ],
+      "methods": []
+    }
+  ],
+  "relationships": [
+    {
+      "id": "rel-1",
+      "name": "residents",
+      "type": "association",
+      "direction": "none",
+      "source": "Cattery",
+      "target": "Cat",
+      "source_cardinality": "0..1",
+      "target_cardinality": ""
+    },
+    {
+      "id": "rel-2",
+      "name": "manages",
+      "type": "association",
+      "direction": "none",
+      "source": "Cattery",
+      "target": "Person",
+      "source_cardinality": "",
+      "target_cardinality": "1"
+    },
+    {
+      "id": "rel-3",
+      "name": "owner",
+      "type": "association",
+      "direction": "none",
+      "source": "Cat",
+      "target": "Person",
+      "source_cardinality": "",
+      "target_cardinality": "1"
+    }
+  ]
+}

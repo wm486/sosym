@@ -1,0 +1,70 @@
+{
+  "id": "sketch_001",
+  "name": "Component Diagram",
+  "classes": [
+    {
+      "id": "class_1",
+      "name": "Component",
+      "type": "class",
+      "stereotype": "none",
+      "attributes": [
+        {
+          "name": "attriA",
+          "type": "unknown",
+          "visibility": "private"
+        }
+      ],
+      "methods": []
+    },
+    {
+      "id": "class_2",
+      "name": "ConcreteComponent",
+      "type": "class",
+      "stereotype": "none",
+      "attributes": [
+        {
+          "name": "attrB",
+          "type": "unknown",
+          "visibility": "private"
+        }
+      ],
+      "methods": []
+    },
+    {
+      "id": "class_3",
+      "name": "Decorator",
+      "type": "class",
+      "stereotype": "none",
+      "attributes": [
+        {
+          "name": "component",
+          "type": "Component",
+          "visibility": "private"
+        }
+      ],
+      "methods": []
+    }
+  ],
+  "relationships": [
+    {
+      "id": "rel_1",
+      "name": "none",
+      "type": "inheritance",
+      "direction": "sourceToTarget",
+      "source": "ConcreteComponent",
+      "target": "Component",
+      "source_cardinality": "none",
+      "target_cardinality": "none"
+    },
+    {
+      "id": "rel_2",
+      "name": "none",
+      "type": "inheritance",
+      "direction": "sourceToTarget",
+      "source": "Decorator",
+      "target": "Component",
+      "source_cardinality": "none",
+      "target_cardinality": "none"
+    }
+  ]
+}

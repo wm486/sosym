@@ -1,0 +1,58 @@
+{
+  "id": "diagram_001",
+  "name": "Untitled Diagram",
+  "classes": [
+    {
+      "id": "class_1",
+      "name": "Temperature Sensor",
+      "type": "class",
+      "stereotype": "none",
+      "attributes": [],
+      "methods": []
+    },
+    {
+      "id": "class_2",
+      "name": "Engine",
+      "type": "class",
+      "stereotype": "none",
+      "attributes": [
+        {
+          "name": "rpm",
+          "type": "int",
+          "visibility": "public"
+        }
+      ],
+      "methods": []
+    },
+    {
+      "id": "class_3",
+      "name": "Display",
+      "type": "class",
+      "stereotype": "none",
+      "attributes": [],
+      "methods": []
+    }
+  ],
+  "relationships": [
+    {
+      "id": "rel_1",
+      "name": "none",
+      "type": "association",
+      "direction": "none",
+      "source": "Temperature Sensor",
+      "target": "Engine",
+      "source_cardinality": "1",
+      "target_cardinality": "1"
+    },
+    {
+      "id": "rel_2",
+      "name": "none",
+      "type": "association",
+      "direction": "none",
+      "source": "Engine",
+      "target": "Display",
+      "source_cardinality": "1",
+      "target_cardinality": "1"
+    }
+  ]
+}

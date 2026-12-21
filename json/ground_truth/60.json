@@ -1,0 +1,72 @@
+{
+  "id": "model-1",
+  "name": "none",
+  "classes": [
+    {
+      "id": "class-Property",
+      "name": "Property",
+      "type": "class",
+      "attributes": [
+        {
+          "name": "price",
+          "type": "double"
+        },
+        {
+          "name": "postcode",
+          "type": "String"
+        }
+      ],
+      "methods": []
+    },
+    {
+      "id": "class-Vendor",
+      "name": "Vendor",
+      "type": "class",
+      "attributes": [
+        {
+          "name": "name",
+          "type": "String"
+        }
+      ],
+      "methods": []
+    },
+    {
+      "id": "class-EstateAgent",
+      "name": "Estate Agent",
+      "type": "class",
+      "attributes": [
+        {
+          "name": "name",
+          "type": "String"
+        },
+        {
+          "name": "email",
+          "type": "String"
+        }
+      ],
+      "methods": []
+    }
+  ],
+  "relationships": [
+    {
+      "id": "rel-1",
+      "name": "sells",
+      "type": "association",
+      "direction": "none",
+      "source": "Vendor",
+      "target": "Property",
+      "source_cardinality": "*",
+      "target_cardinality": "*"
+    },
+    {
+      "id": "rel-2",
+      "name": "none",
+      "type": "association",
+      "direction": "none",
+      "source": "Property",
+      "target": "Estate Agent",
+      "source_cardinality": "*",
+      "target_cardinality": "0..1"
+    }
+  ]
+}

@@ -1,0 +1,86 @@
+{
+  "id": "sketch_uml_001",
+  "name": "OCR_System",
+  "classes": [
+    {
+      "id": "class_1",
+      "name": "Regim",
+      "type": "class",
+      "stereotype": "none",
+      "attributes": [
+        {
+          "name": "x1",
+          "type": "int",
+          "visibility": "package"
+        },
+        {
+          "name": "y1",
+          "type": "int",
+          "visibility": "package"
+        },
+        {
+          "name": "x2",
+          "type": "int",
+          "visibility": "package"
+        },
+        {
+          "name": "y2",
+          "type": "int",
+          "visibility": "package"
+        }
+      ],
+      "methods": []
+    },
+    {
+      "id": "class_2",
+      "name": "OCR",
+      "type": "class",
+      "stereotype": "none",
+      "attributes": [],
+      "methods": [
+        {
+          "name": "recognizeRegions",
+          "returnType": "none",
+          "visibility": "public",
+          "parameters": []
+        }
+      ]
+    },
+    {
+      "id": "class_3",
+      "name": "Content",
+      "type": "class",
+      "stereotype": "none",
+      "attributes": [
+        {
+          "name": "text",
+          "type": "String",
+          "visibility": "package"
+        }
+      ],
+      "methods": []
+    }
+  ],
+  "relationships": [
+    {
+      "id": "rel_1",
+      "name": "regions",
+      "type": "association",
+      "direction": "sourceToTarget",
+      "source": "OCR",
+      "target": "Regim",
+      "source_cardinality": "none",
+      "target_cardinality": "none"
+    },
+    {
+      "id": "rel_2",
+      "name": "content",
+      "type": "association",
+      "direction": "sourceToTarget",
+      "source": "OCR",
+      "target": "Content",
+      "source_cardinality": "none",
+      "target_cardinality": "none"
+    }
+  ]
+}

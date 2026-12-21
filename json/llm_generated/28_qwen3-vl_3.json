@@ -1,0 +1,38 @@
+{
+  "id": "diagram_location_001",
+  "name": "Location Diagram",
+  "classes": [
+    {
+      "id": "class_location",
+      "name": "Location",
+      "type": "class",
+      "attributes": [
+        {
+          "name": "x",
+          "type": "double"
+        },
+        {
+          "name": "y",
+          "type": "double"
+        },
+        {
+          "name": "label",
+          "type": "String"
+        }
+      ],
+      "methods": []
+    }
+  ],
+  "relationships": [
+    {
+      "id": "rel_location_self",
+      "name": "neighbour",
+      "type": "association",
+      "direction": "none",
+      "source": "Location",
+      "target": "Location",
+      "source_cardinality": "",
+      "target_cardinality": ""
+    }
+  ]
+}

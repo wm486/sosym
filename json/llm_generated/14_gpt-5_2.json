@@ -1,0 +1,41 @@
+{
+  "id": "model-1",
+  "name": "UML Class Diagram",
+  "classes": [
+    {
+      "id": "class-1",
+      "name": "Task",
+      "type": "class",
+      "attributes": [
+        {
+          "name": "name",
+          "type": "string"
+        }
+      ],
+      "methods": []
+    },
+    {
+      "id": "class-2",
+      "name": "Periodic Task",
+      "type": "class",
+      "attributes": [
+        {
+          "name": "periodicity",
+          "type": "String",
+          "visibility": "private"
+        }
+      ],
+      "methods": []
+    }
+  ],
+  "relationships": [
+    {
+      "id": "rel-1",
+      "name": "none",
+      "type": "inheritance",
+      "direction": "sourceToTarget",
+      "source": "Periodic Task",
+      "target": "Task"
+    }
+  ]
+}

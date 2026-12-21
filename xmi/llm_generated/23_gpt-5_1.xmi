@@ -1,0 +1,23 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<xmi:XMI xmlns:xmi="http://www.omg.org/spec/XMI/20131001" xmlns:uml="http://www.omg.org/spec/UML/20131001" xmlns:StandardProfile="http://www.omg.org/spec/UML/20131001/StandardProfile">
+  <uml:Model xmi:type="uml:Model" xmi:id="_m7e40f616bd5fd53d47670530a879cae9_model" name="23_gpt-5_1.json">
+    <packagedElement xmi:type="uml:Class" xmi:id="_m7e40f616bd5fd53d47670530a879cae9_class_1" name="Person">
+      <ownedAttribute xmi:type="uml:Property" xmi:id="_m7e40f616bd5fd53d47670530a879cae9_class_1_attribute_1" name="name" visibility="package" type="_m7e40f616bd5fd53d47670530a879cae9_type_1" />
+      <ownedAttribute xmi:type="uml:Property" xmi:id="_m7e40f616bd5fd53d47670530a879cae9_class_1_attribute_2" name="age" visibility="package" type="_m7e40f616bd5fd53d47670530a879cae9_type_2" />
+      <ownedAttribute xmi:type="uml:Property" xmi:id="_m7e40f616bd5fd53d47670530a879cae9_association_1_source_end" visibility="private" type="_m7e40f616bd5fd53d47670530a879cae9_class_1" association="_m7e40f616bd5fd53d47670530a879cae9_association_1" aggregation="none">
+        <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_m7e40f616bd5fd53d47670530a879cae9_association_1_source_end_lower" value="0" />
+        <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_m7e40f616bd5fd53d47670530a879cae9_association_1_source_end_upper" value="*" />
+      </ownedAttribute>
+      <ownedAttribute xmi:type="uml:Property" xmi:id="_m7e40f616bd5fd53d47670530a879cae9_association_1_target_end" visibility="private" type="_m7e40f616bd5fd53d47670530a879cae9_class_1" association="_m7e40f616bd5fd53d47670530a879cae9_association_1" aggregation="none">
+        <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_m7e40f616bd5fd53d47670530a879cae9_association_1_target_end_lower" value="0" />
+        <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_m7e40f616bd5fd53d47670530a879cae9_association_1_target_end_upper" value="*" />
+      </ownedAttribute>
+    </packagedElement>
+    <packagedElement xmi:type="uml:PrimitiveType" xmi:id="_m7e40f616bd5fd53d47670530a879cae9_type_1" name="String" />
+    <packagedElement xmi:type="uml:PrimitiveType" xmi:id="_m7e40f616bd5fd53d47670530a879cae9_type_2" name="Real" />
+    <packagedElement xmi:type="uml:Association" xmi:id="_m7e40f616bd5fd53d47670530a879cae9_association_1">
+      <memberEnd xmi:idref="_m7e40f616bd5fd53d47670530a879cae9_association_1_target_end" />
+      <memberEnd xmi:idref="_m7e40f616bd5fd53d47670530a879cae9_association_1_source_end" />
+    </packagedElement>
+  </uml:Model>
+</xmi:XMI>

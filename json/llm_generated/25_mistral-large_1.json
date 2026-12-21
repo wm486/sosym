@@ -1,0 +1,34 @@
+{
+  "id": "sketch_uml_001",
+  "name": "CompanyDivisionModel",
+  "classes": [
+    {
+      "id": "class_1",
+      "name": "Company",
+      "type": "class",
+      "stereotype": "none",
+      "attributes": [],
+      "methods": []
+    },
+    {
+      "id": "class_2",
+      "name": "Division",
+      "type": "class",
+      "stereotype": "none",
+      "attributes": [],
+      "methods": []
+    }
+  ],
+  "relationships": [
+    {
+      "id": "rel_1",
+      "name": "divisions",
+      "type": "aggregation",
+      "direction": "sourceToTarget",
+      "source": "Company",
+      "target": "Division",
+      "source_cardinality": "1",
+      "target_cardinality": ""
+    }
+  ]
+}

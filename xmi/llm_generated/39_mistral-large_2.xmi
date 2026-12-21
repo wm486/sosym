@@ -1,0 +1,19 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<xmi:XMI xmlns:xmi="http://www.omg.org/spec/XMI/20131001" xmlns:uml="http://www.omg.org/spec/UML/20131001" xmlns:StandardProfile="http://www.omg.org/spec/UML/20131001/StandardProfile">
+  <uml:Model xmi:type="uml:Model" xmi:id="_m4d7e48533c291c14d26a3d29e28dee93_model" name="39_mistral-large_2.json">
+    <packagedElement xmi:type="uml:Class" xmi:id="_m4d7e48533c291c14d26a3d29e28dee93_class_1" name="Document">
+      <ownedAttribute xmi:type="uml:Property" xmi:id="_m4d7e48533c291c14d26a3d29e28dee93_class_1_attribute_1" name="authors" visibility="public" type="_m4d7e48533c291c14d26a3d29e28dee93_type_1" />
+      <ownedAttribute xmi:type="uml:Property" xmi:id="_m4d7e48533c291c14d26a3d29e28dee93_class_1_attribute_2" name="date" visibility="public" type="_m4d7e48533c291c14d26a3d29e28dee93_type_1" />
+    </packagedElement>
+    <packagedElement xmi:type="uml:Class" xmi:id="_m4d7e48533c291c14d26a3d29e28dee93_class_2" name="Book">
+      <generalization xmi:type="uml:Generalization" xmi:id="_m4d7e48533c291c14d26a3d29e28dee93_inheritance_1" general="_m4d7e48533c291c14d26a3d29e28dee93_class_1" />
+      <ownedAttribute xmi:type="uml:Property" xmi:id="_m4d7e48533c291c14d26a3d29e28dee93_class_2_attribute_1" name="title" visibility="public" type="_m4d7e48533c291c14d26a3d29e28dee93_type_1" />
+    </packagedElement>
+    <packagedElement xmi:type="uml:Class" xmi:id="_m4d7e48533c291c14d26a3d29e28dee93_class_3" name="Email">
+      <generalization xmi:type="uml:Generalization" xmi:id="_m4d7e48533c291c14d26a3d29e28dee93_inheritance_2" general="_m4d7e48533c291c14d26a3d29e28dee93_class_1" />
+      <ownedAttribute xmi:type="uml:Property" xmi:id="_m4d7e48533c291c14d26a3d29e28dee93_class_3_attribute_1" name="subject" visibility="public" type="_m4d7e48533c291c14d26a3d29e28dee93_type_1" />
+      <ownedAttribute xmi:type="uml:Property" xmi:id="_m4d7e48533c291c14d26a3d29e28dee93_class_3_attribute_2" name="to" visibility="public" type="_m4d7e48533c291c14d26a3d29e28dee93_type_1" />
+    </packagedElement>
+    <packagedElement xmi:type="uml:PrimitiveType" xmi:id="_m4d7e48533c291c14d26a3d29e28dee93_type_1" name="String" />
+  </uml:Model>
+</xmi:XMI>

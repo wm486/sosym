@@ -1,0 +1,56 @@
+{
+  "id": "diagram_001",
+  "name": "StateTransitionDiagram",
+  "classes": [
+    {
+      "id": "class_state",
+      "name": "State",
+      "type": "class",
+      "stereotype": "none",
+      "attributes": [
+        {
+          "name": "name",
+          "type": "String",
+          "visibility": "public"
+        }
+      ],
+      "methods": []
+    },
+    {
+      "id": "class_transition",
+      "name": "Transition",
+      "type": "class",
+      "stereotype": "none",
+      "attributes": [
+        {
+          "name": "trigger",
+          "type": "String",
+          "visibility": "public"
+        }
+      ],
+      "methods": []
+    }
+  ],
+  "relationships": [
+    {
+      "id": "rel_1",
+      "name": "Source",
+      "type": "association",
+      "direction": "none",
+      "source": "Transition",
+      "target": "State",
+      "source_cardinality": "",
+      "target_cardinality": "1"
+    },
+    {
+      "id": "rel_2",
+      "name": "outgoing",
+      "type": "association",
+      "direction": "none",
+      "source": "Transition",
+      "target": "State",
+      "source_cardinality": "",
+      "target_cardinality": "1"
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<xmi:XMI xmlns:xmi="http://www.omg.org/spec/XMI/20131001" xmlns:uml="http://www.omg.org/spec/UML/20131001" xmlns:StandardProfile="http://www.omg.org/spec/UML/20131001/StandardProfile">
+  <uml:Model xmi:type="uml:Model" xmi:id="_mb183efd7c16abcec90904fd83647e835_model" name="33_gpt-5_3.json">
+    <packagedElement xmi:type="uml:Class" xmi:id="_mb183efd7c16abcec90904fd83647e835_class_1" name="Student">
+      <ownedAttribute xmi:type="uml:Property" xmi:id="_mb183efd7c16abcec90904fd83647e835_class_1_attribute_1" name="id" visibility="package" type="_mb183efd7c16abcec90904fd83647e835_type_1" />
+      <ownedAttribute xmi:type="uml:Property" xmi:id="_mb183efd7c16abcec90904fd83647e835_class_1_attribute_2" name="name" visibility="package" type="_mb183efd7c16abcec90904fd83647e835_type_1" />
+      <ownedAttribute xmi:type="uml:Property" xmi:id="_mb183efd7c16abcec90904fd83647e835_class_1_attribute_3" name="year" visibility="package" type="_mb183efd7c16abcec90904fd83647e835_type_2" />
+      <ownedAttribute xmi:type="uml:Property" xmi:id="_mb183efd7c16abcec90904fd83647e835_association_1_target_end" visibility="private" type="_mb183efd7c16abcec90904fd83647e835_class_2" association="_mb183efd7c16abcec90904fd83647e835_association_1" aggregation="none">
+        <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_mb183efd7c16abcec90904fd83647e835_association_1_target_end_lower" value="0" />
+        <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_mb183efd7c16abcec90904fd83647e835_association_1_target_end_upper" value="*" />
+      </ownedAttribute>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Class" xmi:id="_mb183efd7c16abcec90904fd83647e835_class_2" name="Course">
+      <ownedAttribute xmi:type="uml:Property" xmi:id="_mb183efd7c16abcec90904fd83647e835_class_2_attribute_1" name="code" visibility="package" type="_mb183efd7c16abcec90904fd83647e835_type_1" />
+      <ownedAttribute xmi:type="uml:Property" xmi:id="_mb183efd7c16abcec90904fd83647e835_class_2_attribute_2" name="credits" visibility="package" type="_mb183efd7c16abcec90904fd83647e835_type_2" />
+      <ownedAttribute xmi:type="uml:Property" xmi:id="_mb183efd7c16abcec90904fd83647e835_association_1_source_end" visibility="private" type="_mb183efd7c16abcec90904fd83647e835_class_1" association="_mb183efd7c16abcec90904fd83647e835_association_1" aggregation="none">
+        <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_mb183efd7c16abcec90904fd83647e835_association_1_source_end_lower" value="0" />
+        <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_mb183efd7c16abcec90904fd83647e835_association_1_source_end_upper" value="*" />
+      </ownedAttribute>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Class" xmi:id="_mb183efd7c16abcec90904fd83647e835_class_3" name="BSc Student">
+      <generalization xmi:type="uml:Generalization" xmi:id="_mb183efd7c16abcec90904fd83647e835_inheritance_2" general="_mb183efd7c16abcec90904fd83647e835_class_1" />
+    </packagedElement>
+    <packagedElement xmi:type="uml:Class" xmi:id="_mb183efd7c16abcec90904fd83647e835_class_4" name="MSc Student">
+      <generalization xmi:type="uml:Generalization" xmi:id="_mb183efd7c16abcec90904fd83647e835_inheritance_3" general="_mb183efd7c16abcec90904fd83647e835_class_1" />
+    </packagedElement>
+    <packagedElement xmi:type="uml:PrimitiveType" xmi:id="_mb183efd7c16abcec90904fd83647e835_type_1" name="String" />
+    <packagedElement xmi:type="uml:PrimitiveType" xmi:id="_mb183efd7c16abcec90904fd83647e835_type_2" name="Integer" />
+    <packagedElement xmi:type="uml:Association" xmi:id="_mb183efd7c16abcec90904fd83647e835_association_1" name="attends">
+      <memberEnd xmi:idref="_mb183efd7c16abcec90904fd83647e835_association_1_target_end" />
+      <memberEnd xmi:idref="_mb183efd7c16abcec90904fd83647e835_association_1_source_end" />
+    </packagedElement>
+  </uml:Model>
+</xmi:XMI>

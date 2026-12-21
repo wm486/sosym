@@ -1,0 +1,62 @@
+{
+  "id": "composite_pattern_model",
+  "name": "Composite Pattern",
+  "classes": [
+    {
+      "id": "class_component",
+      "name": "Component",
+      "type": "class",
+      "stereotype": "none",
+      "attributes": [],
+      "methods": []
+    },
+    {
+      "id": "class_leaf",
+      "name": "Leaf",
+      "type": "class",
+      "stereotype": "none",
+      "attributes": [],
+      "methods": []
+    },
+    {
+      "id": "class_composite",
+      "name": "Composite",
+      "type": "class",
+      "stereotype": "none",
+      "attributes": [],
+      "methods": []
+    }
+  ],
+  "relationships": [
+    {
+      "id": "rel_leaf_inheritance",
+      "name": "none",
+      "type": "inheritance",
+      "direction": "sourceToTarget",
+      "source": "Leaf",
+      "target": "Component",
+      "source_cardinality": "none",
+      "target_cardinality": "none"
+    },
+    {
+      "id": "rel_composite_inheritance",
+      "name": "none",
+      "type": "inheritance",
+      "direction": "sourceToTarget",
+      "source": "Composite",
+      "target": "Component",
+      "source_cardinality": "none",
+      "target_cardinality": "none"
+    },
+    {
+      "id": "rel_composite_association",
+      "name": "child",
+      "type": "association",
+      "direction": "none",
+      "source": "Composite",
+      "target": "Component",
+      "source_cardinality": "1",
+      "target_cardinality": "0.."
+    }
+  ]
+}

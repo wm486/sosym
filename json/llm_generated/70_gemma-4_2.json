@@ -1,0 +1,143 @@
+{
+  "id": "uml_model_001",
+  "name": "Document Structure Model",
+  "classes": [
+    {
+      "id": "class_document",
+      "name": "Document",
+      "type": "class",
+      "stereotype": "none",
+      "attributes": [
+        {
+          "name": "title",
+          "type": "String",
+          "visibility": "public"
+        },
+        {
+          "name": "author",
+          "type": "String",
+          "visibility": "public"
+        },
+        {
+          "name": "url",
+          "type": "String",
+          "visibility": "public"
+        }
+      ],
+      "methods": []
+    },
+    {
+      "id": "class_part",
+      "name": "Part",
+      "type": "class",
+      "stereotype": "none",
+      "attributes": [
+        {
+          "name": "name",
+          "type": "String",
+          "visibility": "public"
+        },
+        {
+          "name": "number",
+          "type": "String",
+          "visibility": "public"
+        }
+      ],
+      "methods": []
+    },
+    {
+      "id": "class_chapter",
+      "name": "Chapter",
+      "type": "class",
+      "stereotype": "none",
+      "attributes": [
+        {
+          "name": "name",
+          "type": "String",
+          "visibility": "public"
+        },
+        {
+          "name": "number",
+          "type": "int",
+          "visibility": "public"
+        }
+      ],
+      "methods": []
+    },
+    {
+      "id": "class_section",
+      "name": "Section",
+      "type": "class",
+      "stereotype": "none",
+      "attributes": [
+        {
+          "name": "title",
+          "type": "String",
+          "visibility": "public"
+        },
+        {
+          "name": "number",
+          "type": "String",
+          "visibility": "public"
+        }
+      ],
+      "methods": []
+    },
+    {
+      "id": "class_paragraph",
+      "name": "Paragraph",
+      "type": "class",
+      "stereotype": "none",
+      "attributes": [
+        {
+          "name": "text",
+          "type": "String",
+          "visibility": "public"
+        }
+      ],
+      "methods": []
+    }
+  ],
+  "relationships": [
+    {
+      "id": "rel_document_part",
+      "name": "parts",
+      "type": "association",
+      "direction": "sourceToTarget",
+      "source": "Document",
+      "target": "Part",
+      "source_cardinality": "1",
+      "target_cardinality": ""
+    },
+    {
+      "id": "rel_part_chapter",
+      "name": "chapters",
+      "type": "association",
+      "direction": "sourceToTarget",
+      "source": "Part",
+      "target": "Chapter",
+      "source_cardinality": "1",
+      "target_cardinality": ""
+    },
+    {
+      "id": "rel_chapter_section",
+      "name": "sections",
+      "type": "association",
+      "direction": "sourceToTarget",
+      "source": "Chapter",
+      "target": "Section",
+      "source_cardinality": "1",
+      "target_cardinality": ""
+    },
+    {
+      "id": "rel_section_paragraph",
+      "name": "paragraphs",
+      "type": "association",
+      "direction": "sourceToTarget",
+      "source": "Section",
+      "target": "Paragraph",
+      "source_cardinality": "1",
+      "target_cardinality": ""
+    }
+  ]
+}

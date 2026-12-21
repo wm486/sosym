@@ -1,0 +1,46 @@
+{
+  "id": "sketch_uml_001",
+  "name": "TaskHierarchy",
+  "classes": [
+    {
+      "id": "class_1",
+      "name": "Task",
+      "type": "class",
+      "stereotype": "none",
+      "attributes": [
+        {
+          "name": "name",
+          "type": "String",
+          "visibility": "public"
+        }
+      ],
+      "methods": []
+    },
+    {
+      "id": "class_2",
+      "name": "PeriodicTask",
+      "type": "class",
+      "stereotype": "none",
+      "attributes": [
+        {
+          "name": "periodicity",
+          "type": "String",
+          "visibility": "public"
+        }
+      ],
+      "methods": []
+    }
+  ],
+  "relationships": [
+    {
+      "id": "relationship_1",
+      "name": "none",
+      "type": "inheritance",
+      "direction": "sourceToTarget",
+      "source": "PeriodicTask",
+      "target": "Task",
+      "source_cardinality": "none",
+      "target_cardinality": "none"
+    }
+  ]
+}

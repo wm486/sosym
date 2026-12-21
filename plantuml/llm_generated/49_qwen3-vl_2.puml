@@ -1,0 +1,68 @@
+@startuml
+' Diagram ID: uml<U+002D>sketch<U+002D>001
+title 49<U+005F>qwen3<U+002D>vl<U+005F>2.json
+skinparam classAttributeIconSize 0
+hide empty members
+
+' Class ID: class<U+002D>firm
+class "Firm" as C1 {
+  {field} +name : String
+}
+
+' Class ID: class<U+002D>adminin
+class "AdminIn" as C2 {
+  {field} +name : String
+  {field} +address : String
+}
+
+' Class ID: class<U+002D>shareholder
+class "Shareholder" as C3 {
+  {field} +shares : int
+  {field} +id : string
+  {field} +name : string
+}
+
+' Class ID: class<U+002D>assembly
+class "Assembly" as C4 {
+  {field} +startTime : String
+  {field} +endTime : String
+  {field} +percShares : String
+  {field} +maxNoDeleg : String
+}
+
+' Class ID: class<U+002D>delegation
+class "Delegation" as C5 {
+}
+
+' Class ID: class<U+002D>voting
+class "Voting" as C6 {
+  {field} +name : str
+  {field} +choiceA : str
+  {field} +choiceB : str
+}
+
+' Class ID: class<U+002D>vote
+class "Vote" as C7 {
+  {field} +choice : str
+}
+
+' Relationship ID: rel<U+002D>firm<U+002D>adminin
+C1 -- "1" C2
+' Relationship ID: rel<U+002D>firm<U+002D>shareholder
+C1 -- "1.." C3
+' Relationship ID: rel<U+002D>firm<U+002D>assembly
+C1 -- "0.." C4
+' Relationship ID: rel<U+002D>shareholder<U+002D>assembly
+C3 "0.." -- "1" C4
+' Relationship ID: rel<U+002D>shareholder<U+002D>delegation
+C3 -- "0.." C5
+' Relationship ID: rel<U+002D>assembly<U+002D>delegation
+C4 "1" -- "0.." C5
+' Relationship ID: rel<U+002D>assembly<U+002D>voting
+C4 -- "0.." C6
+' Relationship ID: rel<U+002D>shareholder<U+002D>vote
+C3 -- C7
+' Relationship ID: rel<U+002D>vote<U+002D>voting
+C7 "0..1" -- "1" C6
+
+@enduml

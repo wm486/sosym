@@ -1,0 +1,83 @@
+{
+  "id": "model-umlsketch-001",
+  "name": "Unknown",
+  "classes": [
+    {
+      "id": "cls1",
+      "name": "Customer",
+      "type": "class",
+      "stereotype": "none",
+      "attributes": [
+        {
+          "name": "customerId",
+          "type": "String"
+        }
+      ],
+      "methods": []
+    },
+    {
+      "id": "cls2",
+      "name": "Order",
+      "type": "class",
+      "stereotype": "none",
+      "attributes": [
+        {
+          "name": "orderNo",
+          "type": "int"
+        },
+        {
+          "name": "total",
+          "type": "double"
+        }
+      ],
+      "methods": []
+    },
+    {
+      "id": "cls3",
+      "name": "Order Item",
+      "type": "class",
+      "stereotype": "none",
+      "attributes": [
+        {
+          "name": "productCode",
+          "type": "int"
+        },
+        {
+          "name": "product",
+          "type": "String"
+        },
+        {
+          "name": "price",
+          "type": "int"
+        },
+        {
+          "name": "quantity",
+          "type": "int"
+        }
+      ],
+      "methods": []
+    }
+  ],
+  "relationships": [
+    {
+      "id": "rel1",
+      "name": "none",
+      "type": "association",
+      "direction": "none",
+      "source": "Customer",
+      "target": "Order",
+      "source_cardinality": "1",
+      "target_cardinality": "*"
+    },
+    {
+      "id": "rel2",
+      "name": "items",
+      "type": "association",
+      "direction": "none",
+      "source": "Order",
+      "target": "Order Item",
+      "source_cardinality": "1",
+      "target_cardinality": "*"
+    }
+  ]
+}

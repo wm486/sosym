@@ -1,0 +1,143 @@
+{
+  "id": "document_model",
+  "name": "DocumentStructure",
+  "classes": [
+    {
+      "id": "document",
+      "name": "Document",
+      "type": "class",
+      "stereotype": "none",
+      "attributes": [
+        {
+          "name": "title",
+          "type": "String",
+          "visibility": "public"
+        },
+        {
+          "name": "author",
+          "type": "String",
+          "visibility": "public"
+        },
+        {
+          "name": "url",
+          "type": "String",
+          "visibility": "public"
+        }
+      ],
+      "methods": []
+    },
+    {
+      "id": "part",
+      "name": "Part",
+      "type": "class",
+      "stereotype": "none",
+      "attributes": [
+        {
+          "name": "name",
+          "type": "String",
+          "visibility": "public"
+        },
+        {
+          "name": "number",
+          "type": "String",
+          "visibility": "public"
+        }
+      ],
+      "methods": []
+    },
+    {
+      "id": "chapter",
+      "name": "Chapter",
+      "type": "class",
+      "stereotype": "none",
+      "attributes": [
+        {
+          "name": "name",
+          "type": "String",
+          "visibility": "public"
+        },
+        {
+          "name": "number",
+          "type": "int",
+          "visibility": "public"
+        }
+      ],
+      "methods": []
+    },
+    {
+      "id": "section",
+      "name": "Section",
+      "type": "class",
+      "stereotype": "none",
+      "attributes": [
+        {
+          "name": "title",
+          "type": "String",
+          "visibility": "public"
+        },
+        {
+          "name": "number",
+          "type": "String",
+          "visibility": "public"
+        }
+      ],
+      "methods": []
+    },
+    {
+      "id": "paragraph",
+      "name": "Paragraph",
+      "type": "class",
+      "stereotype": "none",
+      "attributes": [
+        {
+          "name": "text",
+          "type": "String",
+          "visibility": "public"
+        }
+      ],
+      "methods": []
+    }
+  ],
+  "relationships": [
+    {
+      "id": "rel1",
+      "name": "parts",
+      "type": "aggregation",
+      "direction": "sourceToTarget",
+      "source": "Document",
+      "target": "Part",
+      "source_cardinality": "1",
+      "target_cardinality": ""
+    },
+    {
+      "id": "rel2",
+      "name": "chapters",
+      "type": "aggregation",
+      "direction": "sourceToTarget",
+      "source": "Document",
+      "target": "Chapter",
+      "source_cardinality": "1",
+      "target_cardinality": ""
+    },
+    {
+      "id": "rel3",
+      "name": "sections",
+      "type": "aggregation",
+      "direction": "sourceToTarget",
+      "source": "Chapter",
+      "target": "Section",
+      "source_cardinality": "1",
+      "target_cardinality": ""
+    },
+    {
+      "id": "rel4",
+      "name": "paragraphs",
+      "type": "aggregation",
+      "direction": "sourceToTarget",
+      "source": "Section",
+      "target": "Paragraph",
+      "source_cardinality": "1",
+      "target_cardinality": ""
+    }
+  ]
+}

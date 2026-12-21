@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<xmi:XMI xmlns:xmi="http://www.omg.org/spec/XMI/20131001" xmlns:uml="http://www.omg.org/spec/UML/20131001" xmlns:StandardProfile="http://www.omg.org/spec/UML/20131001/StandardProfile">
+  <uml:Model xmi:type="uml:Model" xmi:id="_m66100a94bc16b7832cf3c7ec133055c1_model" name="20_qwen3-vl_3.json">
+    <packagedElement xmi:type="uml:Class" xmi:id="_m66100a94bc16b7832cf3c7ec133055c1_class_1" name="GP" />
+    <packagedElement xmi:type="uml:Class" xmi:id="_m66100a94bc16b7832cf3c7ec133055c1_class_2" name="Doctor">
+      <generalization xmi:type="uml:Generalization" xmi:id="_m66100a94bc16b7832cf3c7ec133055c1_inheritance_1" general="_m66100a94bc16b7832cf3c7ec133055c1_class_1" />
+    </packagedElement>
+  </uml:Model>
+</xmi:XMI>

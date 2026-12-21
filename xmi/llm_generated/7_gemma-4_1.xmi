@@ -1,0 +1,20 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<xmi:XMI xmlns:xmi="http://www.omg.org/spec/XMI/20131001" xmlns:uml="http://www.omg.org/spec/UML/20131001" xmlns:StandardProfile="http://www.omg.org/spec/UML/20131001/StandardProfile">
+  <uml:Model xmi:type="uml:Model" xmi:id="_ma25a3944c56eba2c55b43c1c1e847e00_model" name="7_gemma-4_1.json">
+    <packagedElement xmi:type="uml:Class" xmi:id="_ma25a3944c56eba2c55b43c1c1e847e00_class_1" name="Box" />
+    <packagedElement xmi:type="uml:Class" xmi:id="_ma25a3944c56eba2c55b43c1c1e847e00_class_2" name="BoxMaximumweight">
+      <generalization xmi:type="uml:Generalization" xmi:id="_ma25a3944c56eba2c55b43c1c1e847e00_inheritance_1" general="_ma25a3944c56eba2c55b43c1c1e847e00_class_1" />
+      <ownedAttribute xmi:type="uml:Property" xmi:id="_ma25a3944c56eba2c55b43c1c1e847e00_association_2_target_end" visibility="private" type="_ma25a3944c56eba2c55b43c1c1e847e00_class_3" association="_ma25a3944c56eba2c55b43c1c1e847e00_association_2" aggregation="none" />
+    </packagedElement>
+    <packagedElement xmi:type="uml:Class" xmi:id="_ma25a3944c56eba2c55b43c1c1e847e00_class_3" name="Item">
+      <ownedAttribute xmi:type="uml:Property" xmi:id="_ma25a3944c56eba2c55b43c1c1e847e00_association_2_source_end" visibility="private" type="_ma25a3944c56eba2c55b43c1c1e847e00_class_2" association="_ma25a3944c56eba2c55b43c1c1e847e00_association_2" aggregation="none">
+        <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_ma25a3944c56eba2c55b43c1c1e847e00_association_2_source_end_lower" value="1" />
+        <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_ma25a3944c56eba2c55b43c1c1e847e00_association_2_source_end_upper" value="1" />
+      </ownedAttribute>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Association" xmi:id="_ma25a3944c56eba2c55b43c1c1e847e00_association_2">
+      <memberEnd xmi:idref="_ma25a3944c56eba2c55b43c1c1e847e00_association_2_target_end" />
+      <memberEnd xmi:idref="_ma25a3944c56eba2c55b43c1c1e847e00_association_2_source_end" />
+    </packagedElement>
+  </uml:Model>
+</xmi:XMI>

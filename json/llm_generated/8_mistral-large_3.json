@@ -1,0 +1,104 @@
+{
+  "id": "order_management_system",
+  "name": "OrderManagementSystem",
+  "classes": [
+    {
+      "id": "customer",
+      "name": "Customer",
+      "type": "class",
+      "stereotype": "none",
+      "attributes": [
+        {
+          "name": "name",
+          "type": "string",
+          "visibility": "public"
+        },
+        {
+          "name": "address",
+          "type": "string",
+          "visibility": "public"
+        }
+      ],
+      "methods": []
+    },
+    {
+      "id": "order",
+      "name": "Order",
+      "type": "class",
+      "stereotype": "none",
+      "attributes": [
+        {
+          "name": "date",
+          "type": "string",
+          "visibility": "public"
+        },
+        {
+          "name": "status",
+          "type": "string",
+          "visibility": "public"
+        }
+      ],
+      "methods": []
+    },
+    {
+      "id": "detail",
+      "name": "Detail",
+      "type": "class",
+      "stereotype": "none",
+      "attributes": [
+        {
+          "name": "quantity",
+          "type": "int",
+          "visibility": "public"
+        }
+      ],
+      "methods": []
+    },
+    {
+      "id": "item",
+      "name": "Item",
+      "type": "class",
+      "stereotype": "none",
+      "attributes": [
+        {
+          "name": "description",
+          "type": "string",
+          "visibility": "public"
+        }
+      ],
+      "methods": []
+    }
+  ],
+  "relationships": [
+    {
+      "id": "customer_order_association",
+      "name": "none",
+      "type": "association",
+      "direction": "sourceToTarget",
+      "source": "Customer",
+      "target": "Order",
+      "source_cardinality": "1",
+      "target_cardinality": ""
+    },
+    {
+      "id": "order_detail_association",
+      "name": "none",
+      "type": "association",
+      "direction": "sourceToTarget",
+      "source": "Order",
+      "target": "Detail",
+      "source_cardinality": "1",
+      "target_cardinality": ""
+    },
+    {
+      "id": "detail_item_association",
+      "name": "none",
+      "type": "association",
+      "direction": "sourceToTarget",
+      "source": "Detail",
+      "target": "Item",
+      "source_cardinality": "1..",
+      "target_cardinality": "1"
+    }
+  ]
+}

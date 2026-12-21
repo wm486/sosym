@@ -1,0 +1,60 @@
+@startuml
+' Diagram ID: order<U+005F>management<U+005F>system
+title 56<U+005F>mistral<U+002D>large<U+005F>1.json
+skinparam classAttributeIconSize 0
+hide empty members
+
+' Class ID: order
+class "Order" as C1 {
+  {field} ~dateReceived : Date
+  {field} ~isPrepaid : Boolean
+  {field} ~number : String
+  {field} ~price : Double
+}
+
+' Class ID: order<U+005F>line
+class "OrderLine" as C2 {
+  {field} ~quantity : Integer
+  {field} ~price : Double
+}
+
+' Class ID: product
+class "Product" as C3 {
+}
+
+' Class ID: customer
+class "Customer" as C4 {
+  {field} ~name : String
+  {field} ~address : String
+}
+
+' Class ID: corporate<U+005F>customer
+class "CorporateCustomer" as C5 {
+  {field} ~contact : String
+  {field} ~creditRate : Double
+  {field} ~creditLimit : Double
+}
+
+' Class ID: personal<U+005F>customer
+class "PersonalCustomer" as C6 {
+  {field} ~creditCard : String
+}
+
+' Class ID: employee
+class "Employee" as C7 {
+}
+
+' Relationship ID: rel<U+005F>1
+C1 "1" --> C2
+' Relationship ID: rel<U+005F>2
+C2 --> "1" C3
+' Relationship ID: rel<U+005F>3
+C1 --> "1" C4
+' Relationship ID: rel<U+005F>4
+C5 --|> C4
+' Relationship ID: rel<U+005F>5
+C6 --|> C4
+' Relationship ID: rel<U+005F>6
+C5 --> "0..1" C7
+
+@enduml

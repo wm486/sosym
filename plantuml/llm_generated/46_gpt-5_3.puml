@@ -1,0 +1,56 @@
+@startuml
+' Diagram ID: model<U+002D>1
+title 46<U+005F>gpt<U+002D>5<U+005F>3.json
+skinparam classAttributeIconSize 0
+hide empty members
+
+' Class ID: c1
+class "Living Being" as C1 {
+}
+
+' Class ID: c2
+class "Mammal" as C2 {
+}
+
+' Class ID: c3
+class "Plant" as C3 {
+}
+
+' Class ID: c4
+class "Tiger" as C4 {
+}
+
+' Class ID: c5
+class "Human" as C5 {
+}
+
+' Class ID: c6
+class "Dog" as C6 {
+}
+
+' Class ID: c7
+class "Address" as C7 {
+}
+
+' Class ID: c8
+class "Car" as C8 {
+}
+
+' Relationship ID: r1
+C2 --|> C1
+' Relationship ID: r2
+C3 --|> C1
+' Relationship ID: r3
+C4 --|> C2
+' Relationship ID: r4
+C5 --|> C2
+' Relationship ID: r5
+C6 --|> C2
+' Relationship ID: r6
+C5 -- "<U+002A>" C6
+' Relationship ID: r7
+C5 -- C7
+' Relationship ID: r8
+C5 -- C8
+
+@enduml

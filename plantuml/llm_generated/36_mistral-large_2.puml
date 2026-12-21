@@ -1,0 +1,84 @@
+@startuml
+' Diagram ID: hotel<U+005F>management<U+005F>system
+title 36<U+005F>mistral<U+002D>large<U+005F>2.json
+skinparam classAttributeIconSize 0
+hide empty members
+
+' Class ID: manager
+class "Manager" as C1 {
+  {field} -name : string
+  {field} -id : int
+  {field} -phone : int
+  {field} -location : string
+}
+
+' Class ID: guest
+class "Guest" as C2 {
+  {field} -name : string
+  {field} -id : int
+  {field} -phone : string
+  {field} -address : string
+  {field} -room : int
+}
+
+' Class ID: inventory
+class "Inventory" as C3 {
+  {field} -type : string
+  {field} -status : string
+}
+
+' Class ID: rooms
+class "Rooms" as C4 {
+  {field} -number : int
+  {field} -location : string
+}
+
+' Class ID: food
+class "Food" as C5 {
+  {field} -id : int
+  {field} -name : string
+}
+
+' Class ID: chef
+class "Chef" as C6 {
+  {field} -name : string
+  {field} -id : int
+  {field} -location : string
+}
+
+' Class ID: receptionist
+class "Receptionist" as C7 {
+  {field} -name : string
+  {field} -id : int
+  {field} -number : string
+  {field} -location : string
+}
+
+' Class ID: bill
+class "Bill" as C8 {
+  {field} -number : int
+  {field} -guestName : string
+}
+
+' Class ID: housekeeping
+class "Housekeeping" as C9 {
+  {field} -name : string
+  {field} -id : int
+}
+
+' Relationship ID: rel1
+C1 "1" -- C2
+' Relationship ID: rel2
+C1 "1" -- "1.." C3
+' Relationship ID: rel3
+C2 -- C4
+' Relationship ID: rel4
+C2 -- C8
+' Relationship ID: rel5
+C7 "1" -- C8
+' Relationship ID: rel6
+C6 "1.." -- C5
+' Relationship ID: rel7
+C9 "1.." -- C4
+
+@enduml

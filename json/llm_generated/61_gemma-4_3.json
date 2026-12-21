@@ -1,0 +1,95 @@
+{
+  "id": "sys_01",
+  "name": "Cattery System",
+  "classes": [
+    {
+      "id": "cls_01",
+      "name": "Cattery",
+      "type": "class",
+      "stereotype": "none",
+      "attributes": [
+        {
+          "name": "name",
+          "type": "String",
+          "visibility": "public"
+        },
+        {
+          "name": "address",
+          "type": "String",
+          "visibility": "public"
+        }
+      ],
+      "methods": []
+    },
+    {
+      "id": "cls_02",
+      "name": "Cat",
+      "type": "class",
+      "stereotype": "none",
+      "attributes": [
+        {
+          "name": "breed",
+          "type": "String",
+          "visibility": "public"
+        },
+        {
+          "name": "age",
+          "type": "double",
+          "visibility": "public"
+        },
+        {
+          "name": "id",
+          "type": "String",
+          "visibility": "public"
+        }
+      ],
+      "methods": []
+    },
+    {
+      "id": "cls_03",
+      "name": "Person",
+      "type": "class",
+      "stereotype": "none",
+      "attributes": [
+        {
+          "name": "name",
+          "type": "String",
+          "visibility": "public"
+        }
+      ],
+      "methods": []
+    }
+  ],
+  "relationships": [
+    {
+      "id": "rel_01",
+      "name": "manages",
+      "type": "association",
+      "direction": "sourceToTarget",
+      "source": "Cattery",
+      "target": "Person",
+      "source_cardinality": "",
+      "target_cardinality": "1"
+    },
+    {
+      "id": "rel_02",
+      "name": "residents",
+      "type": "association",
+      "direction": "sourceToTarget",
+      "source": "Cattery",
+      "target": "Cat",
+      "source_cardinality": "0..1",
+      "target_cardinality": ""
+    },
+    {
+      "id": "rel_03",
+      "name": "owner",
+      "type": "association",
+      "direction": "sourceToTarget",
+      "source": "Cat",
+      "target": "Person",
+      "source_cardinality": "",
+      "target_cardinality": "1"
+    }
+  ]
+}

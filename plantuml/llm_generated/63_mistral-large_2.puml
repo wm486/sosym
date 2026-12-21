@@ -1,0 +1,28 @@
+@startuml
+' Diagram ID: family<U+002D>diagram
+title 63<U+005F>mistral<U+002D>large<U+005F>2.json
+skinparam classAttributeIconSize 0
+hide empty members
+
+' Class ID: family
+class "Family" as C1 {
+  {field} +familyName : String
+}
+
+' Class ID: family<U+002D>member
+class "FamilyMember" as C2 {
+  {field} +memberName : String
+}
+
+' Relationship ID: family<U+002D>to<U+002D>father
+C1 "1" --> "1" C2 : father
+' Relationship ID: family<U+002D>to<U+002D>mother
+C1 "1" --> "1" C2 : mother
+' Relationship ID: family<U+002D>to<U+002D>sons
+C1 "1" --> C2 : sons
+' Relationship ID: family<U+002D>to<U+002D>daughters
+C1 "1" --> C2 : daughters
+' Relationship ID: family<U+002D>name<U+002D>association
+C1 "0..1" -- C2
+
+@enduml

@@ -1,0 +1,66 @@
+@startuml
+' Diagram ID: bank<U+002D>atm<U+002D>system
+title 40<U+005F>mistral<U+002D>large<U+005F>3.json
+skinparam classAttributeIconSize 0
+hide empty members
+
+' Class ID: customer
+class "Customer" as C1 {
+  {field} +name : string
+  {field} +address : string
+  {field} +dob : date
+  {field} +card<U+005F>number : string
+  {field} -pin : string
+}
+
+' Class ID: bank
+class "Bank" as C2 {
+  {field} +code : string
+  {field} +address : string
+}
+
+' Class ID: atm
+class "ATM" as C3 {
+  {field} +location : string
+  {field} +manager : string
+}
+
+' Class ID: account
+class "Account" as C4 {
+  {field} +number : string
+  {field} +balance : double
+}
+
+' Class ID: current<U+005F>account
+class "CurrentAccount" as C5 {
+  {field} +number : string
+  {field} +balance : double
+}
+
+' Class ID: savings<U+005F>account
+class "SavingsAccount" as C6 {
+  {field} +account<U+005F>n : string
+  {field} +balance : double
+}
+
+' Class ID: transactions
+class "Transactions" as C7 {
+  {field} +id : string
+  {field} +date : date
+  {field} +type : string
+  {field} +amount : double
+  {field} +balance : double
+}
+
+' Relationship ID: rel1
+C1 "1" --> "1.." C4
+' Relationship ID: rel2
+C5 --|> C4
+' Relationship ID: rel3
+C6 --|> C4
+' Relationship ID: rel4
+C2 "1" --> "1.." C3
+' Relationship ID: rel5
+C4 "1" --> C7
+
+@enduml

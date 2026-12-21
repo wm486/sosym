@@ -1,0 +1,30 @@
+{
+  "id": "model-001",
+  "name": "Unnamed System",
+  "classes": [
+    {
+      "id": "c1",
+      "name": "GP",
+      "type": "class",
+      "attributes": [],
+      "methods": []
+    },
+    {
+      "id": "c2",
+      "name": "Doctor",
+      "type": "class",
+      "attributes": [],
+      "methods": []
+    }
+  ],
+  "relationships": [
+    {
+      "id": "r1",
+      "name": "none",
+      "type": "inheritance",
+      "direction": "sourceToTarget",
+      "source": "Doctor",
+      "target": "GP"
+    }
+  ]
+}

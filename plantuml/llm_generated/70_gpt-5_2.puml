@@ -1,0 +1,46 @@
+@startuml
+' Diagram ID: model<U+002D>1
+title 70<U+005F>gpt<U+002D>5<U+005F>2.json
+skinparam classAttributeIconSize 0
+hide empty members
+
+' Class ID: class<U+002D>Document
+class "Document" as C1 {
+  {field} title : String
+  {field} author : String
+  {field} url : String
+}
+
+' Class ID: class<U+002D>Part
+class "Part" as C2 {
+  {field} name : String
+  {field} number : String
+}
+
+' Class ID: class<U+002D>Chapter
+class "Chapter" as C3 {
+  {field} name : String
+  {field} number : int
+}
+
+' Class ID: class<U+002D>Section
+class "Section" as C4 {
+  {field} title : String
+  {field} number : String
+}
+
+' Class ID: class<U+002D>Paragraph
+class "Paragraph" as C5 {
+  {field} text : String
+}
+
+' Relationship ID: rel<U+002D>1
+C1 "1" -- "<U+002A>" C2 : parts
+' Relationship ID: rel<U+002D>2
+C2 "1" -- "<U+002A>" C3 : chapters
+' Relationship ID: rel<U+002D>3
+C3 "1" -- "<U+002A>" C4 : sections
+' Relationship ID: rel<U+002D>4
+C4 "1" -- "<U+002A>" C5 : paragraphs
+
+@enduml

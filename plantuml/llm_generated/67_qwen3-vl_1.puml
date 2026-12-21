@@ -1,0 +1,40 @@
+@startuml
+' Diagram ID: uml<U+002D>diagram<U+002D>001
+title 67<U+005F>qwen3<U+002D>vl<U+005F>1.json
+skinparam classAttributeIconSize 0
+hide empty members
+
+' Class ID: class<U+002D>1
+class "Bank" as C1 {
+  {field} +name : String
+}
+
+' Class ID: class<U+002D>2
+class "Customer" as C2 {
+  {field} +name : String
+  {field} +cId : int
+}
+
+' Class ID: class<U+002D>3
+class "Bank Branch" as C3 {
+  {field} +sortCode : int
+  {field} +address : String
+}
+
+' Class ID: class<U+002D>4
+class "Account" as C4 {
+  {field} +number : int
+  {field} +balance : double
+  {field} +overdrawn : boolean
+}
+
+' Relationship ID: rel<U+002D>1
+C1 "1" --> C3 : branches
+' Relationship ID: rel<U+002D>2
+C1 -- C2 : customers
+' Relationship ID: rel<U+002D>3
+C2 "1.." -- C4 : accounts
+' Relationship ID: rel<U+002D>4
+C3 "1" --> C4 : hosted
+
+@enduml

@@ -1,0 +1,31 @@
+@startuml
+' Diagram ID: model<U+002D>001
+title 34<U+005F>gpt<U+002D>5<U+005F>2.json
+skinparam classAttributeIconSize 0
+hide empty members
+
+' Class ID: cls<U+002D>customer
+class "Customer" as C1 {
+  {field} customerId : String
+}
+
+' Class ID: cls<U+002D>order
+class "Order" as C2 {
+  {field} orderNo : int
+  {field} total : double
+}
+
+' Class ID: cls<U+002D>orderitem
+class "Order Item" as C3 {
+  {field} productCode : int
+  {field} product : String
+  {field} price : int
+  {field} quantity : int
+}
+
+' Relationship ID: rel<U+002D>customer<U+002D>order
+C1 "1" -- "<U+002A>" C2
+' Relationship ID: rel<U+002D>order<U+002D>orderitem
+C2 "1" -- "<U+002A>" C3
+
+@enduml

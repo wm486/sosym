@@ -1,0 +1,112 @@
+{
+  "id": "transport_system_diagram_001",
+  "name": "Transport System Diagram",
+  "classes": [
+    {
+      "id": "class_journey",
+      "name": "Journey",
+      "type": "class",
+      "attributes": [
+        {
+          "name": "jId",
+          "type": "String"
+        }
+      ],
+      "methods": []
+    },
+    {
+      "id": "class_route",
+      "name": "Route",
+      "type": "class",
+      "attributes": [
+        {
+          "name": "rId",
+          "type": "String"
+        }
+      ],
+      "methods": []
+    },
+    {
+      "id": "class_place",
+      "name": "Place",
+      "type": "class",
+      "attributes": [
+        {
+          "name": "pId",
+          "type": "String"
+        },
+        {
+          "name": "name",
+          "type": "String"
+        },
+        {
+          "name": "x",
+          "type": "double"
+        },
+        {
+          "name": "y",
+          "type": "double"
+        }
+      ],
+      "methods": []
+    },
+    {
+      "id": "class_transport_mode",
+      "name": "Transport Mode",
+      "type": "class",
+      "attributes": [
+        {
+          "name": "name",
+          "type": "String"
+        },
+        {
+          "name": "emissions",
+          "type": "double"
+        }
+      ],
+      "methods": []
+    }
+  ],
+  "relationships": [
+    {
+      "id": "rel_journey_route",
+      "name": "possibleRoutes",
+      "type": "association",
+      "direction": "none",
+      "source": "Journey",
+      "target": "Route",
+      "source_cardinality": "1",
+      "target_cardinality": ""
+    },
+    {
+      "id": "rel_route_place",
+      "name": "locations",
+      "type": "association",
+      "direction": "none",
+      "source": "Route",
+      "target": "Place",
+      "source_cardinality": "",
+      "target_cardinality": ""
+    },
+    {
+      "id": "rel_place_transport_from",
+      "name": "from",
+      "type": "association",
+      "direction": "none",
+      "source": "Place",
+      "target": "Transport Mode",
+      "source_cardinality": "1",
+      "target_cardinality": ""
+    },
+    {
+      "id": "rel_place_transport_to",
+      "name": "to",
+      "type": "association",
+      "direction": "none",
+      "source": "Place",
+      "target": "Transport Mode",
+      "source_cardinality": "1",
+      "target_cardinality": ""
+    }
+  ]
+}

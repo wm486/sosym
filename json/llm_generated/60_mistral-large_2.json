@@ -1,0 +1,98 @@
+{
+  "id": "real_estate_system",
+  "name": "RealEstateSystem",
+  "classes": [
+    {
+      "id": "property",
+      "name": "Property",
+      "type": "class",
+      "stereotype": "none",
+      "attributes": [
+        {
+          "name": "price",
+          "type": "double",
+          "visibility": "package"
+        },
+        {
+          "name": "postcode",
+          "type": "String",
+          "visibility": "package"
+        }
+      ],
+      "methods": []
+    },
+    {
+      "id": "vendor",
+      "name": "Vendor",
+      "type": "class",
+      "stereotype": "none",
+      "attributes": [
+        {
+          "name": "name",
+          "type": "String",
+          "visibility": "package"
+        }
+      ],
+      "methods": []
+    },
+    {
+      "id": "estate_agent",
+      "name": "EstateAgent",
+      "type": "class",
+      "stereotype": "none",
+      "attributes": [
+        {
+          "name": "name",
+          "type": "String",
+          "visibility": "package"
+        },
+        {
+          "name": "email",
+          "type": "String",
+          "visibility": "package"
+        }
+      ],
+      "methods": []
+    },
+    {
+      "id": "listing",
+      "name": "Listing",
+      "type": "class",
+      "stereotype": "none",
+      "attributes": [],
+      "methods": []
+    }
+  ],
+  "relationships": [
+    {
+      "id": "property_to_listing",
+      "name": "none",
+      "type": "association",
+      "direction": "none",
+      "source": "Property",
+      "target": "Listing",
+      "source_cardinality": "",
+      "target_cardinality": "1.."
+    },
+    {
+      "id": "vendor_to_property_sells",
+      "name": "sells",
+      "type": "association",
+      "direction": "none",
+      "source": "Vendor",
+      "target": "Property",
+      "source_cardinality": "1",
+      "target_cardinality": ""
+    },
+    {
+      "id": "agent_to_listing",
+      "name": "agent",
+      "type": "association",
+      "direction": "none",
+      "source": "EstateAgent",
+      "target": "Listing",
+      "source_cardinality": "0..1",
+      "target_cardinality": ""
+    }
+  ]
+}

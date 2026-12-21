@@ -1,0 +1,16 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<xmi:XMI xmlns:xmi="http://www.omg.org/spec/XMI/20131001" xmlns:uml="http://www.omg.org/spec/UML/20131001" xmlns:StandardProfile="http://www.omg.org/spec/UML/20131001/StandardProfile">
+  <uml:Model xmi:type="uml:Model" xmi:id="_md444521e553e698d8d64505ea96bed41_model" name="15_gpt-5_2.json">
+    <packagedElement xmi:type="uml:Class" xmi:id="_md444521e553e698d8d64505ea96bed41_class_1" name="Component">
+      <ownedAttribute xmi:type="uml:Property" xmi:id="_md444521e553e698d8d64505ea96bed41_class_1_attribute_1" name="attr A" visibility="private" />
+    </packagedElement>
+    <packagedElement xmi:type="uml:Class" xmi:id="_md444521e553e698d8d64505ea96bed41_class_2" name="ConcreteComponent">
+      <generalization xmi:type="uml:Generalization" xmi:id="_md444521e553e698d8d64505ea96bed41_inheritance_1" general="_md444521e553e698d8d64505ea96bed41_class_1" />
+      <ownedAttribute xmi:type="uml:Property" xmi:id="_md444521e553e698d8d64505ea96bed41_class_2_attribute_1" name="att B" visibility="private" />
+    </packagedElement>
+    <packagedElement xmi:type="uml:Class" xmi:id="_md444521e553e698d8d64505ea96bed41_class_3" name="Decorator">
+      <generalization xmi:type="uml:Generalization" xmi:id="_md444521e553e698d8d64505ea96bed41_inheritance_2" general="_md444521e553e698d8d64505ea96bed41_class_1" />
+      <ownedAttribute xmi:type="uml:Property" xmi:id="_md444521e553e698d8d64505ea96bed41_class_3_attribute_1" name="component" visibility="private" />
+    </packagedElement>
+  </uml:Model>
+</xmi:XMI>

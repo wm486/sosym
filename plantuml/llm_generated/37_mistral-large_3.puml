@@ -1,0 +1,28 @@
+@startuml
+' Diagram ID: uml<U+005F>sketch<U+005F>001
+title 37<U+005F>mistral<U+002D>large<U+005F>3.json
+skinparam classAttributeIconSize 0
+hide empty members
+
+' Class ID: class<U+005F>1
+class "Sensor" as C1 {
+  {field} -sensow : unknown
+  {method} +getValue() : unknown
+}
+
+' Class ID: class<U+005F>2
+interface "Owned" as C2 {
+  {method} +getOwner() : unknown
+  {method} +setOwner(o : unknown) : void
+}
+
+' Class ID: class<U+005F>3
+class "Display" as C3 {
+}
+
+' Relationship ID: rel<U+005F>1
+C1 --|> C2
+' Relationship ID: rel<U+005F>2
+C2 "1" --> "1.." C3
+
+@enduml

@@ -1,0 +1,72 @@
+{
+  "id": "model-001",
+  "name": "UnnamedSystem",
+  "classes": [
+    {
+      "id": "cls-Document",
+      "name": "Document",
+      "type": "class",
+      "attributes": [
+        {
+          "name": "authors",
+          "type": "string"
+        },
+        {
+          "name": "date",
+          "type": "string"
+        }
+      ],
+      "methods": []
+    },
+    {
+      "id": "cls-Book",
+      "name": "Book",
+      "type": "class",
+      "attributes": [
+        {
+          "name": "title",
+          "type": "string"
+        }
+      ],
+      "methods": []
+    },
+    {
+      "id": "cls-Email",
+      "name": "Email",
+      "type": "class",
+      "attributes": [
+        {
+          "name": "subject",
+          "type": "string"
+        },
+        {
+          "name": "to",
+          "type": "string"
+        }
+      ],
+      "methods": []
+    }
+  ],
+  "relationships": [
+    {
+      "id": "rel-1",
+      "name": "none",
+      "type": "inheritance",
+      "direction": "sourceToTarget",
+      "source": "Book",
+      "target": "Document",
+      "source_cardinality": "none",
+      "target_cardinality": "none"
+    },
+    {
+      "id": "rel-2",
+      "name": "none",
+      "type": "inheritance",
+      "direction": "sourceToTarget",
+      "source": "Email",
+      "target": "Document",
+      "source_cardinality": "none",
+      "target_cardinality": "none"
+    }
+  ]
+}

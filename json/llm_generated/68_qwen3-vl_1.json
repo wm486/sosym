@@ -1,0 +1,64 @@
+{
+  "id": "sketch_001",
+  "name": "Program Structure Diagram",
+  "classes": [
+    {
+      "id": "class_program",
+      "name": "Program",
+      "type": "class",
+      "stereotype": "none",
+      "attributes": [
+        {
+          "name": "Language",
+          "type": "String",
+          "visibility": "private"
+        }
+      ],
+      "methods": []
+    },
+    {
+      "id": "class_procedure",
+      "name": "Procedure",
+      "type": "class",
+      "stereotype": "none",
+      "attributes": [
+        {
+          "name": "sequential",
+          "type": "boolean",
+          "visibility": "private"
+        }
+      ],
+      "methods": []
+    },
+    {
+      "id": "class_statement",
+      "name": "Statement",
+      "type": "class",
+      "stereotype": "none",
+      "attributes": [],
+      "methods": []
+    }
+  ],
+  "relationships": [
+    {
+      "id": "rel_program_procedure",
+      "name": "procedures",
+      "type": "association",
+      "direction": "none",
+      "source": "Program",
+      "target": "Procedure",
+      "source_cardinality": "1",
+      "target_cardinality": ""
+    },
+    {
+      "id": "rel_procedure_statement",
+      "name": "statements",
+      "type": "association",
+      "direction": "none",
+      "source": "Procedure",
+      "target": "Statement",
+      "source_cardinality": "1",
+      "target_cardinality": ""
+    }
+  ]
+}

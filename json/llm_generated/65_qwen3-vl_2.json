@@ -1,0 +1,79 @@
+{
+  "id": "uml_sketch_001",
+  "name": "OCR Region Content Model",
+  "classes": [
+    {
+      "id": "class_ocr",
+      "name": "OCR",
+      "type": "class",
+      "stereotype": "none",
+      "attributes": [],
+      "methods": []
+    },
+    {
+      "id": "class_regim",
+      "name": "Regim",
+      "type": "class",
+      "stereotype": "none",
+      "attributes": [
+        {
+          "name": "x1",
+          "type": "int",
+          "visibility": "public"
+        },
+        {
+          "name": "y1",
+          "type": "int",
+          "visibility": "public"
+        },
+        {
+          "name": "x2",
+          "type": "int",
+          "visibility": "public"
+        },
+        {
+          "name": "y2",
+          "type": "int",
+          "visibility": "public"
+        }
+      ],
+      "methods": []
+    },
+    {
+      "id": "class_content",
+      "name": "Content",
+      "type": "class",
+      "stereotype": "none",
+      "attributes": [
+        {
+          "name": "text",
+          "type": "String",
+          "visibility": "public"
+        }
+      ],
+      "methods": []
+    }
+  ],
+  "relationships": [
+    {
+      "id": "rel_ocr_regim",
+      "name": "recognised regions",
+      "type": "association",
+      "direction": "none",
+      "source": "OCR",
+      "target": "Regim",
+      "source_cardinality": "1",
+      "target_cardinality": ""
+    },
+    {
+      "id": "rel_regim_content",
+      "name": "content",
+      "type": "association",
+      "direction": "none",
+      "source": "Regim",
+      "target": "Content",
+      "source_cardinality": "1",
+      "target_cardinality": ""
+    }
+  ]
+}

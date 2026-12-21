@@ -1,0 +1,38 @@
+{
+  "id": "model-001",
+  "name": "UnnamedSystem",
+  "classes": [
+    {
+      "id": "cls-Box",
+      "name": "Box",
+      "type": "class",
+      "stereotype": "none",
+      "attributes": [
+        {
+          "name": "maximumWeight"
+        }
+      ],
+      "methods": []
+    },
+    {
+      "id": "cls-Item",
+      "name": "Item",
+      "type": "class",
+      "stereotype": "none",
+      "attributes": [],
+      "methods": []
+    }
+  ],
+  "relationships": [
+    {
+      "id": "rel-001",
+      "name": "none",
+      "type": "association",
+      "direction": "none",
+      "source": "Box",
+      "target": "Item",
+      "source_cardinality": "1",
+      "target_cardinality": "*"
+    }
+  ]
+}

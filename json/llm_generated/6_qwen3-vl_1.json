@@ -1,0 +1,100 @@
+{
+  "id": "diagram_sketch_001",
+  "name": "Person Address System",
+  "classes": [
+    {
+      "id": "class_person",
+      "name": "Person",
+      "type": "class",
+      "stereotype": "none",
+      "attributes": [
+        {
+          "name": "name",
+          "type": "string",
+          "visibility": "private"
+        },
+        {
+          "name": "number",
+          "type": "string",
+          "visibility": "private"
+        },
+        {
+          "name": "email",
+          "type": "string",
+          "visibility": "private"
+        }
+      ],
+      "methods": []
+    },
+    {
+      "id": "class_address",
+      "name": "Address",
+      "type": "class",
+      "stereotype": "none",
+      "attributes": [
+        {
+          "name": "street",
+          "type": "string",
+          "visibility": "private"
+        },
+        {
+          "name": "city",
+          "type": "string",
+          "visibility": "private"
+        },
+        {
+          "name": "state",
+          "type": "string",
+          "visibility": "private"
+        },
+        {
+          "name": "postcode",
+          "type": "string",
+          "visibility": "private"
+        }
+      ],
+      "methods": []
+    },
+    {
+      "id": "class_student",
+      "name": "Student",
+      "type": "class",
+      "stereotype": "none",
+      "attributes": [
+        {
+          "name": "number",
+          "type": "string",
+          "visibility": "private"
+        },
+        {
+          "name": "mark",
+          "type": "int",
+          "visibility": "private"
+        }
+      ],
+      "methods": []
+    }
+  ],
+  "relationships": [
+    {
+      "id": "rel_inheritance_1",
+      "name": "none",
+      "type": "inheritance",
+      "direction": "sourceToTarget",
+      "source": "Student",
+      "target": "Person",
+      "source_cardinality": "none",
+      "target_cardinality": "none"
+    },
+    {
+      "id": "rel_association_1",
+      "name": "none",
+      "type": "association",
+      "direction": "sourceToTarget",
+      "source": "Person",
+      "target": "Address",
+      "source_cardinality": "0...1",
+      "target_cardinality": "1"
+    }
+  ]
+}

@@ -1,0 +1,68 @@
+@startuml
+' Diagram ID: bank<U+005F>system<U+005F>001
+title 40<U+005F>gemma<U+002D>4<U+005F>2.json
+skinparam classAttributeIconSize 0
+hide empty members
+
+' Class ID: class<U+005F>bank
+class "Bank" as C1 {
+  {field} +code
+  {field} +address
+}
+
+' Class ID: class<U+005F>atm
+class "ATM" as C2 {
+  {field} +location
+  {field} +manager
+}
+
+' Class ID: class<U+005F>customer
+class "Customer" as C3 {
+  {field} +name
+  {field} +address
+  {field} +dob
+  {field} +card number
+  {field} +pin
+}
+
+' Class ID: class<U+005F>account
+class "Account" as C4 {
+  {field} +number
+  {field} +balance
+}
+
+' Class ID: class<U+005F>transactions
+class "Transactions" as C5 {
+  {field} +id
+  {field} +date
+  {field} +type
+  {field} +amount
+  {field} +balance
+}
+
+' Class ID: class<U+005F>current<U+005F>account
+class "CurrentAccount" as C6 {
+  {field} +number
+  {field} +balance
+}
+
+' Class ID: class<U+005F>savings<U+005F>account
+class "Savings Account" as C7 {
+  {field} +account n
+  {field} +balance
+}
+
+' Relationship ID: rel<U+005F>bank<U+005F>atm
+C1 -- C2
+' Relationship ID: rel<U+005F>bank<U+005F>account
+C1 -- C4
+' Relationship ID: rel<U+005F>customer<U+005F>account
+C3 "1" -- "1" C4
+' Relationship ID: rel<U+005F>account<U+005F>transactions
+C4 -- C5
+' Relationship ID: rel<U+005F>current<U+005F>account<U+005F>inheritance
+C6 --|> C4
+' Relationship ID: rel<U+005F>savings<U+005F>account<U+005F>inheritance
+C7 --|> C4
+
+@enduml

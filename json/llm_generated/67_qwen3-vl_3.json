@@ -1,0 +1,124 @@
+{
+  "id": "bank-system-uml-001",
+  "name": "Bank System",
+  "classes": [
+    {
+      "id": "class_bank",
+      "name": "Bank",
+      "type": "class",
+      "stereotype": "none",
+      "attributes": [
+        {
+          "name": "name",
+          "type": "String",
+          "visibility": "public"
+        }
+      ],
+      "methods": []
+    },
+    {
+      "id": "class_bank_branch",
+      "name": "BankBranch",
+      "type": "class",
+      "stereotype": "none",
+      "attributes": [
+        {
+          "name": "sortCode",
+          "type": "int",
+          "visibility": "public"
+        },
+        {
+          "name": "address",
+          "type": "String",
+          "visibility": "public"
+        }
+      ],
+      "methods": []
+    },
+    {
+      "id": "class_customer",
+      "name": "Customer",
+      "type": "class",
+      "stereotype": "none",
+      "attributes": [
+        {
+          "name": "name",
+          "type": "String",
+          "visibility": "public"
+        },
+        {
+          "name": "cId",
+          "type": "int",
+          "visibility": "public"
+        }
+      ],
+      "methods": []
+    },
+    {
+      "id": "class_account",
+      "name": "Account",
+      "type": "class",
+      "stereotype": "none",
+      "attributes": [
+        {
+          "name": "number",
+          "type": "int",
+          "visibility": "public"
+        },
+        {
+          "name": "balance",
+          "type": "double",
+          "visibility": "public"
+        },
+        {
+          "name": "overdrawn",
+          "type": "boolean",
+          "visibility": "public"
+        }
+      ],
+      "methods": []
+    }
+  ],
+  "relationships": [
+    {
+      "id": "rel_bank_branch",
+      "name": "branches",
+      "type": "association",
+      "direction": "sourceToTarget",
+      "source": "Bank",
+      "target": "BankBranch",
+      "source_cardinality": "1",
+      "target_cardinality": ""
+    },
+    {
+      "id": "rel_bank_customer",
+      "name": "customers",
+      "type": "association",
+      "direction": "sourceToTarget",
+      "source": "Bank",
+      "target": "Customer",
+      "source_cardinality": "",
+      "target_cardinality": ""
+    },
+    {
+      "id": "rel_customer_account",
+      "name": "owners",
+      "type": "association",
+      "direction": "sourceToTarget",
+      "source": "Customer",
+      "target": "Account",
+      "source_cardinality": "1..",
+      "target_cardinality": ""
+    },
+    {
+      "id": "rel_branch_account",
+      "name": "atBranch",
+      "type": "association",
+      "direction": "sourceToTarget",
+      "source": "BankBranch",
+      "target": "Account",
+      "source_cardinality": "1",
+      "target_cardinality": ""
+    }
+  ]
+}

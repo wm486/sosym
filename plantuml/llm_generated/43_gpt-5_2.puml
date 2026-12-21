@@ -1,0 +1,33 @@
+@startuml
+' Diagram ID: model<U+005F>1
+title 43<U+005F>gpt<U+002D>5<U+005F>2.json
+skinparam classAttributeIconSize 0
+hide empty members
+
+' Class ID: cls<U+005F>StockManager
+class "StockManager" as C1 {
+}
+
+' Class ID: cls<U+005F>Part
+class "Part" as C2 {
+  {field} name
+}
+
+' Class ID: cls<U+005F>BasicPart
+class "BasicPart" as C3 {
+  {field} unitprice
+}
+
+' Class ID: cls<U+005F>CompoundPart
+class "CompoundPart" as C4 {
+  {field} cost
+}
+
+' Relationship ID: rel<U+005F>assoc<U+005F>1
+C1 "0..1" -- "<U+002A>" C2
+' Relationship ID: rel<U+005F>inh<U+005F>1
+C3 --|> C2
+' Relationship ID: rel<U+005F>inh<U+005F>2
+C4 --|> C2
+
+@enduml

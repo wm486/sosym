@@ -1,0 +1,28 @@
+@startuml
+' Diagram ID: stock<U+005F>management<U+005F>system
+title 43<U+005F>mistral<U+002D>large<U+005F>2.json
+skinparam classAttributeIconSize 0
+hide empty members
+
+' Class ID: basic<U+005F>unit
+class "BasicPart" as C1 {
+  {field} -unitPrice : float
+}
+
+' Class ID: composite<U+005F>part
+class "CompoundPart" as C2 {
+  {field} -cost : float
+}
+
+' Class ID: stock<U+005F>manager
+class "StockManager" as C3 {
+  {field} -name : String
+  {method} +part() : void
+}
+
+' Relationship ID: inheritance<U+005F>1
+C2 --|> C1
+' Relationship ID: association<U+005F>1
+C3 "1" -- C1
+
+@enduml

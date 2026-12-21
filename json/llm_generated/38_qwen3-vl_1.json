@@ -1,0 +1,320 @@
+{
+  "id": "sketch-ecommerce-001",
+  "name": "E-commerce System Sketch",
+  "classes": [
+    {
+      "id": "class-web-user",
+      "name": "Web User",
+      "type": "class",
+      "stereotype": "none",
+      "attributes": [
+        {
+          "name": "id",
+          "type": "string",
+          "visibility": "package"
+        },
+        {
+          "name": "password",
+          "type": "string",
+          "visibility": "package"
+        },
+        {
+          "name": "state",
+          "type": "UserState",
+          "visibility": "package"
+        }
+      ],
+      "methods": []
+    },
+    {
+      "id": "class-customer",
+      "name": "Customer",
+      "type": "class",
+      "stereotype": "none",
+      "attributes": [
+        {
+          "name": "id",
+          "type": "string",
+          "visibility": "package"
+        },
+        {
+          "name": "address",
+          "type": "string",
+          "visibility": "package"
+        },
+        {
+          "name": "phone",
+          "type": "Phone",
+          "visibility": "package"
+        },
+        {
+          "name": "email",
+          "type": "string",
+          "visibility": "package"
+        }
+      ],
+      "methods": []
+    },
+    {
+      "id": "class-shopping-cart",
+      "name": "Shopping Cart",
+      "type": "class",
+      "stereotype": "none",
+      "attributes": [
+        {
+          "name": "date",
+          "type": "string",
+          "visibility": "package"
+        }
+      ],
+      "methods": []
+    },
+    {
+      "id": "class-account",
+      "name": "Account",
+      "type": "class",
+      "stereotype": "none",
+      "attributes": [
+        {
+          "name": "id",
+          "type": "string",
+          "visibility": "package"
+        },
+        {
+          "name": "address",
+          "type": "",
+          "visibility": "package"
+        },
+        {
+          "name": "isClosed",
+          "type": "boolean",
+          "visibility": "package"
+        },
+        {
+          "name": "openDate",
+          "type": "",
+          "visibility": "package"
+        },
+        {
+          "name": "closedDate",
+          "type": "",
+          "visibility": "package"
+        }
+      ],
+      "methods": []
+    },
+    {
+      "id": "class-payment",
+      "name": "Payment",
+      "type": "class",
+      "stereotype": "none",
+      "attributes": [
+        {
+          "name": "id",
+          "type": "string",
+          "visibility": "package"
+        },
+        {
+          "name": "paidDate",
+          "type": "",
+          "visibility": "package"
+        },
+        {
+          "name": "total",
+          "type": "",
+          "visibility": "package"
+        },
+        {
+          "name": "details",
+          "type": "",
+          "visibility": "package"
+        }
+      ],
+      "methods": []
+    },
+    {
+      "id": "class-line-item",
+      "name": "Line Item",
+      "type": "class",
+      "stereotype": "none",
+      "attributes": [
+        {
+          "name": "quantity",
+          "type": "",
+          "visibility": "package"
+        },
+        {
+          "name": "price",
+          "type": "",
+          "visibility": "package"
+        }
+      ],
+      "methods": []
+    },
+    {
+      "id": "class-order",
+      "name": "Order",
+      "type": "class",
+      "stereotype": "none",
+      "attributes": [
+        {
+          "name": "number",
+          "type": "",
+          "visibility": "package"
+        },
+        {
+          "name": "date",
+          "type": "",
+          "visibility": "package"
+        },
+        {
+          "name": "shippedDate",
+          "type": "",
+          "visibility": "package"
+        },
+        {
+          "name": "address",
+          "type": "",
+          "visibility": "package"
+        },
+        {
+          "name": "status",
+          "type": "",
+          "visibility": "package"
+        },
+        {
+          "name": "total",
+          "type": "",
+          "visibility": "package"
+        }
+      ],
+      "methods": []
+    },
+    {
+      "id": "class-product",
+      "name": "Product",
+      "type": "class",
+      "stereotype": "none",
+      "attributes": [
+        {
+          "name": "id",
+          "type": "",
+          "visibility": "package"
+        },
+        {
+          "name": "name",
+          "type": "",
+          "visibility": "package"
+        },
+        {
+          "name": "Supplier",
+          "type": "",
+          "visibility": "package"
+        }
+      ],
+      "methods": []
+    }
+  ],
+  "relationships": [
+    {
+      "id": "rel-web-user-customer",
+      "name": "none",
+      "type": "association",
+      "direction": "none",
+      "source": "Web User",
+      "target": "Customer",
+      "source_cardinality": "0..1",
+      "target_cardinality": "1"
+    },
+    {
+      "id": "rel-web-user-shopping-cart",
+      "name": "none",
+      "type": "association",
+      "direction": "none",
+      "source": "Web User",
+      "target": "Shopping Cart",
+      "source_cardinality": "1",
+      "target_cardinality": "0..1"
+    },
+    {
+      "id": "rel-customer-account",
+      "name": "none",
+      "type": "association",
+      "direction": "none",
+      "source": "Customer",
+      "target": "Account",
+      "source_cardinality": "1",
+      "target_cardinality": "1"
+    },
+    {
+      "id": "rel-shopping-cart-account",
+      "name": "none",
+      "type": "association",
+      "direction": "none",
+      "source": "Shopping Cart",
+      "target": "Account",
+      "source_cardinality": "1",
+      "target_cardinality": "1"
+    },
+    {
+      "id": "rel-shopping-cart-line-item",
+      "name": "none",
+      "type": "association",
+      "direction": "none",
+      "source": "Shopping Cart",
+      "target": "Line Item",
+      "source_cardinality": "1",
+      "target_cardinality": ""
+    },
+    {
+      "id": "rel-account-payment",
+      "name": "none",
+      "type": "association",
+      "direction": "none",
+      "source": "Account",
+      "target": "Payment",
+      "source_cardinality": "1",
+      "target_cardinality": "0..1"
+    },
+    {
+      "id": "rel-account-order",
+      "name": "none",
+      "type": "association",
+      "direction": "none",
+      "source": "Account",
+      "target": "Order",
+      "source_cardinality": "1",
+      "target_cardinality": ""
+    },
+    {
+      "id": "rel-order-payment",
+      "name": "none",
+      "type": "association",
+      "direction": "none",
+      "source": "Order",
+      "target": "Payment",
+      "source_cardinality": "1",
+      "target_cardinality": ""
+    },
+    {
+      "id": "rel-order-line-item",
+      "name": "none",
+      "type": "association",
+      "direction": "none",
+      "source": "Order",
+      "target": "Line Item",
+      "source_cardinality": "1",
+      "target_cardinality": ""
+    },
+    {
+      "id": "rel-line-item-product",
+      "name": "none",
+      "type": "association",
+      "direction": "none",
+      "source": "Line Item",
+      "target": "Product",
+      "source_cardinality": "",
+      "target_cardinality": "1"
+    }
+  ]
+}

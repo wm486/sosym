@@ -1,0 +1,38 @@
+@startuml
+' Diagram ID: model<U+002D>1
+title 29<U+005F>gpt<U+002D>5<U+005F>2.json
+skinparam classAttributeIconSize 0
+hide empty members
+
+' Class ID: class<U+002D>Interaction
+class "Interaction" as C1 {
+  {field} processId : String
+}
+
+' Class ID: class<U+002D>LifeLine
+class "LifeLine" as C2 {
+  {field} terminates : boolean
+}
+
+' Class ID: class<U+002D>Object
+class "Object" as C3 {
+  {field} name : String
+  {field} class : String
+}
+
+' Class ID: class<U+002D>Message
+class "Message" as C4 {
+  {field} operation : String
+  {field} sequenceNumber : String
+}
+
+' Relationship ID: rel<U+002D>1
+C1 "1" -- "<U+002A>" C2 : instances
+' Relationship ID: rel<U+002D>2
+C2 "0..1" -- "1" C3 : object
+' Relationship ID: rel<U+002D>3
+C2 "<U+002A>" -- "1" C4 : from
+' Relationship ID: rel<U+002D>4
+C2 "<U+002A>" -- "1" C4 : to
+
+@enduml

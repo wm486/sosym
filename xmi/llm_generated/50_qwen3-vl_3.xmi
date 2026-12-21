@@ -1,0 +1,25 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<xmi:XMI xmlns:xmi="http://www.omg.org/spec/XMI/20131001" xmlns:uml="http://www.omg.org/spec/UML/20131001" xmlns:StandardProfile="http://www.omg.org/spec/UML/20131001/StandardProfile">
+  <uml:Model xmi:type="uml:Model" xmi:id="_m1c24873312e128238838ad63ecfee779_model" name="50_qwen3-vl_3.json">
+    <packagedElement xmi:type="uml:Class" xmi:id="_m1c24873312e128238838ad63ecfee779_class_1" name="Task">
+      <ownedAttribute xmi:type="uml:Property" xmi:id="_m1c24873312e128238838ad63ecfee779_class_1_attribute_1" name="name" visibility="public" type="_m1c24873312e128238838ad63ecfee779_type_1" />
+    </packagedElement>
+    <packagedElement xmi:type="uml:Class" xmi:id="_m1c24873312e128238838ad63ecfee779_class_2" name="Worker">
+      <ownedAttribute xmi:type="uml:Property" xmi:id="_m1c24873312e128238838ad63ecfee779_class_2_attribute_1" name="name" visibility="public" type="_m1c24873312e128238838ad63ecfee779_type_1" />
+      <ownedAttribute xmi:type="uml:Property" xmi:id="_m1c24873312e128238838ad63ecfee779_association_2_target_end" visibility="private" type="_m1c24873312e128238838ad63ecfee779_class_3" association="_m1c24873312e128238838ad63ecfee779_association_2" aggregation="none" />
+    </packagedElement>
+    <packagedElement xmi:type="uml:Class" xmi:id="_m1c24873312e128238838ad63ecfee779_class_3" name="PeriodicTask">
+      <generalization xmi:type="uml:Generalization" xmi:id="_m1c24873312e128238838ad63ecfee779_inheritance_1" general="_m1c24873312e128238838ad63ecfee779_class_1" />
+      <ownedAttribute xmi:type="uml:Property" xmi:id="_m1c24873312e128238838ad63ecfee779_class_3_attribute_1" name="periodicity" visibility="public" type="_m1c24873312e128238838ad63ecfee779_type_1" />
+      <ownedAttribute xmi:type="uml:Property" xmi:id="_m1c24873312e128238838ad63ecfee779_association_2_source_end" visibility="private" type="_m1c24873312e128238838ad63ecfee779_class_2" association="_m1c24873312e128238838ad63ecfee779_association_2" aggregation="none">
+        <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_m1c24873312e128238838ad63ecfee779_association_2_source_end_lower" value="0" />
+        <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_m1c24873312e128238838ad63ecfee779_association_2_source_end_upper" value="1" />
+      </ownedAttribute>
+    </packagedElement>
+    <packagedElement xmi:type="uml:PrimitiveType" xmi:id="_m1c24873312e128238838ad63ecfee779_type_1" name="String" />
+    <packagedElement xmi:type="uml:Association" xmi:id="_m1c24873312e128238838ad63ecfee779_association_2">
+      <memberEnd xmi:idref="_m1c24873312e128238838ad63ecfee779_association_2_target_end" />
+      <memberEnd xmi:idref="_m1c24873312e128238838ad63ecfee779_association_2_source_end" />
+    </packagedElement>
+  </uml:Model>
+</xmi:XMI>

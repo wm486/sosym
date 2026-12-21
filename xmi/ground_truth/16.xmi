@@ -1,0 +1,19 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<xmi:XMI xmlns:xmi="http://www.omg.org/spec/XMI/20131001" xmlns:uml="http://www.omg.org/spec/UML/20131001" xmlns:StandardProfile="http://www.omg.org/spec/UML/20131001/StandardProfile">
+  <uml:Model xmi:type="uml:Model" xmi:id="_m4e5fc7c860b8377b7e92555d0ea472f3_model" name="16.json">
+    <packagedElement xmi:type="uml:Class" xmi:id="_m4e5fc7c860b8377b7e92555d0ea472f3_class_1" name="BankAccount">
+      <ownedAttribute xmi:type="uml:Property" xmi:id="_m4e5fc7c860b8377b7e92555d0ea472f3_class_1_attribute_1" name="owner" visibility="package" type="_m4e5fc7c860b8377b7e92555d0ea472f3_type_1" />
+      <ownedAttribute xmi:type="uml:Property" xmi:id="_m4e5fc7c860b8377b7e92555d0ea472f3_class_1_attribute_2" name="balance" visibility="package" type="_m4e5fc7c860b8377b7e92555d0ea472f3_type_2" />
+    </packagedElement>
+    <packagedElement xmi:type="uml:Class" xmi:id="_m4e5fc7c860b8377b7e92555d0ea472f3_class_2" name="CheckingAccount">
+      <generalization xmi:type="uml:Generalization" xmi:id="_m4e5fc7c860b8377b7e92555d0ea472f3_inheritance_1" general="_m4e5fc7c860b8377b7e92555d0ea472f3_class_1" />
+      <ownedAttribute xmi:type="uml:Property" xmi:id="_m4e5fc7c860b8377b7e92555d0ea472f3_class_2_attribute_1" name="fee" visibility="package" type="_m4e5fc7c860b8377b7e92555d0ea472f3_type_2" />
+    </packagedElement>
+    <packagedElement xmi:type="uml:Class" xmi:id="_m4e5fc7c860b8377b7e92555d0ea472f3_class_3" name="SavingsAccount">
+      <generalization xmi:type="uml:Generalization" xmi:id="_m4e5fc7c860b8377b7e92555d0ea472f3_inheritance_2" general="_m4e5fc7c860b8377b7e92555d0ea472f3_class_1" />
+      <ownedAttribute xmi:type="uml:Property" xmi:id="_m4e5fc7c860b8377b7e92555d0ea472f3_class_3_attribute_1" name="rate" visibility="package" type="_m4e5fc7c860b8377b7e92555d0ea472f3_type_2" />
+    </packagedElement>
+    <packagedElement xmi:type="uml:PrimitiveType" xmi:id="_m4e5fc7c860b8377b7e92555d0ea472f3_type_1" name="String" />
+    <packagedElement xmi:type="uml:PrimitiveType" xmi:id="_m4e5fc7c860b8377b7e92555d0ea472f3_type_2" name="Real" />
+  </uml:Model>
+</xmi:XMI>

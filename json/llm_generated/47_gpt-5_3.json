@@ -1,0 +1,113 @@
+{
+  "id": "model-1",
+  "name": "",
+  "classes": [
+    {
+      "id": "cls-User",
+      "name": "User",
+      "type": "class",
+      "attributes": [
+        {
+          "name": "id",
+          "type": "str"
+        }
+      ],
+      "methods": []
+    },
+    {
+      "id": "cls-Role",
+      "name": "Role",
+      "type": "class",
+      "attributes": [
+        {
+          "name": "name"
+        }
+      ],
+      "methods": []
+    },
+    {
+      "id": "cls-Permission",
+      "name": "Permission",
+      "type": "class",
+      "attributes": [],
+      "methods": []
+    },
+    {
+      "id": "cls-Session",
+      "name": "Session",
+      "type": "class",
+      "attributes": [],
+      "methods": []
+    },
+    {
+      "id": "cls-object",
+      "name": "object",
+      "type": "class",
+      "attributes": [],
+      "methods": []
+    },
+    {
+      "id": "cls-operation",
+      "name": "operation",
+      "type": "class",
+      "attributes": [],
+      "methods": []
+    }
+  ],
+  "relationships": [
+    {
+      "id": "rel-1",
+      "type": "association",
+      "direction": "none",
+      "source": "User",
+      "target": "Role",
+      "source_cardinality": "none",
+      "target_cardinality": "none"
+    },
+    {
+      "id": "rel-2",
+      "type": "association",
+      "direction": "none",
+      "source": "Role",
+      "target": "Permission",
+      "source_cardinality": "none",
+      "target_cardinality": "none"
+    },
+    {
+      "id": "rel-3",
+      "type": "association",
+      "direction": "none",
+      "source": "Session",
+      "target": "Role",
+      "source_cardinality": "none",
+      "target_cardinality": "none"
+    },
+    {
+      "id": "rel-4",
+      "type": "association",
+      "direction": "none",
+      "source": "Permission",
+      "target": "object",
+      "source_cardinality": "none",
+      "target_cardinality": "none"
+    },
+    {
+      "id": "rel-5",
+      "type": "association",
+      "direction": "none",
+      "source": "Permission",
+      "target": "operation",
+      "source_cardinality": "none",
+      "target_cardinality": "none"
+    },
+    {
+      "id": "rel-6",
+      "type": "association",
+      "direction": "none",
+      "source": "object",
+      "target": "operation",
+      "source_cardinality": "none",
+      "target_cardinality": "none"
+    }
+  ]
+}

@@ -1,0 +1,63 @@
+{
+  "id": "uml_sketch_001",
+  "name": "GUILayout System",
+  "classes": [
+    {
+      "id": "class_1",
+      "name": "GUILayout",
+      "type": "class",
+      "stereotype": "none",
+      "attributes": [
+        {
+          "name": "width",
+          "type": "double",
+          "visibility": "package"
+        },
+        {
+          "name": "height",
+          "type": "double",
+          "visibility": "package"
+        }
+      ],
+      "methods": []
+    },
+    {
+      "id": "class_2",
+      "name": "PortraitLayout",
+      "type": "class",
+      "stereotype": "none",
+      "attributes": [],
+      "methods": []
+    },
+    {
+      "id": "class_3",
+      "name": "LandscapeLayout",
+      "type": "class",
+      "stereotype": "none",
+      "attributes": [],
+      "methods": []
+    }
+  ],
+  "relationships": [
+    {
+      "id": "rel_1",
+      "name": "none",
+      "type": "inheritance",
+      "direction": "sourceToTarget",
+      "source": "PortraitLayout",
+      "target": "GUILayout",
+      "source_cardinality": "none",
+      "target_cardinality": "none"
+    },
+    {
+      "id": "rel_2",
+      "name": "none",
+      "type": "inheritance",
+      "direction": "sourceToTarget",
+      "source": "LandscapeLayout",
+      "target": "GUILayout",
+      "source_cardinality": "none",
+      "target_cardinality": "none"
+    }
+  ]
+}

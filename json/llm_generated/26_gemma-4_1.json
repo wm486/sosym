@@ -1,0 +1,56 @@
+{
+  "id": "model-001",
+  "name": "State Transition Model",
+  "classes": [
+    {
+      "id": "class-001",
+      "name": "State",
+      "type": "class",
+      "stereotype": "none",
+      "attributes": [
+        {
+          "name": "name",
+          "type": "String",
+          "visibility": "public"
+        }
+      ],
+      "methods": []
+    },
+    {
+      "id": "class-002",
+      "name": "Transition",
+      "type": "class",
+      "stereotype": "none",
+      "attributes": [
+        {
+          "name": "trigger",
+          "type": "String",
+          "visibility": "public"
+        }
+      ],
+      "methods": []
+    }
+  ],
+  "relationships": [
+    {
+      "id": "rel-001",
+      "name": "source",
+      "type": "association",
+      "direction": "sourceToTarget",
+      "source": "State",
+      "target": "Transition",
+      "source_cardinality": "1",
+      "target_cardinality": ""
+    },
+    {
+      "id": "rel-002",
+      "name": "outgoing",
+      "type": "association",
+      "direction": "sourceToTarget",
+      "source": "State",
+      "target": "Transition",
+      "source_cardinality": "1",
+      "target_cardinality": ""
+    }
+  ]
+}

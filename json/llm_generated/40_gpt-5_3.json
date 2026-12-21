@@ -1,0 +1,191 @@
+{
+  "id": "model-1",
+  "name": "",
+  "classes": [
+    {
+      "id": "c1",
+      "name": "Bank",
+      "type": "class",
+      "stereotype": "none",
+      "attributes": [
+        {
+          "name": "code"
+        },
+        {
+          "name": "address"
+        }
+      ],
+      "methods": []
+    },
+    {
+      "id": "c2",
+      "name": "ATM",
+      "type": "class",
+      "stereotype": "none",
+      "attributes": [
+        {
+          "name": "location"
+        },
+        {
+          "name": "manager"
+        }
+      ],
+      "methods": []
+    },
+    {
+      "id": "c3",
+      "name": "Customer",
+      "type": "class",
+      "stereotype": "none",
+      "attributes": [
+        {
+          "name": "name"
+        },
+        {
+          "name": "address"
+        },
+        {
+          "name": "dob"
+        },
+        {
+          "name": "card number"
+        },
+        {
+          "name": "pin"
+        }
+      ],
+      "methods": []
+    },
+    {
+      "id": "c4",
+      "name": "Account",
+      "type": "class",
+      "stereotype": "none",
+      "attributes": [
+        {
+          "name": "number"
+        },
+        {
+          "name": "balance"
+        }
+      ],
+      "methods": []
+    },
+    {
+      "id": "c5",
+      "name": "Transactions",
+      "type": "class",
+      "stereotype": "none",
+      "attributes": [
+        {
+          "name": "id"
+        },
+        {
+          "name": "date"
+        },
+        {
+          "name": "type"
+        },
+        {
+          "name": "amount"
+        },
+        {
+          "name": "balance"
+        }
+      ],
+      "methods": []
+    },
+    {
+      "id": "c6",
+      "name": "CurrentAccount",
+      "type": "class",
+      "stereotype": "none",
+      "attributes": [
+        {
+          "name": "number"
+        },
+        {
+          "name": "balance"
+        }
+      ],
+      "methods": []
+    },
+    {
+      "id": "c7",
+      "name": "SavingsAccount",
+      "type": "class",
+      "stereotype": "none",
+      "attributes": [
+        {
+          "name": "account n"
+        },
+        {
+          "name": "balance"
+        }
+      ],
+      "methods": []
+    }
+  ],
+  "relationships": [
+    {
+      "id": "r1",
+      "name": "none",
+      "type": "inheritance",
+      "direction": "none",
+      "source": "CurrentAccount",
+      "target": "Account"
+    },
+    {
+      "id": "r2",
+      "name": "none",
+      "type": "inheritance",
+      "direction": "none",
+      "source": "SavingsAccount",
+      "target": "Account"
+    },
+    {
+      "id": "r3",
+      "name": "none",
+      "type": "association",
+      "direction": "none",
+      "source": "Customer",
+      "target": "Account"
+    },
+    {
+      "id": "r4",
+      "name": "none",
+      "type": "association",
+      "direction": "none",
+      "source": "Bank",
+      "target": "Account"
+    },
+    {
+      "id": "r5",
+      "name": "none",
+      "type": "association",
+      "direction": "none",
+      "source": "Bank",
+      "target": "ATM"
+    },
+    {
+      "id": "r6",
+      "name": "none",
+      "type": "association",
+      "direction": "none",
+      "source": "Account",
+      "target": "Transactions",
+      "source_cardinality": "*",
+      "target_cardinality": "*"
+    },
+    {
+      "id": "r7",
+      "name": "none",
+      "type": "association",
+      "direction": "none",
+      "source": "CurrentAccount",
+      "target": "SavingsAccount",
+      "source_cardinality": "1",
+      "target_cardinality": "1"
+    }
+  ]
+}

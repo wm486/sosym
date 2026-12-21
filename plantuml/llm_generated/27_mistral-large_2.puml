@@ -1,0 +1,29 @@
+@startuml
+' Diagram ID: student<U+005F>program<U+005F>model
+title 27<U+005F>mistral<U+002D>large<U+005F>2.json
+skinparam classAttributeIconSize 0
+hide empty members
+
+' Class ID: student
+class "Student" as C1 {
+}
+
+' Class ID: programme
+class "Degree Programme" as C2 {
+  {field} +title : String
+}
+
+' Class ID: module
+class "Module" as C3 {
+  {field} +name : String
+  {field} +weight : int
+}
+
+' Relationship ID: students<U+005F>programme
+C1 --> "1" C2 : programme
+' Relationship ID: programme<U+005F>modules
+C2 "1" <--o C3 : modules
+' Relationship ID: students<U+005F>attending<U+005F>modules
+C1 --> C3 : attending
+
+@enduml

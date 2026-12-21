@@ -1,0 +1,21 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<xmi:XMI xmlns:xmi="http://www.omg.org/spec/XMI/20131001" xmlns:uml="http://www.omg.org/spec/UML/20131001" xmlns:StandardProfile="http://www.omg.org/spec/UML/20131001/StandardProfile">
+  <uml:Model xmi:type="uml:Model" xmi:id="_mc5ab8aa0e60931bb2b502c0109ce2f2a_model" name="12_gpt-5_1.json">
+    <packagedElement xmi:type="uml:Class" xmi:id="_mc5ab8aa0e60931bb2b502c0109ce2f2a_class_1" name="LibMaterial">
+      <ownedAttribute xmi:type="uml:Property" xmi:id="_mc5ab8aa0e60931bb2b502c0109ce2f2a_class_1_attribute_1" name="id" visibility="private" type="_mc5ab8aa0e60931bb2b502c0109ce2f2a_type_1" />
+      <ownedAttribute xmi:type="uml:Property" xmi:id="_mc5ab8aa0e60931bb2b502c0109ce2f2a_class_1_attribute_2" name="available" visibility="private" type="_mc5ab8aa0e60931bb2b502c0109ce2f2a_type_2" />
+      <ownedAttribute xmi:type="uml:Property" xmi:id="_mc5ab8aa0e60931bb2b502c0109ce2f2a_class_1_attribute_3" name="author" visibility="private" type="_mc5ab8aa0e60931bb2b502c0109ce2f2a_type_1" />
+    </packagedElement>
+    <packagedElement xmi:type="uml:Class" xmi:id="_mc5ab8aa0e60931bb2b502c0109ce2f2a_class_2" name="Text">
+      <generalization xmi:type="uml:Generalization" xmi:id="_mc5ab8aa0e60931bb2b502c0109ce2f2a_inheritance_1" general="_mc5ab8aa0e60931bb2b502c0109ce2f2a_class_1" />
+    </packagedElement>
+    <packagedElement xmi:type="uml:Class" xmi:id="_mc5ab8aa0e60931bb2b502c0109ce2f2a_class_3" name="Audio">
+      <generalization xmi:type="uml:Generalization" xmi:id="_mc5ab8aa0e60931bb2b502c0109ce2f2a_inheritance_2" general="_mc5ab8aa0e60931bb2b502c0109ce2f2a_class_1" />
+    </packagedElement>
+    <packagedElement xmi:type="uml:Class" xmi:id="_mc5ab8aa0e60931bb2b502c0109ce2f2a_class_4" name="Video">
+      <generalization xmi:type="uml:Generalization" xmi:id="_mc5ab8aa0e60931bb2b502c0109ce2f2a_inheritance_3" general="_mc5ab8aa0e60931bb2b502c0109ce2f2a_class_1" />
+    </packagedElement>
+    <packagedElement xmi:type="uml:PrimitiveType" xmi:id="_mc5ab8aa0e60931bb2b502c0109ce2f2a_type_1" name="String" />
+    <packagedElement xmi:type="uml:PrimitiveType" xmi:id="_mc5ab8aa0e60931bb2b502c0109ce2f2a_type_2" name="Boolean" />
+  </uml:Model>
+</xmi:XMI>

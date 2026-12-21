@@ -1,0 +1,35 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<xmi:XMI xmlns:xmi="http://www.omg.org/spec/XMI/20131001" xmlns:uml="http://www.omg.org/spec/UML/20131001" xmlns:StandardProfile="http://www.omg.org/spec/UML/20131001/StandardProfile">
+  <uml:Model xmi:type="uml:Model" xmi:id="_m918d33e5aaac31d1891ada7b713e3853_model" name="6_qwen3-vl_1.json">
+    <packagedElement xmi:type="uml:Class" xmi:id="_m918d33e5aaac31d1891ada7b713e3853_class_1" name="Person">
+      <ownedAttribute xmi:type="uml:Property" xmi:id="_m918d33e5aaac31d1891ada7b713e3853_class_1_attribute_1" name="name" visibility="private" type="_m918d33e5aaac31d1891ada7b713e3853_type_1" />
+      <ownedAttribute xmi:type="uml:Property" xmi:id="_m918d33e5aaac31d1891ada7b713e3853_class_1_attribute_2" name="number" visibility="private" type="_m918d33e5aaac31d1891ada7b713e3853_type_1" />
+      <ownedAttribute xmi:type="uml:Property" xmi:id="_m918d33e5aaac31d1891ada7b713e3853_class_1_attribute_3" name="email" visibility="private" type="_m918d33e5aaac31d1891ada7b713e3853_type_1" />
+      <ownedAttribute xmi:type="uml:Property" xmi:id="_m918d33e5aaac31d1891ada7b713e3853_association_2_target_end" visibility="private" type="_m918d33e5aaac31d1891ada7b713e3853_class_2" association="_m918d33e5aaac31d1891ada7b713e3853_association_2" aggregation="none">
+        <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_m918d33e5aaac31d1891ada7b713e3853_association_2_target_end_lower" value="1" />
+        <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_m918d33e5aaac31d1891ada7b713e3853_association_2_target_end_upper" value="1" />
+      </ownedAttribute>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Class" xmi:id="_m918d33e5aaac31d1891ada7b713e3853_class_2" name="Address">
+      <ownedAttribute xmi:type="uml:Property" xmi:id="_m918d33e5aaac31d1891ada7b713e3853_class_2_attribute_1" name="street" visibility="private" type="_m918d33e5aaac31d1891ada7b713e3853_type_1" />
+      <ownedAttribute xmi:type="uml:Property" xmi:id="_m918d33e5aaac31d1891ada7b713e3853_class_2_attribute_2" name="city" visibility="private" type="_m918d33e5aaac31d1891ada7b713e3853_type_1" />
+      <ownedAttribute xmi:type="uml:Property" xmi:id="_m918d33e5aaac31d1891ada7b713e3853_class_2_attribute_3" name="state" visibility="private" type="_m918d33e5aaac31d1891ada7b713e3853_type_1" />
+      <ownedAttribute xmi:type="uml:Property" xmi:id="_m918d33e5aaac31d1891ada7b713e3853_class_2_attribute_4" name="postcode" visibility="private" type="_m918d33e5aaac31d1891ada7b713e3853_type_1" />
+    </packagedElement>
+    <packagedElement xmi:type="uml:Class" xmi:id="_m918d33e5aaac31d1891ada7b713e3853_class_3" name="Student">
+      <generalization xmi:type="uml:Generalization" xmi:id="_m918d33e5aaac31d1891ada7b713e3853_inheritance_1" general="_m918d33e5aaac31d1891ada7b713e3853_class_1" />
+      <ownedAttribute xmi:type="uml:Property" xmi:id="_m918d33e5aaac31d1891ada7b713e3853_class_3_attribute_1" name="number" visibility="private" type="_m918d33e5aaac31d1891ada7b713e3853_type_1" />
+      <ownedAttribute xmi:type="uml:Property" xmi:id="_m918d33e5aaac31d1891ada7b713e3853_class_3_attribute_2" name="mark" visibility="private" type="_m918d33e5aaac31d1891ada7b713e3853_type_2" />
+    </packagedElement>
+    <packagedElement xmi:type="uml:PrimitiveType" xmi:id="_m918d33e5aaac31d1891ada7b713e3853_type_1" name="String" />
+    <packagedElement xmi:type="uml:PrimitiveType" xmi:id="_m918d33e5aaac31d1891ada7b713e3853_type_2" name="Integer" />
+    <packagedElement xmi:type="uml:Association" xmi:id="_m918d33e5aaac31d1891ada7b713e3853_association_2">
+      <memberEnd xmi:idref="_m918d33e5aaac31d1891ada7b713e3853_association_2_target_end" />
+      <memberEnd xmi:idref="_m918d33e5aaac31d1891ada7b713e3853_association_2_source_end" />
+      <ownedEnd xmi:type="uml:Property" xmi:id="_m918d33e5aaac31d1891ada7b713e3853_association_2_source_end" visibility="private" type="_m918d33e5aaac31d1891ada7b713e3853_class_1" association="_m918d33e5aaac31d1891ada7b713e3853_association_2" aggregation="none">
+        <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_m918d33e5aaac31d1891ada7b713e3853_association_2_source_end_lower" value="0" />
+        <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_m918d33e5aaac31d1891ada7b713e3853_association_2_source_end_upper" value="1" />
+      </ownedEnd>
+    </packagedElement>
+  </uml:Model>
+</xmi:XMI>

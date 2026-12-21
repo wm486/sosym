@@ -1,0 +1,57 @@
+@startuml
+' Diagram ID: uml<U+005F>model<U+005F>001
+title 44<U+005F>gemma<U+002D>4<U+005F>1.json
+skinparam classAttributeIconSize 0
+hide empty members
+
+' Class ID: class<U+005F>user
+class "User" as C1 {
+  {field} +Id : string
+  {field} +name : string
+  {field} +surname : string
+  {field} +phone : string
+  {field} +email : string
+  {field} +paswd : string
+}
+
+' Class ID: class<U+005F>admin
+class "Admin" as C2 {
+}
+
+' Class ID: class<U+005F>reservation
+class "Reservation" as C3 {
+  {field} +id : int
+  {field} +payment : int
+  {field} +seat : int
+}
+
+' Class ID: class<U+005F>ticketlist
+class "Ticket List" as C4 {
+  {field} +time : str
+  {field} +isActive : bool
+}
+
+' Class ID: class<U+005F>airport
+class "Airport" as C5 {
+  {field} +name : str
+  {field} +phone : str
+  {field} +address : str
+}
+
+' Class ID: class<U+005F>city
+class "City" as C6 {
+  {field} +name : str
+}
+
+' Relationship ID: rel<U+005F>admin<U+005F>user
+C2 --|> C1
+' Relationship ID: rel<U+005F>user<U+005F>reservation
+C1 -- C3
+' Relationship ID: rel<U+005F>reservation<U+005F>ticketlist
+C3 -- C4
+' Relationship ID: rel<U+005F>ticketlist<U+005F>airport
+C4 -- C5
+' Relationship ID: rel<U+005F>airport<U+005F>city
+C5 -- C6
+
+@enduml

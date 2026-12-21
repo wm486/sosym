@@ -1,0 +1,40 @@
+@startuml
+' Diagram ID: uml<U+002D>sketch<U+002D>001
+title 64<U+005F>qwen3<U+002D>vl<U+005F>2.json
+skinparam classAttributeIconSize 0
+hide empty members
+
+' Class ID: class<U+002D>journey
+class "Journey" as C1 {
+  {field} +jId : String
+}
+
+' Class ID: class<U+002D>route
+class "Route" as C2 {
+  {field} +rId : String
+}
+
+' Class ID: class<U+002D>place
+class "Place" as C3 {
+  {field} +pId : String
+  {field} +name : String
+  {field} +x : double
+  {field} +y : double
+}
+
+' Class ID: class<U+002D>transport<U+002D>mode
+class "TransportMode" as C4 {
+  {field} +name : String
+  {field} +emissions : double
+}
+
+' Relationship ID: rel<U+002D>journey<U+002D>route
+C1 "1" -- C2 : possible Routes
+' Relationship ID: rel<U+002D>route<U+002D>place
+C2 -- C3 : locations
+' Relationship ID: rel<U+002D>place<U+002D>transport<U+002D>from
+C3 "1" -- C4 : from
+' Relationship ID: rel<U+002D>place<U+002D>transport<U+002D>to
+C3 "1" -- C4 : to
+
+@enduml

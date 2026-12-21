@@ -1,0 +1,38 @@
+@startuml
+' Diagram ID: conf<U+002D>diagram<U+002D>001
+title 24<U+005F>qwen3<U+002D>vl<U+005F>2.json
+skinparam classAttributeIconSize 0
+hide empty members
+
+' Class ID: class<U+002D>conference
+class "Conference" as C1 {
+  {field} +location : String
+  {field} +name : String
+  {field} +date : Date
+}
+
+' Class ID: class<U+002D>session
+class "Session" as C2 {
+  {field} +time : int
+  {field} +title : String
+}
+
+' Class ID: class<U+002D>talk
+class "Talk" as C3 {
+  {field} +title : String
+  {field} +length : int
+}
+
+' Class ID: class<U+002D>speaker
+class "Speaker" as C4 {
+  {field} +name : String
+}
+
+' Relationship ID: rel<U+002D>conf<U+002D>sess
+C1 "1" --> C2 : sessions
+' Relationship ID: rel<U+002D>sess<U+002D>talk
+C2 "1" --> C3 : talks
+' Relationship ID: rel<U+002D>talk<U+002D>speak
+C3 <-- "1" C4 : presenter
+
+@enduml

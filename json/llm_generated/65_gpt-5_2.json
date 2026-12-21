@@ -1,0 +1,71 @@
+{
+  "id": "m1",
+  "name": "",
+  "classes": [
+    {
+      "id": "c1",
+      "name": "OCR",
+      "type": "class",
+      "attributes": [],
+      "methods": []
+    },
+    {
+      "id": "c2",
+      "name": "Region",
+      "type": "class",
+      "attributes": [
+        {
+          "name": "x1",
+          "type": "int"
+        },
+        {
+          "name": "y1",
+          "type": "int"
+        },
+        {
+          "name": "x2",
+          "type": "int"
+        },
+        {
+          "name": "y2",
+          "type": "int"
+        }
+      ],
+      "methods": []
+    },
+    {
+      "id": "c3",
+      "name": "Content",
+      "type": "class",
+      "attributes": [
+        {
+          "name": "text",
+          "type": "String"
+        }
+      ],
+      "methods": []
+    }
+  ],
+  "relationships": [
+    {
+      "id": "r1",
+      "name": "regions",
+      "type": "association",
+      "direction": "none",
+      "source": "OCR",
+      "target": "Region",
+      "source_cardinality": "1",
+      "target_cardinality": "*"
+    },
+    {
+      "id": "r2",
+      "name": "content",
+      "type": "association",
+      "direction": "none",
+      "source": "Region",
+      "target": "Content",
+      "source_cardinality": "1",
+      "target_cardinality": "*"
+    }
+  ]
+}

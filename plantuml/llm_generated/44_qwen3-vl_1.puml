@@ -1,0 +1,57 @@
+@startuml
+' Diagram ID: sys<U+005F>001
+title 44<U+005F>qwen3<U+002D>vl<U+005F>1.json
+skinparam classAttributeIconSize 0
+hide empty members
+
+' Class ID: cls<U+005F>user
+class "User" as C1 {
+  {field} id
+  {field} name
+  {field} surname
+  {field} phone
+  {field} email
+  {field} paswd
+}
+
+' Class ID: cls<U+005F>admin
+class "Admin" as C2 {
+}
+
+' Class ID: cls<U+005F>reservation
+class "Reservation" as C3 {
+  {field} id : int
+  {field} payment : int
+  {field} seat : int
+}
+
+' Class ID: cls<U+005F>ticketlist
+class "Ticket List" as C4 {
+  {field} time : str
+  {field} isActive : bool
+}
+
+' Class ID: cls<U+005F>airport
+class "Airport" as C5 {
+  {field} name : str
+  {field} phone : str
+  {field} address : str
+}
+
+' Class ID: cls<U+005F>city
+class "City" as C6 {
+  {field} name : str
+}
+
+' Relationship ID: rel<U+005F>admin<U+005F>user
+C2 --|> C1
+' Relationship ID: rel<U+005F>user<U+005F>reservation
+C1 -- C3
+' Relationship ID: rel<U+005F>reservation<U+005F>ticketlist
+C3 -- C4
+' Relationship ID: rel<U+005F>ticketlist<U+005F>airport
+C4 -- C5
+' Relationship ID: rel<U+005F>airport<U+005F>city
+C5 -- C6
+
+@enduml

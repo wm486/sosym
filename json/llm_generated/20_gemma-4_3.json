@@ -1,0 +1,34 @@
+{
+  "id": "uml_model_001",
+  "name": "Healthcare System",
+  "classes": [
+    {
+      "id": "cls_gp",
+      "name": "GP",
+      "type": "class",
+      "stereotype": "none",
+      "attributes": [],
+      "methods": []
+    },
+    {
+      "id": "cls_doctor",
+      "name": "Doctor",
+      "type": "class",
+      "stereotype": "none",
+      "attributes": [],
+      "methods": []
+    }
+  ],
+  "relationships": [
+    {
+      "id": "rel_doctor_gp",
+      "name": "none",
+      "type": "inheritance",
+      "direction": "sourceToTarget",
+      "source": "Doctor",
+      "target": "GP",
+      "source_cardinality": "none",
+      "target_cardinality": "none"
+    }
+  ]
+}

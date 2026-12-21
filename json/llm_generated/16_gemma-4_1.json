@@ -1,0 +1,75 @@
+{
+  "id": "bank_system_001",
+  "name": "Bank System",
+  "classes": [
+    {
+      "id": "class_bank_account",
+      "name": "BankAccount",
+      "type": "class",
+      "stereotype": "none",
+      "attributes": [
+        {
+          "name": "owner",
+          "type": "string",
+          "visibility": "public"
+        },
+        {
+          "name": "balance",
+          "type": "float",
+          "visibility": "public"
+        }
+      ],
+      "methods": []
+    },
+    {
+      "id": "class_checking_account",
+      "name": "CheckingAccount",
+      "type": "class",
+      "stereotype": "none",
+      "attributes": [
+        {
+          "name": "fee",
+          "type": "double",
+          "visibility": "public"
+        }
+      ],
+      "methods": []
+    },
+    {
+      "id": "class_savings_account",
+      "name": "SavingsAccount",
+      "type": "class",
+      "stereotype": "none",
+      "attributes": [
+        {
+          "name": "rate",
+          "type": "float",
+          "visibility": "public"
+        }
+      ],
+      "methods": []
+    }
+  ],
+  "relationships": [
+    {
+      "id": "rel_checking_inheritance",
+      "name": "none",
+      "type": "inheritance",
+      "direction": "sourceToTarget",
+      "source": "CheckingAccount",
+      "target": "BankAccount",
+      "source_cardinality": "none",
+      "target_cardinality": "none"
+    },
+    {
+      "id": "rel_savings_inheritance",
+      "name": "none",
+      "type": "inheritance",
+      "direction": "sourceToTarget",
+      "source": "SavingsAccount",
+      "target": "BankAccount",
+      "source_cardinality": "none",
+      "target_cardinality": "none"
+    }
+  ]
+}

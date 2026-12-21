@@ -1,0 +1,75 @@
+{
+  "id": "uml_model_001",
+  "name": "Bank Account System",
+  "classes": [
+    {
+      "id": "class_001",
+      "name": "BankAccount",
+      "type": "class",
+      "stereotype": "none",
+      "attributes": [
+        {
+          "name": "owner",
+          "type": "string",
+          "visibility": "public"
+        },
+        {
+          "name": "balance",
+          "type": "float",
+          "visibility": "public"
+        }
+      ],
+      "methods": []
+    },
+    {
+      "id": "class_002",
+      "name": "CheckingAccount",
+      "type": "class",
+      "stereotype": "none",
+      "attributes": [
+        {
+          "name": "fee",
+          "type": "double",
+          "visibility": "public"
+        }
+      ],
+      "methods": []
+    },
+    {
+      "id": "class_003",
+      "name": "SavingsAccount",
+      "type": "class",
+      "stereotype": "none",
+      "attributes": [
+        {
+          "name": "rate",
+          "type": "float",
+          "visibility": "public"
+        }
+      ],
+      "methods": []
+    }
+  ],
+  "relationships": [
+    {
+      "id": "rel_001",
+      "name": "none",
+      "type": "inheritance",
+      "direction": "sourceToTarget",
+      "source": "CheckingAccount",
+      "target": "BankAccount",
+      "source_cardinality": "none",
+      "target_cardinality": "none"
+    },
+    {
+      "id": "rel_002",
+      "name": "none",
+      "type": "inheritance",
+      "direction": "sourceToTarget",
+      "source": "SavingsAccount",
+      "target": "BankAccount",
+      "source_cardinality": "none",
+      "target_cardinality": "none"
+    }
+  ]
+}

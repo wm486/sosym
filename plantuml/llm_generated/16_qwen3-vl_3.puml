@@ -1,0 +1,28 @@
+@startuml
+' Diagram ID: bank<U+002D>account<U+002D>diagram<U+002D>001
+title 16<U+005F>qwen3<U+002D>vl<U+005F>3.json
+skinparam classAttributeIconSize 0
+hide empty members
+
+' Class ID: class<U+002D>1
+class "BankAccount" as C1 {
+  {field} +owner : string
+  {field} +balance : float
+}
+
+' Class ID: class<U+002D>2
+class "CheckingAccount" as C2 {
+  {field} +fee : double
+}
+
+' Class ID: class<U+002D>3
+class "SavingsAccount" as C3 {
+  {field} +rate : float
+}
+
+' Relationship ID: rel<U+002D>1
+C2 --|> C1
+' Relationship ID: rel<U+002D>2
+C3 --|> C1
+
+@enduml

@@ -1,0 +1,82 @@
+@startuml
+' Diagram ID: uml<U+005F>model<U+005F>01
+title 36<U+005F>gemma<U+002D>4<U+005F>3.json
+skinparam classAttributeIconSize 0
+hide empty members
+
+' Class ID: class<U+005F>manager
+class "Manager" as C1 {
+  {field} +name : string
+  {field} +id : int
+  {field} +phone : int
+  {field} +location : string
+}
+
+' Class ID: class<U+005F>guest
+class "Guest" as C2 {
+  {field} +name : string
+  {field} +id : int
+  {field} +phone : string
+  {field} +address : string
+  {field} +room : int
+}
+
+' Class ID: class<U+005F>inventory
+class "Inventory" as C3 {
+  {field} +type : string
+  {field} +status : string
+}
+
+' Class ID: class<U+005F>rooms
+class "Rooms" as C4 {
+  {field} +number : int
+  {field} +location : string
+}
+
+' Class ID: class<U+005F>food
+class "Food" as C5 {
+  {field} +id : string
+  {field} +name : string
+}
+
+' Class ID: class<U+005F>receptionist
+class "Receptionist" as C6 {
+  {field} +name : string
+  {field} +id : int
+  {field} +number : string
+  {field} +location : string
+}
+
+' Class ID: class<U+005F>chef
+class "Chef" as C7 {
+  {field} +name : string
+  {field} +id : int
+  {field} +location : string
+}
+
+' Class ID: class<U+005F>bill
+class "Bill" as C8 {
+  {field} +number : int
+  {field} +guestName : string
+}
+
+' Class ID: class<U+005F>housekeeping
+class "Housekeeping" as C9 {
+  {field} +name : string
+  {field} +id : int
+}
+
+' Relationship ID: rel<U+005F>manager<U+005F>guest
+C1 -- "1" C2
+' Relationship ID: rel<U+005F>guest<U+005F>bill
+C2 "1" -- C8
+' Relationship ID: rel<U+005F>guest<U+005F>food
+C2 -- C5
+' Relationship ID: rel<U+005F>food<U+005F>chef
+C5 "1.." -- "1.." C7
+' Relationship ID: rel<U+005F>receptionist<U+005F>bill
+C6 -- "0.." C8
+' Relationship ID: rel<U+005F>food<U+005F>housekeeping
+C5 -- C9
+
+@enduml

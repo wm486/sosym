@@ -1,0 +1,36 @@
+@startuml
+' Diagram ID: order<U+005F>management<U+005F>system
+title 8<U+005F>mistral<U+002D>large<U+005F>2.json
+skinparam classAttributeIconSize 0
+hide empty members
+
+' Class ID: customer
+class "Customer" as C1 {
+  {field} +name : string
+  {field} +address : string
+}
+
+' Class ID: order
+class "Order" as C2 {
+  {field} +date : string
+  {field} +status : string
+}
+
+' Class ID: detail
+class "Detail" as C3 {
+  {field} +quantity : int
+}
+
+' Class ID: item
+class "Item" as C4 {
+  {field} +description : string
+}
+
+' Relationship ID: customer<U+005F>order<U+005F>association
+C1 "1" --> C2
+' Relationship ID: order<U+005F>detail<U+005F>association
+C2 "1" --> C3
+' Relationship ID: detail<U+005F>item<U+005F>association
+C3 "1.." --> "1" C4
+
+@enduml

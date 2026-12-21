@@ -1,0 +1,54 @@
+{
+  "id": "model-1",
+  "name": "",
+  "classes": [
+    {
+      "id": "c1",
+      "name": "Engine",
+      "type": "class",
+      "attributes": [
+        {
+          "name": "rpm",
+          "type": "int"
+        }
+      ],
+      "methods": []
+    },
+    {
+      "id": "c2",
+      "name": "Temperature Sensor",
+      "type": "class",
+      "attributes": [],
+      "methods": []
+    },
+    {
+      "id": "c3",
+      "name": "Display",
+      "type": "class",
+      "attributes": [],
+      "methods": []
+    }
+  ],
+  "relationships": [
+    {
+      "id": "r1",
+      "name": "none",
+      "type": "association",
+      "direction": "none",
+      "source": "Engine",
+      "target": "Temperature Sensor",
+      "source_cardinality": "1",
+      "target_cardinality": "1"
+    },
+    {
+      "id": "r2",
+      "name": "none",
+      "type": "association",
+      "direction": "none",
+      "source": "Engine",
+      "target": "Display",
+      "source_cardinality": "1",
+      "target_cardinality": "1"
+    }
+  ]
+}

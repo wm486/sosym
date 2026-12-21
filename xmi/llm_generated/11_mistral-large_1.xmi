@@ -1,0 +1,12 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<xmi:XMI xmlns:xmi="http://www.omg.org/spec/XMI/20131001" xmlns:uml="http://www.omg.org/spec/UML/20131001" xmlns:StandardProfile="http://www.omg.org/spec/UML/20131001/StandardProfile">
+  <uml:Model xmi:type="uml:Model" xmi:id="_me52a1f1b4567415d9cd73347200c67da_model" name="11_mistral-large_1.json">
+    <packagedElement xmi:type="uml:Class" xmi:id="_me52a1f1b4567415d9cd73347200c67da_class_1" name="Habitat" />
+    <packagedElement xmi:type="uml:Class" xmi:id="_me52a1f1b4567415d9cd73347200c67da_class_2" name="Aldeno">
+      <generalization xmi:type="uml:Generalization" xmi:id="_me52a1f1b4567415d9cd73347200c67da_inheritance_1" general="_me52a1f1b4567415d9cd73347200c67da_class_1" />
+    </packagedElement>
+    <packagedElement xmi:type="uml:Class" xmi:id="_me52a1f1b4567415d9cd73347200c67da_class_3" name="Guerrero">
+      <generalization xmi:type="uml:Generalization" xmi:id="_me52a1f1b4567415d9cd73347200c67da_inheritance_2" general="_me52a1f1b4567415d9cd73347200c67da_class_1" />
+    </packagedElement>
+  </uml:Model>
+</xmi:XMI>

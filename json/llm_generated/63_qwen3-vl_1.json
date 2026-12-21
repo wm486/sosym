@@ -1,0 +1,74 @@
+{
+  "id": "family-diagram-001",
+  "name": "Family Diagram",
+  "classes": [
+    {
+      "id": "class-family",
+      "name": "Family",
+      "type": "class",
+      "stereotype": "none",
+      "attributes": [
+        {
+          "name": "familyName",
+          "type": "String"
+        }
+      ],
+      "methods": []
+    },
+    {
+      "id": "class-family-member",
+      "name": "FamilyMember",
+      "type": "class",
+      "stereotype": "none",
+      "attributes": [
+        {
+          "name": "memberName",
+          "type": "String"
+        }
+      ],
+      "methods": []
+    }
+  ],
+  "relationships": [
+    {
+      "id": "rel-father",
+      "name": "father",
+      "type": "association",
+      "direction": "none",
+      "source": "Family",
+      "target": "FamilyMember",
+      "source_cardinality": "",
+      "target_cardinality": "1"
+    },
+    {
+      "id": "rel-mother",
+      "name": "mother",
+      "type": "association",
+      "direction": "none",
+      "source": "Family",
+      "target": "FamilyMember",
+      "source_cardinality": "",
+      "target_cardinality": "1"
+    },
+    {
+      "id": "rel-sons",
+      "name": "sons",
+      "type": "association",
+      "direction": "none",
+      "source": "Family",
+      "target": "FamilyMember",
+      "source_cardinality": "0..1",
+      "target_cardinality": ""
+    },
+    {
+      "id": "rel-daughters",
+      "name": "daughters",
+      "type": "association",
+      "direction": "none",
+      "source": "Family",
+      "target": "FamilyMember",
+      "source_cardinality": "0..1",
+      "target_cardinality": ""
+    }
+  ]
+}

@@ -1,0 +1,87 @@
+@startuml
+' Diagram ID: restaurant<U+005F>system<U+005F>01
+title 45<U+005F>gemma<U+002D>4<U+005F>3.json
+skinparam classAttributeIconSize 0
+hide empty members
+
+' Class ID: class<U+005F>person
+class "Person" as C1 {
+  {field} +name : string
+  {field} +address : string
+  {field} +phone : string
+}
+
+' Class ID: class<U+005F>customer
+class "Customer" as C2 {
+  {field} +name : string
+  {field} +reservation : string
+  {field} +allergies : string
+}
+
+' Class ID: class<U+005F>restaurant
+class "Restaurant" as C3 {
+  {field} +name : string
+  {field} +address : string
+  {field} +phone : string
+  {field} +website : string
+}
+
+' Class ID: class<U+005F>staff
+class "Staff" as C4 {
+  {field} +name : str
+  {field} +address : str
+  {field} +phone : str
+}
+
+' Class ID: class<U+005F>waiting<U+005F>staff
+class "Waiting Staff" as C5 {
+}
+
+' Class ID: class<U+005F>cleaning<U+005F>staff
+class "Cleaning Staff" as C6 {
+}
+
+' Class ID: class<U+005F>cooking<U+005F>staff
+class "Cooking Staff" as C7 {
+}
+
+' Class ID: class<U+005F>waiter
+class "Waiter" as C8 {
+}
+
+' Class ID: class<U+005F>sommelier
+class "Sommelier" as C9 {
+}
+
+' Class ID: class<U+005F>cleaner
+class "Cleaner" as C10 {
+}
+
+' Class ID: class<U+005F>sous<U+005F>chef
+class "Sous<U+002D>chef" as C11 {
+}
+
+' Relationship ID: rel<U+005F>person<U+005F>restaurant
+C1 -- C3
+' Relationship ID: rel<U+005F>customer<U+005F>person
+C2 --|> C1
+' Relationship ID: rel<U+005F>staff<U+005F>person
+C4 --|> C1
+' Relationship ID: rel<U+005F>customer<U+005F>waitingstaff
+C2 -- C5
+' Relationship ID: rel<U+005F>waitingstaff<U+005F>staff
+C5 --|> C4
+' Relationship ID: rel<U+005F>cleaningstaff<U+005F>staff
+C6 --|> C4
+' Relationship ID: rel<U+005F>cookingstaff<U+005F>staff
+C7 --|> C4
+' Relationship ID: rel<U+005F>waiter<U+005F>waitingstaff
+C8 --|> C5
+' Relationship ID: rel<U+005F>sommelier<U+005F>waitingstaff
+C9 --|> C5
+' Relationship ID: rel<U+005F>cleaner<U+005F>cleaningstaff
+C10 --|> C6
+' Relationship ID: rel<U+005F>souschef<U+005F>cookingstaff
+C11 --|> C7
+
+@enduml

@@ -1,0 +1,52 @@
+{
+  "id": "habitat_model",
+  "name": "Habitat",
+  "classes": [
+    {
+      "id": "habitat",
+      "name": "Habitat",
+      "type": "class",
+      "stereotype": "none",
+      "attributes": [],
+      "methods": []
+    },
+    {
+      "id": "indeno",
+      "name": "Aldeno",
+      "type": "class",
+      "stereotype": "none",
+      "attributes": [],
+      "methods": []
+    },
+    {
+      "id": "guerrero",
+      "name": "Guerrero",
+      "type": "class",
+      "stereotype": "none",
+      "attributes": [],
+      "methods": []
+    }
+  ],
+  "relationships": [
+    {
+      "id": "rel1",
+      "name": "none",
+      "type": "inheritance",
+      "direction": "sourceToTarget",
+      "source": "Aldeno",
+      "target": "Habitat",
+      "source_cardinality": "none",
+      "target_cardinality": "none"
+    },
+    {
+      "id": "rel2",
+      "name": "none",
+      "type": "inheritance",
+      "direction": "sourceToTarget",
+      "source": "Guerrero",
+      "target": "Habitat",
+      "source_cardinality": "none",
+      "target_cardinality": "none"
+    }
+  ]
+}
